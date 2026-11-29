@@ -29238,16 +29238,16 @@
   "spread_pick": "SYR +25.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "ND -2800 / SYR +1300",
   "fd_ml": "ND -3500 / SYR +1400",
   "kalshi_ml": "ND 95%",
   "model_ml": "ND 96%",
   "ml_pick": "ND",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ND 52, SYR 17",
+  "result_context": "Blowout, Line was right: Notre Dame led 35-10 at half and won by 35",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29271,7 +29271,7 @@
    "sos_rank_home": null,
    "open_line_home": 26,
    "public_bets_pct_home": 50,
-   "close_line_home": null,
+   "close_line_home": 25.5,
    "last5_margin_away": 16.0,
    "last5_margin_home": -2.0,
    "streak_away": 4,
@@ -29287,7 +29287,8 @@
    "epa_net_away": 0.365,
    "epa_net_home": null
   },
-  "note": "FPI makes Notre Dame about 24 points better even on the road in the dome, so my number is ND -24.5 and the Irish to win easily. That's a 1-point lean on Syracuse +25.5; L011 and L018 pull opposite ways here, so neither moved it and it's just a lean."
+  "note": "FPI makes Notre Dame about 24 points better even on the road in the dome, so my number is ND -24.5 and the Irish to win easily. That's a 1-point lean on Syracuse +25.5; L011 and L018 pull opposite ways here, so neither moved it and it's just a lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-BC-MIA",
@@ -29306,16 +29307,16 @@
   "spread_pick": "MIA -24.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "BC +1300 / MIA -2800",
   "fd_ml": "BC +1280 / MIA -3500",
   "kalshi_ml": "MIA 95%",
   "model_ml": "MIA 97%",
   "ml_pick": "MIA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BC 11, MIA 45",
+  "result_context": "Blowout: Miami led 28-3 at half and won by 34",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29339,7 +29340,7 @@
    "sos_rank_home": null,
    "open_line_home": -25.5,
    "public_bets_pct_home": 53,
-   "close_line_home": null,
+   "close_line_home": -24.5,
    "last5_margin_away": -10.4,
    "last5_margin_home": 8.8,
    "streak_away": 1,
@@ -29355,7 +29356,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.239
   },
-  "note": "FPI says Miami by 30, but WR Malachi Toney is doubtful, Joshua Moore is out and the Canes' last five have averaged under 9 points of margin, so my number is MIA -27. That's 2.5 points of value on Miami -24.5 and the Canes to win, just too many points for an official play."
+  "note": "FPI says Miami by 30, but WR Malachi Toney is doubtful, Joshua Moore is out and the Canes' last five have averaged under 9 points of margin, so my number is MIA -27. That's 2.5 points of value on Miami -24.5 and the Canes to win, just too many points for an official play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-MICH-OSU",
@@ -29374,16 +29376,16 @@
   "spread_pick": "OSU -10.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MICH +330 / OSU -425",
   "fd_ml": "MICH +320 / OSU -410",
   "kalshi_ml": "OSU 70%",
   "model_ml": "OSU 80%",
   "ml_pick": "OSU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "MICH 0, OSU 45",
+  "result_context": "Blowout: Ohio State shut Michigan out 45-0",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29407,7 +29409,7 @@
    "sos_rank_home": null,
    "open_line_home": -11,
    "public_bets_pct_home": 36,
-   "close_line_home": null,
+   "close_line_home": -10.5,
    "last5_margin_away": -6.2,
    "last5_margin_home": -3.0,
    "streak_away": 1,
@@ -29423,7 +29425,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.297
   },
-  "note": "FPI has Ohio State by about 17.5, but that rating still leans on Julian Sayin, who's out, so my number is OSU -12 and the Buckeyes to win. 64% of bets are on Michigan and the line slid to 10.5, so I'll lay it as a lean, but Bryce Underwood being questionable keeps it off the card."
+  "note": "FPI has Ohio State by about 17.5, but that rating still leans on Julian Sayin, who's out, so my number is OSU -12 and the Buckeyes to win. 64% of bets are on Michigan and the line slid to 10.5, so I'll lay it as a lean, but Bryce Underwood being questionable keeps it off the card.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-LOU-UK",
@@ -29442,16 +29445,16 @@
   "spread_pick": "LOU -2.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "LOU -142 / UK +120",
   "fd_ml": "LOU -150 / UK +125",
   "kalshi_ml": "LOU 53%",
   "model_ml": "LOU 63%",
   "ml_pick": "LOU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "LOU 21, UK 24",
+  "result_context": "Close loss, Turnovers / special teams: Louisville tied it 21-21 in Q4 after a UK fumble, then an offside on 4th-and-4 set up Kentucky's 50-yd FG at the buzzer",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -29475,7 +29478,7 @@
    "sos_rank_home": null,
    "open_line_home": 2,
    "public_bets_pct_home": 55,
-   "close_line_home": null,
+   "close_line_home": 2.5,
    "last5_margin_away": 19.4,
    "last5_margin_home": -4.8,
    "streak_away": 6,
@@ -29491,7 +29494,8 @@
    "epa_net_away": 0.252,
    "epa_net_home": null
   },
-  "note": "Louisville has won six straight, by almost 20 a game over the last five, and FPI makes them about 4 points better on the road while Kentucky has lost three in a row. My number is LOU -4.5, and the line ticked toward the Cards even with 55% of bets on Kentucky, so Louisville -2.5 and to win."
+  "note": "Louisville has won six straight, by almost 20 a game over the last five, and FPI makes them about 4 points better on the road while Kentucky has lost three in a row. My number is LOU -4.5, and the line ticked toward the Cards even with 55% of bets on Kentucky, so Louisville -2.5 and to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-NCST-UNC",
@@ -29510,16 +29514,16 @@
   "spread_pick": "UNC -5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "NCST +185 / UNC -225",
   "fd_ml": "NCST +180 / UNC -215",
   "kalshi_ml": "UNC 66%",
   "model_ml": "UNC 68%",
   "ml_pick": "UNC",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NCST 6, UNC 35",
+  "result_context": "Blowout: UNC led 28-6 after three and won by 29; two players ejected",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29543,7 +29547,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 55,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": -1.0,
    "last5_margin_home": -1.2,
    "streak_away": 1,
@@ -29559,7 +29563,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI says UNC by 8.5, but QB Billy Edwards Jr. is newly questionable, so my number is UNC -6.5 with the Heels to win. Small lean on North Carolina -5.5, nothing more until we know who's at QB."
+  "note": "FPI says UNC by 8.5, but QB Billy Edwards Jr. is newly questionable, so my number is UNC -6.5 with the Heels to win. Small lean on North Carolina -5.5, nothing more until we know who's at QB.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-ILL-NW",
@@ -29578,16 +29583,16 @@
   "spread_pick": "NW -3.5 (FD)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "ILL +140 / NW -166",
   "fd_ml": "ILL +132 / NW -160",
   "kalshi_ml": "NW 56%",
   "model_ml": "NW 63%",
   "ml_pick": "NW",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ILL 17, NW 31",
+  "result_context": "Northwestern pulled away in the second half and won by 14",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29611,7 +29616,7 @@
    "sos_rank_home": null,
    "open_line_home": 3,
    "public_bets_pct_home": 60,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 0.0,
    "last5_margin_home": -1.2,
    "streak_away": -2,
@@ -29627,7 +29632,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.193
   },
-  "note": "This line flipped from Illinois -3 to Northwestern -3.5 after Michael Clayton was ruled out and Katin Houser went questionable, and NW is still without Aidan Chiles. FPI says NW by 7.5, but after taking some off for Chiles my number is NW -4.5, so a small lean on Northwestern -3.5 and to win."
+  "note": "This line flipped from Illinois -3 to Northwestern -3.5 after Michael Clayton was ruled out and Katin Houser went questionable, and NW is still without Aidan Chiles. FPI says NW by 7.5, but after taking some off for Chiles my number is NW -4.5, so a small lean on Northwestern -3.5 and to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-LSU-ARK",
@@ -29646,16 +29652,16 @@
   "spread_pick": "LSU -14.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LSU -625 / ARK +455",
   "fd_ml": "LSU -670 / ARK +480",
   "kalshi_ml": "LSU 83%",
   "model_ml": "LSU 83%",
   "ml_pick": "LSU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "LSU 25, ARK 10",
+  "result_context": "Close win: LSU covered -14.5 by half a point despite two missed PATs and an Arkansas punt-return TD",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -29679,7 +29685,7 @@
    "sos_rank_home": null,
    "open_line_home": 13.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 14.5,
    "last5_margin_away": 3.8,
    "last5_margin_home": -6.2,
    "streak_away": -3,
@@ -29695,7 +29701,8 @@
    "epa_net_away": 0.353,
    "epa_net_home": null
   },
-  "note": "FPI has LSU by almost 16, but they're missing LB Whit Weeks and three receivers, so my number is LSU -13.5 and the Tigers to win. The raw lean was Arkansas +14.5 by a point, but L011 doesn't take a dog with under 2 points of edge, so I flipped to LSU -14.5."
+  "note": "FPI has LSU by almost 16, but they're missing LB Whit Weeks and three receivers, so my number is LSU -13.5 and the Tigers to win. The raw lean was Arkansas +14.5 by a point, but L011 doesn't take a dog with under 2 points of edge, so I flipped to LSU -14.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-UCF-COLO",
@@ -29714,16 +29721,16 @@
   "spread_pick": "UCF +2.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "UCF +110 / COLO -130",
   "fd_ml": "UCF +110 / COLO -132",
   "kalshi_ml": "COLO 52%",
   "model_ml": "COLO 51%",
   "ml_pick": "COLO",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "UCF 28, COLO 47",
+  "result_context": "Line was right, Garbage time: Colorado led 38-7 after three; UCF's 21 Q4 points only trimmed it to 19",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -29747,7 +29754,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": -1.0,
    "last5_margin_home": -7.4,
    "streak_away": 1,
@@ -29763,7 +29770,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI has UCF about 4 points better before home field, and the Knights had eight days off after crushing Iowa State. I gave Colorado extra for the altitude and UCF's two-time-zone trip, so my number is COLO -0.5, which still makes UCF +2.5 worth 2 points, with Colorado to barely win straight up."
+  "note": "FPI has UCF about 4 points better before home field, and the Knights had eight days off after crushing Iowa State. I gave Colorado extra for the altitude and UCF's two-time-zone trip, so my number is COLO -0.5, which still makes UCF +2.5 worth 2 points, with Colorado to barely win straight up.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-LIB-MOST",
@@ -29782,16 +29790,16 @@
   "spread_pick": "LIB -17.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LIB -1000 / MOST +650",
   "fd_ml": "LIB -1050 / MOST +720",
   "kalshi_ml": "LIB 89%",
   "model_ml": "LIB 90%",
   "ml_pick": "LIB",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "LIB 52, MOST 29",
+  "result_context": "Liberty led 45-21 after three and won by 23 to clinch CUSA",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29815,7 +29823,7 @@
    "sos_rank_home": null,
    "open_line_home": 14.5,
    "public_bets_pct_home": 39,
-   "close_line_home": null,
+   "close_line_home": 18.5,
    "last5_margin_away": 23.8,
    "last5_margin_home": null,
    "streak_away": 10,
@@ -29831,7 +29839,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Liberty has won 10 straight, by almost 24 a game over its last five, and FPI has them about 17.5 better than 4-7 Missouri State, so my number is LIB -18 and the Flames to win. The line already jumped from 14.5, so only a half-point lean on Liberty -17.5 at FD."
+  "note": "Liberty has won 10 straight, by almost 24 a game over its last five, and FPI has them about 17.5 better than 4-7 Missouri State, so my number is LIB -18 and the Flames to win. The line already jumped from 14.5, so only a half-point lean on Liberty -17.5 at FD.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-CFB-KSU-ISU",
@@ -29850,16 +29859,16 @@
   "spread_pick": "ISU -4.5 (FD)",
   "spread_side": "home",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "KSU +160 / ISU -192",
   "fd_ml": "KSU +160 / ISU -192",
   "kalshi_ml": "ISU 63%",
   "model_ml": "ISU 64%",
   "ml_pick": "ISU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "KSU 20, ISU 38",
+  "result_context": "Iowa State led 24-13 after three and won by 18",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29883,7 +29892,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 76,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": -13.8,
    "last5_margin_home": -9.6,
    "streak_away": -5,
@@ -29899,7 +29908,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "K-State has lost five straight and looks to be down to its third QB, with Avery Johnson out and Dillon Duff doubtful, so my number is ISU -5 with the Cyclones to win. 76% of bets are on Iowa State and the line hasn't budged, so just a half-point lean on ISU -4.5."
+  "note": "K-State has lost five straight and looks to be down to its third QB, with Avery Johnson out and Dillon Duff doubtful, so my number is ISU -5 with the Cyclones to win. 76% of bets are on Iowa State and the line hasn't budged, so just a half-point lean on ISU -4.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-UVA-VT",
@@ -29918,16 +29928,16 @@
   "spread_pick": "UVA +2.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "UVA +124 / VT -148",
   "fd_ml": "UVA +125 / VT -150",
   "kalshi_ml": "VT 56%",
   "model_ml": "VT 54%",
   "ml_pick": "VT",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "UVA 37, VT 13",
+  "result_context": "Virginia pulled away in the second half and won by 24",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -29951,7 +29961,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 63,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": -2.2,
    "last5_margin_home": -7.0,
    "streak_away": 2,
@@ -29967,7 +29977,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings call this a coin flip and Virginia has won two straight while Tech has lost three, but the Hoos have 13 players out, so my number is VT -1.5 and Tech to win. The line dropped from 3.5 to 2.5 even with 63% of bets on Tech, so Virginia +2.5 is a small lean."
+  "note": "Ratings call this a coin flip and Virginia has won two straight while Tech has lost three, but the Hoos have 13 players out, so my number is VT -1.5 and Tech to win. The line dropped from 3.5 to 2.5 even with 63% of bets on Tech, so Virginia +2.5 is a small lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-SC-CLEM",
@@ -29986,16 +29997,16 @@
   "spread_pick": "SC -6.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "SC -250 / CLEM +205",
   "fd_ml": "SC -235 / CLEM +195",
   "kalshi_ml": "SC 59%",
   "model_ml": "SC 64%",
   "ml_pick": "SC",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "SC 17, CLEM 21",
+  "result_context": "Close loss: South Carolina led 17-14 late (not covering -6.5) and Clemson won on a 1-yd TD with 2 seconds left",
   "lessons_applied": "L011,L012",
   "official": false,
   "features": {
@@ -30019,7 +30030,7 @@
    "sos_rank_home": null,
    "open_line_home": 4,
    "public_bets_pct_home": 57,
-   "close_line_home": null,
+   "close_line_home": 6.5,
    "last5_margin_away": -5.6,
    "last5_margin_home": 1.8,
    "streak_away": -2,
@@ -30035,7 +30046,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI has South Carolina only about 1.5 better, but the line has gone from 4 to 6.5 toward the Gamecocks with 57% of bets on Clemson, and Clemson QB Tait Reynolds is reportedly out for the year. My number is SC -5, so the raw lean was Clemson +6.5, but L011 and L012 flipped it to South Carolina -6.5, with the Gamecocks to win."
+  "note": "FPI has South Carolina only about 1.5 better, but the line has gone from 4 to 6.5 toward the Gamecocks with 57% of bets on Clemson, and Clemson QB Tait Reynolds is reportedly out for the year. My number is SC -5, so the raw lean was Clemson +6.5, but L011 and L012 flipped it to South Carolina -6.5, with the Gamecocks to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-DUKE-WAKE",
@@ -30054,16 +30066,16 @@
   "spread_pick": "DUKE +14.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "DUKE +470 / WAKE -650",
   "fd_ml": "DUKE +490 / WAKE -670",
   "kalshi_ml": "WAKE 83%",
   "model_ml": "WAKE 81%",
   "ml_pick": "WAKE",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "DUKE 7, WAKE 31",
+  "result_context": "Line was right: Wake led only 10-7 at half, then outscored Duke 21-0",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30087,7 +30099,7 @@
    "sos_rank_home": null,
    "open_line_home": -14,
    "public_bets_pct_home": 58,
-   "close_line_home": null,
+   "close_line_home": -14.5,
    "last5_margin_away": 13.0,
    "last5_margin_home": 43.6,
    "streak_away": -2,
@@ -30103,7 +30115,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.307
   },
-  "note": "Wake has won eight straight, but FPI only makes them about 11 points better than a 7-4 Duke team, so my number is WAKE -12.5 with the Deacs to win. That's 2 points of value on Duke +14.5, but it's too big a number for an official play."
+  "note": "Wake has won eight straight, but FPI only makes them about 11 points better than a 7-4 Duke team, so my number is WAKE -12.5 with the Deacs to win. That's 2 points of value on Duke +14.5, but it's too big a number for an official play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-SMU-STAN",
@@ -30122,16 +30135,16 @@
   "spread_pick": "SMU -7.5 (DK)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "SMU -285 / STAN +230",
   "fd_ml": "SMU -265 / STAN +215",
   "kalshi_ml": "SMU 71%",
   "model_ml": "SMU 76%",
   "ml_pick": "SMU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "SMU 34, STAN 35",
+  "result_context": "Close loss: SMU led 34-22 in Q4, then Stanford scored twice (go-ahead TD with 1:54 left) and stopped SMU on 4th-and-1",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30155,7 +30168,7 @@
    "sos_rank_home": null,
    "open_line_home": 9.5,
    "public_bets_pct_home": 44,
-   "close_line_home": null,
+   "close_line_home": 7.5,
    "last5_margin_away": -0.8,
    "last5_margin_home": 7.2,
    "streak_away": -2,
@@ -30171,7 +30184,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI likes SMU by 11.5 and Stanford is missing four corners, but SMU has scored 10 points in its last two games, so my number is SMU -10 and the Mustangs to win. That's 2.5 points on SMU -7.5, but the line fell from 9.5 with most bets on SMU and it sits on the hook past 7, so it's a lean, not a play."
+  "note": "FPI likes SMU by 11.5 and Stanford is missing four corners, but SMU has scored 10 points in its last two games, so my number is SMU -10 and the Mustangs to win. That's 2.5 points on SMU -7.5, but the line fell from 9.5 with most bets on SMU and it sits on the hook past 7, so it's a lean, not a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-PSU-MD",
@@ -30190,16 +30204,16 @@
   "spread_pick": "PSU -7.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "PSU -290 / MD +235",
   "fd_ml": "PSU -275 / MD +220",
   "kalshi_ml": "PSU 71%",
   "model_ml": "PSU 75%",
   "ml_pick": "PSU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "PSU 27, MD 26",
+  "result_context": "Line was right: Penn State trailed 23-3 at half and only won by 1 on a FG with 4 seconds left",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30223,7 +30237,7 @@
    "sos_rank_home": null,
    "open_line_home": 7.5,
    "public_bets_pct_home": 43,
-   "close_line_home": null,
+   "close_line_home": 7.5,
    "last5_margin_away": 8.2,
    "last5_margin_home": -3.2,
    "streak_away": -1,
@@ -30239,7 +30253,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI says Penn State by 11.5, but the Nittany Lions just lost to Rutgers and are only 6-5, so my number is PSU -9.5 with Penn State to win. That's 2 points on PSU -7.5, but Maryland QB Cardell Williams is questionable, so it stays a lean."
+  "note": "FPI says Penn State by 11.5, but the Nittany Lions just lost to Rutgers and are only 6-5, so my number is PSU -9.5 with Penn State to win. That's 2 points on PSU -7.5, but Maryland QB Cardell Williams is questionable, so it stays a lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-GT-UGA",
@@ -30258,16 +30273,16 @@
   "spread_pick": "GT +36.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "GT +2200 / UGA -8000",
   "fd_ml": "",
   "kalshi_ml": "UGA 98%",
   "model_ml": "UGA 99%",
   "ml_pick": "UGA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "GT 0, UGA 63",
+  "result_context": "Blowout, Line was right: Georgia led 35-0 at half and won 63-0",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30291,7 +30306,7 @@
    "sos_rank_home": null,
    "open_line_home": -35.5,
    "public_bets_pct_home": 39,
-   "close_line_home": null,
+   "close_line_home": -35.5,
    "last5_margin_away": -15.8,
    "last5_margin_home": 21.2,
    "streak_away": -1,
@@ -30307,7 +30322,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.367
   },
-  "note": "Georgia should roll, but FPI has it at about 33.5 and my number is UGA -35 with the Dawgs to win. FD's +36.5 gives a 1.5-point lean on Georgia Tech; L011 and L018 pull opposite ways here, so neither moved it and it's a lean on the backdoor."
+  "note": "Georgia should roll, but FPI has it at about 33.5 and my number is UGA -35 with the Dawgs to win. FD's +36.5 gives a 1.5-point lean on Georgia Tech; L011 and L018 pull opposite ways here, so neither moved it and it's a lean on the backdoor.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-CFB-CIN-BYU",
@@ -30326,16 +30342,16 @@
   "spread_pick": "CIN +16.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "CIN +550 / BYU -800",
   "fd_ml": "CIN +530 / BYU -720",
   "kalshi_ml": "BYU 87%",
   "model_ml": "BYU 87%",
   "ml_pick": "BYU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "CIN 10, BYU 42",
+  "result_context": "Line was right: 14-10 at half, then BYU pulled away to win by 32",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30359,7 +30375,7 @@
    "sos_rank_home": null,
    "open_line_home": -14,
    "public_bets_pct_home": 54,
-   "close_line_home": null,
+   "close_line_home": -16.5,
    "last5_margin_away": -7.8,
    "last5_margin_home": 2.8,
    "streak_away": 1,
@@ -30375,7 +30391,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.189
   },
-  "note": "BYU at home with the altitude is about 16 points better than a Cincinnati team that has lost four of its last six, so my number is BYU -16 and the Cougars to win. Only a half point of value on Cincinnati +16.5, basically a coin flip."
+  "note": "BYU at home with the altitude is about 16 points better than a Cincinnati team that has lost four of its last six, so my number is BYU -16 and the Cougars to win. Only a half point of value on Cincinnati +16.5, basically a coin flip.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-USC-UCLA",
@@ -30394,16 +30411,16 @@
   "spread_pick": "USC -5.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "USC -205 / UCLA +170",
   "fd_ml": "USC -194 / UCLA +162",
   "kalshi_ml": "USC 72%",
   "model_ml": "USC 61%",
   "ml_pick": "USC",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "USC 45, UCLA 10",
+  "result_context": "Blowout: USC led 28-3 at half and won by 35",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -30427,7 +30444,7 @@
    "sos_rank_home": null,
    "open_line_home": 7,
    "public_bets_pct_home": 57,
-   "close_line_home": null,
+   "close_line_home": 5.5,
    "last5_margin_away": 0.6,
    "last5_margin_home": 13.0,
    "streak_away": 1,
@@ -30443,7 +30460,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.272
   },
-  "note": "UCLA is 10-1 and the ratings call this close, but Nico Iamaleava is out for the year and backup Ty Dieffenbach is questionable, so my number is USC -4 and the Trojans to win. The raw lean was UCLA +5.5 by 1.5, but L011 flipped it to USC -5.5, since the QB situation is a real reason the ratings are behind."
+  "note": "UCLA is 10-1 and the ratings call this close, but Nico Iamaleava is out for the year and backup Ty Dieffenbach is questionable, so my number is USC -4 and the Trojans to win. The raw lean was UCLA +5.5 by 1.5, but L011 flipped it to USC -5.5, since the QB situation is a real reason the ratings are behind.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-MSU-RUTG",
@@ -30462,16 +30480,16 @@
   "spread_pick": "MSU -2.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MSU -135 / RUTG +114",
   "fd_ml": "MSU -142 / RUTG +120",
   "kalshi_ml": "MSU 56%",
   "model_ml": "MSU 56%",
   "ml_pick": "MSU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "MSU 25, RUTG 21",
+  "result_context": "Close win: Michigan State won on an 11-yd TD with 0:27 left despite 3 INTs",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -30495,7 +30513,7 @@
    "sos_rank_home": null,
    "open_line_home": 3,
    "public_bets_pct_home": 54,
-   "close_line_home": null,
+   "close_line_home": 2.5,
    "last5_margin_away": -11.4,
    "last5_margin_home": -17.2,
    "streak_away": -2,
@@ -30511,7 +30529,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Two bad teams: Michigan State has lost two straight without QB Alessio Milivojevic and Rutgers just upset Penn State, so my number is MSU -2 with the Spartans to win. The raw lean was Rutgers +2.5 by a half point, but L011 flipped it to MSU -2.5."
+  "note": "Two bad teams: Michigan State has lost two straight without QB Alessio Milivojevic and Rutgers just upset Penn State, so my number is MSU -2 with the Spartans to win. The raw lean was Rutgers +2.5 by a half point, but L011 flipped it to MSU -2.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-OKLA-MIZZ",
@@ -30530,16 +30549,16 @@
   "spread_pick": "OKLA +2.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "OKLA +105 / MIZZ -125",
   "fd_ml": "OKLA +104 / MIZZ -122",
   "kalshi_ml": "MIZZ 52%",
   "model_ml": "MIZZ 51%",
   "ml_pick": "MIZZ",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "OKLA 34, MIZZ 31",
+  "result_context": "Close win: Oklahoma rallied from 20-7 down and won on a FG with 1:49 left",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30563,7 +30582,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 51,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 7.0,
    "last5_margin_home": -6.2,
    "streak_away": 3,
@@ -30579,7 +30598,8 @@
    "epa_net_away": 0.228,
    "epa_net_home": 0.198
   },
-  "note": "FPI calls this basically even, and Oklahoma has won three straight while Missouri is 1-2 in its last three, so my number is MIZZ -0.5 with the Tigers barely winning at home. FD's +2.5 is a point better than DK, so Oklahoma +2.5 is a 2-point lean, but most of that is the book's number, not a real read."
+  "note": "FPI calls this basically even, and Oklahoma has won three straight while Missouri is 1-2 in its last three, so my number is MIZZ -0.5 with the Tigers barely winning at home. FD's +2.5 is a point better than DK, so Oklahoma +2.5 is a 2-point lean, but most of that is the book's number, not a real read.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-CFB-BSU-CSU",
@@ -30598,16 +30618,16 @@
   "spread_pick": "BSU -21.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "BSU -1800 / CSU +1000",
   "fd_ml": "BSU -2000 / CSU +1060",
   "kalshi_ml": "BSU 92%",
   "model_ml": "BSU 93%",
   "ml_pick": "BSU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BSU 49, CSU 28",
+  "result_context": "Hook: Boise led 42-21 late and won by 21, half a point short of -21.5",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -30631,7 +30651,7 @@
    "sos_rank_home": null,
    "open_line_home": 21,
    "public_bets_pct_home": 42,
-   "close_line_home": null,
+   "close_line_home": 21.5,
    "last5_margin_away": 10.2,
    "last5_margin_home": -21.8,
    "streak_away": -1,
@@ -30647,7 +30667,8 @@
    "epa_net_away": 0.171,
    "epa_net_home": null
   },
-  "note": "Boise is about 23 points better on paper, but they're already set for the Mountain West title game Dec. 4 and playing at altitude, so my number is BSU -20.5 with the Broncos to win. The raw lean was Colorado State +21.5 by a point, but L011 flipped it to Boise -21.5."
+  "note": "Boise is about 23 points better on paper, but they're already set for the Mountain West title game Dec. 4 and playing at altitude, so my number is BSU -20.5 with the Broncos to win. The raw lean was Colorado State +21.5 by a point, but L011 flipped it to Boise -21.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-KU-OKST",
@@ -30666,16 +30687,16 @@
   "spread_pick": "OKST -5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "KU +185 / OKST -225",
   "fd_ml": "KU +184 / OKST -220",
   "kalshi_ml": "OKST 66%",
   "model_ml": "OKST 69%",
   "ml_pick": "OKST",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "KU 47, OKST 49",
+  "result_context": "Overtime: tied 34-34 after Kansas missed a 45-yd FG at the end of regulation; OSU won by 2 in 2OT",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30699,7 +30720,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": 73,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": 3.0,
    "last5_margin_home": 9.4,
    "streak_away": -1,
@@ -30715,7 +30736,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI has Oklahoma State about 7.5 better at home and the Pokes have won two of their last three, so my number is OKST -7 with Oklahoma State to win. 73% of bets are on Oklahoma State and DK dropped to 5.5, so it's only a 1.5-point lean on OKST -5.5."
+  "note": "FPI has Oklahoma State about 7.5 better at home and the Pokes have won two of their last three, so my number is OKST -7 with Oklahoma State to win. 73% of bets are on Oklahoma State and DK dropped to 5.5, so it's only a 1.5-point lean on OKST -5.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-PUR-IU",
@@ -30734,16 +30756,16 @@
   "spread_pick": "IU -23.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "PUR +1200 / IU -2400",
   "fd_ml": "PUR +1160 / IU -2800",
   "kalshi_ml": "IU 94%",
   "model_ml": "IU 96%",
   "ml_pick": "IU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "PUR 14, IU 41",
+  "result_context": "Garbage time: Indiana led 27-0 after three; Purdue's two late TDs cut it to 27, still a cover",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30767,7 +30789,7 @@
    "sos_rank_home": null,
    "open_line_home": -22,
    "public_bets_pct_home": 58,
-   "close_line_home": null,
+   "close_line_home": -23.5,
    "last5_margin_away": -16.8,
    "last5_margin_home": 4.2,
    "streak_away": -5,
@@ -30783,7 +30805,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.287
   },
-  "note": "Purdue has lost five straight by almost 17 a game and FPI has Indiana by about 24, so my number is IU -24.5 and the Hoosiers to win. That's only a point of value on IU -23.5, and it's a lot to lay in a rivalry game."
+  "note": "Purdue has lost five straight by almost 17 a game and FPI has Indiana by about 24, so my number is IU -24.5 and the Hoosiers to win. That's only a point of value on IU -23.5, and it's a lot to lay in a rivalry game.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-TENN-VAN",
@@ -30802,16 +30825,16 @@
   "spread_pick": "TENN -13.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "TENN -550 / VAN +410",
   "fd_ml": "TENN -580 / VAN +430",
   "kalshi_ml": "TENN 83%",
   "model_ml": "TENN 87%",
   "ml_pick": "TENN",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TENN 26, VAN 12",
+  "result_context": "Close win, Injury: Tennessee QB Faizon Brandon left in Q1 (knee); up 26-3, then a Vandy pick-six and late FG left the cover by half a point",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30835,7 +30858,7 @@
    "sos_rank_home": null,
    "open_line_home": 13,
    "public_bets_pct_home": 40,
-   "close_line_home": null,
+   "close_line_home": 13.5,
    "last5_margin_away": 14.0,
    "last5_margin_home": -9.4,
    "streak_away": 3,
@@ -30851,7 +30874,8 @@
    "epa_net_away": 0.31,
    "epa_net_home": null
   },
-  "note": "FPI makes Tennessee 15 points better and Vanderbilt is without starting QB Blaze Berlowitz, so my number is TENN -16 with the Vols to win. That's 2.5 points on Tennessee -13.5, but RB DeSean Bishop and LB Arion Carter are both questionable, so it's a lean, not a play."
+  "note": "FPI makes Tennessee 15 points better and Vanderbilt is without starting QB Blaze Berlowitz, so my number is TENN -16 with the Vols to win. That's 2.5 points on Tennessee -13.5, but RB DeSean Bishop and LB Arion Carter are both questionable, so it's a lean, not a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-WASH-ORE",
@@ -30870,16 +30894,16 @@
   "spread_pick": "ORE -13.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "WASH +455 / ORE -625",
   "fd_ml": "WASH +430 / ORE -580",
   "kalshi_ml": "ORE 82%",
   "model_ml": "ORE 87%",
   "ml_pick": "ORE",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "WASH 33, ORE 27",
+  "result_context": "Bad read, Overtime: Washington led 27-13 in Q4, Oregon tied it with 1:09 left, then Washington won in 2OT",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -30903,7 +30927,7 @@
    "sos_rank_home": null,
    "open_line_home": -13.5,
    "public_bets_pct_home": 58,
-   "close_line_home": null,
+   "close_line_home": -13.5,
    "last5_margin_away": 5.2,
    "last5_margin_home": 14.4,
    "streak_away": 2,
@@ -30919,7 +30943,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.224
   },
-  "note": "Oregon has won four straight with Dylan Raiola under center, by 25 a game over the last three, and FPI has them about 16 better than a Washington team missing three running backs and its kicker. My number is ORE -16, so Ducks -13.5 and to win."
+  "note": "Oregon has won four straight with Dylan Raiola under center, by 25 a game over the last three, and FPI has them about 16 better than a Washington team missing three running backs and its kicker. My number is ORE -16, so Ducks -13.5 and to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-AUB-ALA",
@@ -30938,16 +30963,16 @@
   "spread_pick": "ALA -14.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "AUB +490 / ALA -675",
   "fd_ml": "AUB +530 / ALA -750",
   "kalshi_ml": "ALA 81%",
   "model_ml": "ALA 88%",
   "ml_pick": "ALA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "AUB 30, ALA 23",
+  "result_context": "Bad read: Auburn outscored Alabama 9-0 in the fourth and won outright as a 14.5-pt dog",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -30971,7 +30996,7 @@
    "sos_rank_home": null,
    "open_line_home": -14,
    "public_bets_pct_home": 48,
-   "close_line_home": null,
+   "close_line_home": -14.5,
    "last5_margin_away": 5.2,
    "last5_margin_home": 15.0,
    "streak_away": 3,
@@ -30987,7 +31012,8 @@
    "epa_net_away": null,
    "epa_net_home": 0.369
   },
-  "note": "FPI has Alabama about 17 better and the Tide have won four straight, so my number is ALA -16.5 with Bama to win. That's 2 points on Alabama -14.5, but it's an Iron Bowl with a two-touchdown number, so it's a lean, not a play."
+  "note": "FPI has Alabama about 17 better and the Tide have won four straight, so my number is ALA -16.5 with Bama to win. That's 2 points on Alabama -14.5, but it's an Iron Bowl with a two-touchdown number, so it's a lean, not a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-PITT-CAL",
@@ -31006,16 +31032,16 @@
   "spread_pick": "PITT -9.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "PITT -355 / CAL +280",
   "fd_ml": "PITT -350 / CAL +280",
   "kalshi_ml": "PITT 76%",
   "model_ml": "PITT 77%",
   "ml_pick": "PITT",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "PITT 17, CAL 41",
+  "result_context": "Bad read, Turnovers / special teams: Cal returned two interceptions for TDs and won by 24",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31039,7 +31065,7 @@
    "sos_rank_home": null,
    "open_line_home": 8,
    "public_bets_pct_home": 32,
-   "close_line_home": null,
+   "close_line_home": 9.5,
    "last5_margin_away": -10.0,
    "last5_margin_home": -27.8,
    "streak_away": -2,
@@ -31055,7 +31081,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Cal has lost five straight by almost 28 a game, but Pitt is flying across the country without QB Mason Heintschel and just lost by 32 at Louisville, so my number is PITT -10.5 with the Panthers to win. Only a point of value on Pitt -9.5."
+  "note": "Cal has lost five straight by almost 28 a game, but Pitt is flying across the country without QB Mason Heintschel and just lost by 32 at Louisville, so my number is PITT -10.5 with the Panthers to win. Only a point of value on Pitt -9.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CFB-ASU-ARIZ",
@@ -31074,16 +31101,16 @@
   "spread_pick": "ARIZ -8.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "ASU +250 / ARIZ -310",
   "fd_ml": "ASU +250 / ARIZ -310",
   "kalshi_ml": "ARIZ 72%",
   "model_ml": "ARIZ 78%",
   "ml_pick": "ARIZ",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ASU 21, ARIZ 42",
+  "result_context": "Garbage time: Arizona led 42-7 at half and coasted; ASU's last 14 points only trimmed the margin to 21",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -31107,7 +31134,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": 61,
-   "close_line_home": null,
+   "close_line_home": -9.5,
    "last5_margin_away": 4.8,
    "last5_margin_home": 7.0,
    "streak_away": -1,
@@ -31123,7 +31150,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI has Arizona about 11 points better and Arizona State is missing three receivers, so my number is ARIZ -11 and the Wildcats to win. FD is still at 8.5 while DK moved to 9.5, so Arizona -8.5 at FD."
+  "note": "FPI has Arizona about 11 points better and Arizona State is missing three receivers, so my number is ARIZ -11 and the Wildcats to win. FD is still at 8.5 while DK moved to 9.5, so Arizona -8.5 at FD.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-CFB-BAY-HOU",
@@ -31142,16 +31170,16 @@
   "spread_pick": "HOU -3.5 (FD)",
   "spread_side": "home",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "BAY +145 / HOU -175",
   "fd_ml": "BAY +138 / HOU -166",
   "kalshi_ml": "HOU 60%",
   "model_ml": "HOU 61%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BAY 27, HOU 30",
+  "result_context": "Hook: Houston tied it with 53 seconds left and won on a 50-yd FG at the buzzer, by 3 vs the -3.5 line",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31175,7 +31203,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 54,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 2.2,
    "last5_margin_home": -1.0,
    "streak_away": -2,
@@ -31191,7 +31219,8 @@
    "epa_net_away": 0.192,
    "epa_net_home": null
   },
-  "note": "FPI and I both have Houston by about 4 at home, so my number is HOU -4 with the Cougars to win. The line slipped from 4.5 to 3.5 even with slightly more bets on Houston, so it's only a half-point lean on Houston -3.5."
+  "note": "FPI and I both have Houston by about 4 at home, so my number is HOU -4 with the Cougars to win. The line slipped from 4.5 to 3.5 even with slightly more bets on Houston, so it's only a half-point lean on Houston -3.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-CBB-CAL-MINN",
@@ -31210,16 +31239,16 @@
   "spread_pick": "MINN -6.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "CAL +250 / MINN -310",
   "fd_ml": "CAL +235 / MINN -295",
   "kalshi_ml": "MINN 75%",
   "model_ml": "MINN 79%",
   "ml_pick": "MINN",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "CAL 66, MINN 54",
+  "result_context": "Line was right: Minnesota's first loss; Cal broke a 48-46 game with a 12-1 run (neutral site in Sioux Falls)",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -31243,7 +31272,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": 67,
-   "close_line_home": null,
+   "close_line_home": -7.5,
    "last5_margin_away": 10.0,
    "last5_margin_home": 19.6,
    "streak_away": 3,
@@ -31259,7 +31288,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Minnesota is 7-0 and Torvik has them about 8 points better than a Cal team that has played all seven games at home and lost to the only two good teams it faced. My number is MINN -9, so Gophers -6.5 at FD and to win."
+  "note": "Minnesota is 7-0 and Torvik has them about 8 points better than a Cal team that has played all seven games at home and lost to the only two good teams it faced. My number is MINN -9, so Gophers -6.5 at FD and to win.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-NBA-ORL-WAS",
@@ -31278,16 +31308,16 @@
   "spread_pick": "WAS +3.5 (FD)",
   "spread_side": "home",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "ORL -167 / WAS +140",
   "fd_ml": "ORL -176 / WAS +148",
   "kalshi_ml": "ORL 59%",
   "model_ml": "WAS 53%",
   "ml_pick": "WAS",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "ORL 116, WAS 91",
+  "result_context": "Blowout, Injury: Anthony Davis out (illness); Orlando led 68-38 at half",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -31311,7 +31341,7 @@
    "sos_rank_home": null,
    "open_line_home": 3.5,
    "public_bets_pct_home": 45,
-   "close_line_home": null,
+   "close_line_home": 3.5,
    "last5_margin_away": -6.2,
    "last5_margin_home": -0.6,
    "streak_away": -2,
@@ -31327,7 +31357,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Net ratings actually have Washington slightly ahead at home, and the Wizards beat Orlando by 20 here last week with Banchero already out, so my number is WAS -1 and the Wizards to win. That's 4.5 points on Washington +3.5, but per L010 I can't name what the market is missing, so it's a lean, not a play."
+  "note": "Net ratings actually have Washington slightly ahead at home, and the Wizards beat Orlando by 20 here last week with Banchero already out, so my number is WAS -1 and the Wizards to win. That's 4.5 points on Washington +3.5, but per L010 I can't name what the market is missing, so it's a lean, not a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-NBA-BKN-CHA",
@@ -31346,16 +31377,16 @@
   "spread_pick": "BKN +6.5 (FD)",
   "spread_side": "away",
   "spread_edge": 3.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "BKN +197 / CHA -238",
   "fd_ml": "BKN +198 / CHA -240",
   "kalshi_ml": "CHA 68%",
   "model_ml": "CHA 60%",
   "ml_pick": "CHA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "BKN 118, CHA 116",
+  "result_context": "Brooklyn led by 14 with 4 minutes left and won outright; Diabate late scratch for Charlotte",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -31379,7 +31410,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 64,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": -15.0,
    "last5_margin_home": -6.8,
    "streak_away": -1,
@@ -31395,7 +31426,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have these two about even, and even giving Charlotte a bump for Brooklyn's back-to-back after a 24-point loss in Toronto, my number is CHA -3 with the Hornets to win. That's 3.5 points on Brooklyn +6.5, but L010 says a gap that big without a clear reason is a lean, not a play."
+  "note": "Ratings have these two about even, and even giving Charlotte a bump for Brooklyn's back-to-back after a 24-point loss in Toronto, my number is CHA -3 with the Hornets to win. That's 3.5 points on Brooklyn +6.5, but L010 says a gap that big without a clear reason is a lean, not a play.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-28-NBA-IND-CHI",
@@ -31414,16 +31446,16 @@
   "spread_pick": "CHI -2.5 (FD)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "IND +119 / CHI -141",
   "fd_ml": "IND +122 / CHI -144",
   "kalshi_ml": "CHI 56%",
   "model_ml": "CHI 61%",
   "ml_pick": "CHI",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "IND 107, CHI 108",
+  "result_context": "Close loss, Injury: Giddey a late scratch; Chicago came back from 17 down and won by 1, short of -2.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31447,7 +31479,7 @@
    "sos_rank_home": null,
    "open_line_home": -2.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": -10.0,
    "last5_margin_home": 7.2,
    "streak_away": -1,
@@ -31463,7 +31495,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Indiana is on the second night of a back-to-back after getting blown out by Philly, still without Haliburton and with three more guys as game-time decisions, so my number is CHI -3.5 with the Bulls to win. Only a point of edge on Chicago -2.5."
+  "note": "Indiana is on the second night of a back-to-back after getting blown out by Philly, still without Haliburton and with three more guys as game-time decisions, so my number is CHI -3.5 with the Bulls to win. Only a point of edge on Chicago -2.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-NBA-OKC-MIL",
@@ -31482,16 +31515,16 @@
   "spread_pick": "MIL +11.5 (DK)",
   "spread_side": "home",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "OKC -561 / MIL +420",
   "fd_ml": "OKC -590 / MIL +440",
   "kalshi_ml": "OKC 83%",
   "model_ml": "OKC 86%",
   "ml_pick": "OKC",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "OKC 111, MIL 119",
+  "result_context": "Milwaukee won outright behind Kel'el Ware's 30; OKC short-handed, fourth straight loss",
   "lessons_applied": "L001",
   "official": false,
   "features": {
@@ -31515,7 +31548,7 @@
    "sos_rank_home": null,
    "open_line_home": 11.5,
    "public_bets_pct_home": 51,
-   "close_line_home": null,
+   "close_line_home": 11.5,
    "last5_margin_away": -4.2,
    "last5_margin_home": -6.0,
    "streak_away": -3,
@@ -31531,7 +31564,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Milwaukee is 2-18 and on the second night of a back-to-back, so my number is OKC -13 with the Thunder to win. The raw lean was Thunder -11.5 by 1.5, but L001 says pass on a big favorite missing a top-2 guy (Holmgren and Jalen Williams are both out), so I flipped to Bucks +11.5."
+  "note": "Milwaukee is 2-18 and on the second night of a back-to-back, so my number is OKC -13 with the Thunder to win. The raw lean was Thunder -11.5 by 1.5, but L001 says pass on a big favorite missing a top-2 guy (Holmgren and Jalen Williams are both out), so I flipped to Bucks +11.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-28-NBA-PHI-HOU",
@@ -31550,16 +31584,16 @@
   "spread_pick": "HOU -12.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "PHI +396 / HOU -521",
   "fd_ml": "PHI +400 / HOU -520",
   "kalshi_ml": "HOU 80%",
   "model_ml": "HOU 87%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "PHI 93, HOU 131",
+  "result_context": "Blowout, Garbage time, Back-to-back: Philly without Embiid, James and Brown; Houston led by 42",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31583,7 +31617,7 @@
    "sos_rank_home": null,
    "open_line_home": -11.5,
    "public_bets_pct_home": 30,
-   "close_line_home": null,
+   "close_line_home": -12.5,
    "last5_margin_away": 4.4,
    "last5_margin_home": 2.4,
    "streak_away": 2,
@@ -31599,6 +31633,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Houston is rested and healthy while Philly is on a back-to-back with Jaylen Brown still listed out and Embiid a game-time call, so my number is HOU -13.5 with the Rockets to win. 70% of bets are on the Sixers but the line went from 11.5 to 12.5, so a small lean on Houston -12.5."
+  "note": "Houston is rested and healthy while Philly is on a back-to-back with Jaylen Brown still listed out and Embiid a game-time call, so my number is HOU -13.5 with the Rockets to win. 70% of bets are on the Sixers but the line went from 11.5 to 12.5, so a small lean on Houston -12.5.",
+  "clv": 0.0
  }
 ]
