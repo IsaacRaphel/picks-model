@@ -268,5 +268,15 @@
   "fd_odds": "-120",
   "kalshi_odds": "-108",
   "result": "L"
+ },
+ {
+  "id": "2026-11-29-potd",
+  "date": "2026-11-29",
+  "kind": "Pick of the day",
+  "pick": "HOU -6.5",
+  "dk_odds": "-114",
+  "fd_odds": "-110",
+  "kalshi_odds": "-104",
+  "result": "pending"
  }
 ]
