@@ -31653,16 +31653,16 @@
   "spread_pick": "IND +5.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "NYG -245 / IND +205",
   "fd_ml": "NYG -250 / IND +205",
   "kalshi_ml": "NYG 70%",
   "model_ml": "NYG 59%",
   "ml_pick": "NYG",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NYG 34, IND 30",
+  "result_context": "Close win, Turnovers / special teams: IND covered +5.5 losing by 4; the Colts' 20-0 run put them up 30-20 before Gipson's 67-yd punt-return TD at 6:48 won it for NYG; Richardson's first start in two years",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -31686,7 +31686,7 @@
    "sos_rank_home": 12,
    "open_line_home": 7,
    "public_bets_pct_home": 31,
-   "close_line_home": null,
+   "close_line_home": 4.5,
    "last5_margin_away": 1.8,
    "last5_margin_home": -13.2,
    "streak_away": 1,
@@ -31702,7 +31702,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI makes this about a pick'em, but Indy waived Daniel Jones and Anthony Richardson is making his first start in almost two years, so my number is NYG -3 with the Giants to win. The line still dropped from 7 to 5.5 with 69% of bets on New York, and the Giants' record is better than their ratings, so Colts +5.5."
+  "note": "FPI makes this about a pick'em, but Indy waived Daniel Jones and Anthony Richardson is making his first start in almost two years, so my number is NYG -3 with the Giants to win. The line still dropped from 7 to 5.5 with 69% of bets on New York, and the Giants' record is better than their ratings, so Colts +5.5.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-29-NFL-ATL-MIN",
@@ -31721,16 +31722,16 @@
   "spread_pick": "MIN -6.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MIN -288 / ATL +236",
   "fd_ml": "MIN -335 / ATL +270",
   "kalshi_ml": "MIN 74%",
   "model_ml": "MIN 72%",
   "ml_pick": "MIN",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ATL 14, MIN 28",
+  "result_context": "Turnovers / special teams: 99-yd opening kickoff-return TD for ATL, tied early in Q4, then Penix's 3 INTs and a lost fumble handed MIN two late TDs",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31754,7 +31755,7 @@
    "sos_rank_home": 8,
    "open_line_home": -7,
    "public_bets_pct_home": 72,
-   "close_line_home": null,
+   "close_line_home": -6.5,
    "last5_margin_away": -10.8,
    "last5_margin_home": -4.0,
    "streak_away": -2,
@@ -31770,7 +31771,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Minnesota has the league's best pressure rate and Michael Penix completes 35% of his passes under pressure, so the Vikings to win and my number is MIN -8. Atlanta is off a bye and the line slipped from 7 to 6.5 with 72% of bets on Minnesota, which L012 flags, but the ratings back the Vikings, so it's a small edge on Vikings -6.5."
+  "note": "Minnesota has the league's best pressure rate and Michael Penix completes 35% of his passes under pressure, so the Vikings to win and my number is MIN -8. Atlanta is off a bye and the line slipped from 7 to 6.5 with 72% of bets on Minnesota, which L012 flags, but the ratings back the Vikings, so it's a small edge on Vikings -6.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-BAL-HOU",
@@ -31789,16 +31791,16 @@
   "spread_pick": "HOU -6.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "HOU -329 / BAL +265",
   "fd_ml": "HOU -300 / BAL +245",
   "kalshi_ml": "HOU 73%",
   "model_ml": "HOU 75%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BAL 23, HOU 26",
+  "result_context": "Overtime, Line was right: HOU trailed 23-13 in Q4, tied it with 3:00 left and won on a 57-yd FG in OT, never near -6.5; Brissett started for BAL with Lamar out, Will Anderson Jr. left in Q1 (eye)",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -31822,7 +31824,7 @@
    "sos_rank_home": 20,
    "open_line_home": -6.5,
    "public_bets_pct_home": 68,
-   "close_line_home": null,
+   "close_line_home": -6.5,
    "last5_margin_away": -15.2,
    "last5_margin_home": 7.8,
    "streak_away": -6,
@@ -31838,7 +31840,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Baltimore has lost six straight, and Jacoby Brissett has been hit more than almost any QB while now facing NFL sack leader Will Anderson Jr. FPI makes Houston about 10 points better at home even without Danielle Hunter, so my number is HOU -9 with the Texans to win, and I like Texans -6.5 under the key number of 7."
+  "note": "Baltimore has lost six straight, and Jacoby Brissett has been hit more than almost any QB while now facing NFL sack leader Will Anderson Jr. FPI makes Houston about 10 points better at home even without Danielle Hunter, so my number is HOU -9 with the Texans to win, and I like Texans -6.5 under the key number of 7.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-NO-CIN",
@@ -31857,16 +31860,16 @@
   "spread_pick": "NO +9.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "CIN -553 / NO +420",
   "fd_ml": "CIN -590 / NO +440",
   "kalshi_ml": "CIN 83%",
   "model_ml": "CIN 74%",
   "ml_pick": "CIN",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NO 9, CIN 19",
+  "result_context": "Hook, Weather: steady rain; NO's TD with 0:45 left cut 19-3 to 19-9, the 2-pt try failed and CIN covered -9.5 by the half point; NO 0-for-3 in the red zone, turned it over on downs at the 1",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -31890,7 +31893,7 @@
    "sos_rank_home": 30,
    "open_line_home": -10,
    "public_bets_pct_home": 63,
-   "close_line_home": null,
+   "close_line_home": -9.5,
    "last5_margin_away": -1.8,
    "last5_margin_home": 12.8,
    "streak_away": -2,
@@ -31906,7 +31909,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Cincinnati is the better team and should win, but steady rain should slow the game down and Tee Higgins is questionable, so my number is CIN -8.5. That's a 1-point lean on Saints +9.5; L011 says lay the favorite but the ratings match the line, so they cancel out and I kept the raw lean."
+  "note": "Cincinnati is the better team and should win, but steady rain should slow the game down and Tee Higgins is questionable, so my number is CIN -8.5. That's a 1-point lean on Saints +9.5; L011 says lay the favorite but the ratings match the line, so they cancel out and I kept the raw lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-NYJ-MIA",
@@ -31925,16 +31929,16 @@
   "spread_pick": "NYJ -5.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "NYJ -280 / MIA +228",
   "fd_ml": "NYJ -270 / MIA +220",
   "kalshi_ml": "NYJ 71%",
   "model_ml": "NYJ 64%",
   "ml_pick": "NYJ",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NYJ 23, MIA 12",
+  "result_context": "Turnovers / special teams: NYJ led 17-3 at half, a 93-yd kickoff return set up a TD; MIA's late TD didn't matter",
   "lessons_applied": "L006,L011",
   "official": false,
   "features": {
@@ -31958,7 +31962,7 @@
    "sos_rank_home": 5,
    "open_line_home": 4,
    "public_bets_pct_home": 53,
-   "close_line_home": null,
+   "close_line_home": 5.5,
    "last5_margin_away": -9.4,
    "last5_margin_home": -6.2,
    "streak_away": 1,
@@ -31974,7 +31978,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Miami is 1-9 and starting backup Kyle McCord, who still hasn't thrown a touchdown pass, so the Jets to win. My number NYJ -5 leaned a half point to the Dolphins +5.5, but L006 and L011 say don't back a team missing its starting QB on a tiny dog edge, so Jets -5.5."
+  "note": "Miami is 1-9 and starting backup Kyle McCord, who still hasn't thrown a touchdown pass, so the Jets to win. My number NYJ -5 leaned a half point to the Dolphins +5.5, but L006 and L011 say don't back a team missing its starting QB on a tiny dog edge, so Jets -5.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-TEN-JAX",
@@ -31993,16 +31998,16 @@
   "spread_pick": "JAX -13.5 (DK)",
   "spread_side": "home",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "JAX -870 / TEN +596",
   "fd_ml": "JAX -1100 / TEN +700",
   "kalshi_ml": "JAX 88%",
   "model_ml": "JAX 85%",
   "ml_pick": "JAX",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TEN 20, JAX 37",
+  "result_context": "JAX led 28-10 at half; TEN turned it over on downs on all three Q4 drives and two late Little FGs stretched it to 17",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32026,7 +32031,7 @@
    "sos_rank_home": 22,
    "open_line_home": -14,
    "public_bets_pct_home": 50,
-   "close_line_home": null,
+   "close_line_home": -13.5,
    "last5_margin_away": -8.4,
    "last5_margin_home": 13.4,
    "streak_away": -4,
@@ -32042,7 +32047,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Jacksonville has scored at least 34 in seven straight home games and Tennessee has allowed 134 points in its last three, so the Jaguars to win easily. My number is JAX -14, just a half-point lean on Jaguars -13.5 at DraftKings, staying under the 14."
+  "note": "Jacksonville has scored at least 34 in seven straight home games and Tennessee has allowed 134 points in its last three, so the Jaguars to win easily. My number is JAX -14, just a half-point lean on Jaguars -13.5 at DraftKings, staying under the 14.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-NE-LAC",
@@ -32061,16 +32067,16 @@
   "spread_pick": "LAC +3.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "NE -174 / LAC +146",
   "fd_ml": "NE -166 / LAC +140",
   "kalshi_ml": "NE 62%",
   "model_ml": "NE 54%",
   "ml_pick": "NE",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NE 35, LAC 10",
+  "result_context": "Blowout, Line was right: backup QBs on both sides (DeVito for NE, Uiagalelei for LAC with Herbert out); line flipped to NE -3.5 and Stevenson scored 4 TDs",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32094,7 +32100,7 @@
    "sos_rank_home": 6,
    "open_line_home": -3.5,
    "public_bets_pct_home": 44,
-   "close_line_home": null,
+   "close_line_home": 3.5,
    "last5_margin_away": -7.4,
    "last5_margin_home": -10.6,
    "streak_away": -2,
@@ -32110,7 +32116,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say LAC -3, but both teams are down to backups (Tommy DeVito for Drake Maye, DJ Uiagalelei for Justin Herbert) and Herbert is the bigger loss, so my number is NE -1.5 with the Patriots to win. The line swung 7 points from LAC -3.5 to NE -3.5, which looks like too much, so Chargers +3.5 over the key number."
+  "note": "Ratings say LAC -3, but both teams are down to backups (Tommy DeVito for Drake Maye, DJ Uiagalelei for Justin Herbert) and Herbert is the bigger loss, so my number is NE -1.5 with the Patriots to win. The line swung 7 points from LAC -3.5 to NE -3.5, which looks like too much, so Chargers +3.5 over the key number.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-WAS-ARI",
@@ -32129,16 +32136,16 @@
   "spread_pick": "WAS -6.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "WAS -327 / ARI +265",
   "fd_ml": "WAS -320 / ARI +260",
   "kalshi_ml": "WAS 74%",
   "model_ml": "WAS 67%",
   "ml_pick": "WAS",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WAS 27, ARI 17",
+  "result_context": "Turnovers / special teams: ARI had 6 turnovers incl. a fumbled kickoff returned for a TD; ARI's TD at 1:53 cut 17 to 10, still a WAS cover",
   "lessons_applied": "L006,L011",
   "official": false,
   "features": {
@@ -32162,7 +32169,7 @@
    "sos_rank_home": 1,
    "open_line_home": 7,
    "public_bets_pct_home": 38,
-   "close_line_home": null,
+   "close_line_home": 6.5,
    "last5_margin_away": 1.8,
    "last5_margin_home": -16.0,
    "streak_away": 2,
@@ -32178,7 +32185,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say WAS -3, but Arizona is starting Josh Johnson for the injured Carson Beck, just fired its defensive coordinator and has lost 11 straight at home, so my number is WAS -6 with Washington to win. That leaned a half point to Arizona +6.5, but L006 and L011 say don't back a team without its starting QB on a tiny dog edge, so Commanders -6.5."
+  "note": "Ratings say WAS -3, but Arizona is starting Josh Johnson for the injured Carson Beck, just fired its defensive coordinator and has lost 11 straight at home, so my number is WAS -6 with Washington to win. That leaned a half point to Arizona +6.5, but L006 and L011 say don't back a team without its starting QB on a tiny dog edge, so Commanders -6.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-SEA-SF",
@@ -32197,16 +32205,16 @@
   "spread_pick": "SF +1.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "SEA -123 / SF +104",
   "fd_ml": "SEA -118 / SF +100",
   "kalshi_ml": "SEA 53%",
   "model_ml": "SF 53%",
   "ml_pick": "SF",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "SEA 17, SF 20",
+  "result_context": "Close win, Injury: Mac Jones (Purdy out) rallied SF from 17-3, FG with 3:04 left; Darnold intercepted to end it, SF had 9 sacks",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32230,7 +32238,7 @@
    "sos_rank_home": 26,
    "open_line_home": -2,
    "public_bets_pct_home": 63,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 3.8,
    "last5_margin_home": 9.8,
    "streak_away": 2,
@@ -32246,7 +32254,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say SF -5, but Brock Purdy is out and Mac Jones starts, so my number is SF -1 with the 9-1 49ers still winning at home in the rain. The line flipped 3.5 points to Seattle even with 63% of bets on San Francisco, but Jones went 5-3 as the starter last year and Seattle is missing two O-line starters, so 49ers +1.5."
+  "note": "Ratings say SF -5, but Brock Purdy is out and Mac Jones starts, so my number is SF -1 with the 9-1 49ers still winning at home in the rain. The line flipped 3.5 points to Seattle even with 63% of bets on San Francisco, but Jones went 5-3 as the starter last year and Seattle is missing two O-line starters, so 49ers +1.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NFL-LV-CLE",
@@ -32265,16 +32274,16 @@
   "spread_pick": "LV +5.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "CLE -286 / LV +234",
   "fd_ml": "CLE -255 / LV +210",
   "kalshi_ml": "CLE 70%",
   "model_ml": "CLE 64%",
   "ml_pick": "CLE",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "LV 16, CLE 13",
+  "result_context": "Weather, Turnovers / special teams, Injury: rainy night; Corley's 2nd-half kickoff fumble set up an LV TD, Watson carted off late and Sanders failed on 4th down at ~1:00",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32298,7 +32307,7 @@
    "sos_rank_home": 27,
    "open_line_home": -5,
    "public_bets_pct_home": 51,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": -10.4,
    "last5_margin_home": -2.6,
    "streak_away": -3,
@@ -32314,7 +32323,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Cleveland is off a bye, has covered six straight home games and gets rookie Fernando Mendoza in the rain, so the Browns to win and my number is CLE -5. That's a half-point lean on Raiders +5.5; L011 says lay the favorite but the ratings lean Las Vegas, so they cancel out and I kept the raw lean."
+  "note": "Cleveland is off a bye, has covered six straight home games and gets rookie Fernando Mendoza in the rain, so the Browns to win and my number is CLE -5. That's a half-point lean on Raiders +5.5; L011 says lay the favorite but the ratings lean Las Vegas, so they cancel out and I kept the raw lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-MIA-CLE",
@@ -32333,16 +32343,16 @@
   "spread_pick": "MIA -1.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MIA -115 / CLE -103",
   "fd_ml": "MIA -116 / CLE -104",
   "kalshi_ml": "MIA 51%",
   "model_ml": "MIA 52%",
   "ml_pick": "MIA",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "MIA 124, CLE 119",
+  "result_context": "Close win: CLE won Q4 41-36 but MIA held on by 5; Giannis 36 off the bench, MIA 20 turnovers",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -32366,7 +32376,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 51,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 6.2,
    "last5_margin_home": -3.2,
    "streak_away": 1,
@@ -32382,7 +32392,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Cleveland has lost two straight and Evan Mobley is out again, while Miami is healthy and just won at the Garden, so my number is MIA -0.5 with the Heat to win. That leaned a point to Cleveland +1.5, but L011 says don't take a small-edge dog and Mobley being out is a clear reason the ratings are off, so Heat -1.5."
+  "note": "Cleveland has lost two straight and Evan Mobley is out again, while Miami is healthy and just won at the Garden, so my number is MIA -0.5 with the Heat to win. That leaned a point to Cleveland +1.5, but L011 says don't take a small-edge dog and Mobley being out is a clear reason the ratings are off, so Heat -1.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-LAL-MEM",
@@ -32401,16 +32412,16 @@
   "spread_pick": "MEM +3.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "LAL -174 / MEM +146",
   "fd_ml": "LAL -172 / MEM +144",
   "kalshi_ml": "LAL 62%",
   "model_ml": "LAL 55%",
   "ml_pick": "LAL",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "LAL 103, MEM 95",
+  "result_context": "Line was right: LAL won by 8 behind Doncic 38 and Reaves 27",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32434,7 +32445,7 @@
    "sos_rank_home": null,
    "open_line_home": 3.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 3.5,
    "last5_margin_away": 1.2,
    "last5_margin_home": 9.6,
    "streak_away": -1,
@@ -32450,7 +32461,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say MEM -5, but Memphis is without Jerami Grant and Cameron Boozer and Zach Edey is doubtful, so my number is LAL -1.5 with the healthy Lakers to win. Memphis has won three straight since Grant went down, including at Minnesota, so the market is overreacting at +3.5 and I'll take the Grizzlies."
+  "note": "Ratings say MEM -5, but Memphis is without Jerami Grant and Cameron Boozer and Zach Edey is doubtful, so my number is LAL -1.5 with the healthy Lakers to win. Memphis has won three straight since Grant went down, including at Minnesota, so the market is overreacting at +3.5 and I'll take the Grizzlies.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-BOS-SAS",
@@ -32469,16 +32481,16 @@
   "spread_pick": "SAS -4.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "SAS -196 / BOS +164",
   "fd_ml": "SAS -196 / BOS +164",
   "kalshi_ml": "SAS 65%",
   "model_ml": "SAS 69%",
   "ml_pick": "SAS",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BOS 105, SAS 126",
+  "result_context": "Blowout: Wembanyama 40 pts, 10 reb, 7 blk",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32502,7 +32514,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 60,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": 1.6,
    "last5_margin_home": 9.8,
    "streak_away": -1,
@@ -32518,7 +32530,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "San Antonio is 16-4 and about 7 points better by the ratings at home, while Boston has lost four of five, so the Spurs to win with my number at SAS -6. The line dipped from 5.5 to 4.5 with 60% of bets on the Spurs, which L012 flags, but the ratings back San Antonio, so Spurs -4.5."
+  "note": "San Antonio is 16-4 and about 7 points better by the ratings at home, while Boston has lost four of five, so the Spurs to win with my number at SAS -6. The line dipped from 5.5 to 4.5 with 60% of bets on the Spurs, which L012 flags, but the ratings back San Antonio, so Spurs -4.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-PHX-UTA",
@@ -32537,16 +32550,16 @@
   "spread_pick": "PHX -4.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "PHX -203 / UTA +169",
   "fd_ml": "PHX -200 / UTA +172",
   "kalshi_ml": "PHX 66%",
   "model_ml": "PHX 66%",
   "ml_pick": "PHX",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "PHX 105, UTA 112",
+  "result_context": "Close loss: tied 103-103 with 2:21 left, then George's 3 and Bailey's fadeaway; George 32 with 7 threes, UTA snapped a 4-game skid",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32570,7 +32583,7 @@
    "sos_rank_home": null,
    "open_line_home": 4.5,
    "public_bets_pct_home": 40,
-   "close_line_home": null,
+   "close_line_home": 4.5,
    "last5_margin_away": 3.8,
    "last5_margin_home": -5.6,
    "streak_away": -2,
@@ -32586,7 +32599,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say PHX -1.5, but Utah is without Lauri Markkanen and Jaren Jackson Jr. and is 1-10 at home, so my number is PHX -5 with the Suns to win. That's just a half-point lean on Suns -4.5."
+  "note": "Ratings say PHX -1.5, but Utah is without Lauri Markkanen and Jaren Jackson Jr. and is 1-10 at home, so my number is PHX -5 with the Suns to win. That's just a half-point lean on Suns -4.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-ORL-DET",
@@ -32605,16 +32619,16 @@
   "spread_pick": "DET -4.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "DET -197 / ORL +164",
   "fd_ml": "DET -200 / ORL +168",
   "kalshi_ml": "DET 65%",
   "model_ml": "DET 72%",
   "ml_pick": "DET",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "ORL 108, DET 101",
+  "result_context": "Close loss: ORL led 101-99 with 1:46 left and closed it at the line; Wagner 31, Bane 27",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -32638,7 +32652,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 74,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": -3.2,
    "last5_margin_home": 6.6,
    "streak_away": 1,
@@ -32654,7 +32668,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say DET -12.5, but Cade Cunningham and Jalen Duren are out, so my number is DET -7 with the Pistons to win. Detroit just won by 18 in Orlando without both of them, and the Magic are on the second night of a back-to-back, so Pistons -4.5."
+  "note": "Ratings say DET -12.5, but Cade Cunningham and Jalen Duren are out, so my number is DET -7 with the Pistons to win. Detroit just won by 18 in Orlando without both of them, and the Magic are on the second night of a back-to-back, so Pistons -4.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-ATL-NYK",
@@ -32673,16 +32688,16 @@
   "spread_pick": "NYK -5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "NYK -237 / ATL +196",
   "fd_ml": "NYK -235 / ATL +194",
   "kalshi_ml": "NYK 67%",
   "model_ml": "NYK 66%",
   "ml_pick": "NYK",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "ATL 132, NYK 108",
+  "result_context": "Blowout, Garbage time, Bad read: ATL never trailed and led by 30 (6th straight win) even without McCollum; NYK had Anunoby, McBride, Clarkson back",
   "lessons_applied": "L011",
   "official": false,
   "features": {
@@ -32706,7 +32721,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": 41,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": 7.4,
    "last5_margin_home": 5.4,
    "streak_away": 5,
@@ -32722,7 +32737,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say NYK -7.5, but OG Anunoby is out and Josh Hart is questionable, so my number is NYK -5 with the Knicks to win at home. That leaned a half point to Atlanta +5.5, but L011 says don't take a small-edge dog and the Hawks' five-game win streak looks priced in, so Knicks -5.5."
+  "note": "Ratings say NYK -7.5, but OG Anunoby is out and Josh Hart is questionable, so my number is NYK -5 with the Knicks to win at home. That leaned a half point to Atlanta +5.5, but L011 says don't take a small-edge dog and the Hawks' five-game win streak looks priced in, so Knicks -5.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-DEN-TOR",
@@ -32741,16 +32757,16 @@
   "spread_pick": "DEN -3.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "DEN -169 / TOR +142",
   "fd_ml": "DEN -166 / TOR +140",
   "kalshi_ml": "DEN 62%",
   "model_ml": "DEN 58%",
   "ml_pick": "DEN",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "DEN 105, TOR 118",
+  "result_context": "Line was right: tied 101-101 with 5:34 left, then TOR pulled away; Barnes 41, Jokic 24",
   "lessons_applied": "L006,L011",
   "official": false,
   "features": {
@@ -32774,7 +32790,7 @@
    "sos_rank_home": null,
    "open_line_home": 3.5,
    "public_bets_pct_home": 33,
-   "close_line_home": null,
+   "close_line_home": 3.5,
    "last5_margin_away": 2.6,
    "last5_margin_home": 1.8,
    "streak_away": 1,
@@ -32790,7 +32806,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say TOR -0.5, but Toronto is without Kawhi Leonard and RJ Barrett, so my number is DEN -2.5 with the healthy Nuggets to win. That leaned a point to Toronto +3.5, but L006 and L011 say don't back a team missing two starters on a small dog edge, so Nuggets -3.5."
+  "note": "Ratings say TOR -0.5, but Toronto is without Kawhi Leonard and RJ Barrett, so my number is DEN -2.5 with the healthy Nuggets to win. That leaned a point to Toronto +3.5, but L006 and L011 say don't back a team missing two starters on a small dog edge, so Nuggets -3.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-NOP-POR",
@@ -32809,16 +32826,16 @@
   "spread_pick": "NOP +10.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "POR -452 / NOP +351",
   "fd_ml": "POR -450 / NOP +350",
   "kalshi_ml": "POR 79%",
   "model_ml": "POR 84%",
   "ml_pick": "POR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NOP 109, POR 112",
+  "result_context": "Close win, Injury: NOP led 82-75 after three, Holiday's go-ahead jumper came with 40s left; POR without Lillard, Krejci, Yang",
   "lessons_applied": "L001",
   "official": false,
   "features": {
@@ -32842,7 +32859,7 @@
    "sos_rank_home": null,
    "open_line_home": -9.5,
    "public_bets_pct_home": 71,
-   "close_line_home": null,
+   "close_line_home": -10.5,
    "last5_margin_away": -9.0,
    "last5_margin_home": 10.6,
    "streak_away": 1,
@@ -32858,7 +32875,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say POR -20, but Damian Lillard is out and Ja Morant is questionable, so my number is POR -12 with the Blazers to win easily. The raw lean was Portland -10.5, but L001 says pass on a big favorite missing a top-2 player, so Pelicans +10.5."
+  "note": "Ratings say POR -20, but Damian Lillard is out and Ja Morant is questionable, so my number is POR -12 with the Blazers to win easily. The raw lean was Portland -10.5, but L001 says pass on a big favorite missing a top-2 player, so Pelicans +10.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-NBA-LAC-GSW",
@@ -32877,16 +32895,16 @@
   "spread_pick": "GSW -2.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "GSW -155 / LAC +130",
   "fd_ml": "GSW -152 / LAC +128",
   "kalshi_ml": "GSW 58%",
   "model_ml": "GSW 66%",
   "ml_pick": "GSW",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "LAC 103, GSW 105",
+  "result_context": "Close loss, Injury: GSW (no Curry, Butler, Porzingis, Moody) came back from 16 down and won on Santos' buzzer layup, by 2 vs -2.5",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -32910,7 +32928,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 69,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": -10.6,
    "last5_margin_home": -10.4,
    "streak_away": -6,
@@ -32926,7 +32944,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say GSW -10, but Steph Curry, Jimmy Butler and Kristaps Porzingis are out, so my number is GSW -5. Golden State is still 8-1 at home and the Clippers are 0-9 on the road with six straight losses, so Warriors -2.5 and to win."
+  "note": "Ratings say GSW -10, but Steph Curry, Jimmy Butler and Kristaps Porzingis are out, so my number is GSW -5. Golden State is still 8-1 at home and the Clippers are 0-9 on the road with six straight losses, so Warriors -2.5 and to win.",
+  "clv": 1.0
  },
  {
   "id": "2026-11-29-NBA-MIN-SAC",
@@ -32945,16 +32964,16 @@
   "spread_pick": "MIN -7.5 (DK)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MIN -380 / SAC +301",
   "fd_ml": "MIN -375 / SAC +300",
   "kalshi_ml": "MIN 73%",
   "model_ml": "MIN 79%",
   "ml_pick": "MIN",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "MIN 116, SAC 98",
+  "result_context": "Injury: MIN won by 18 without Edwards, Ball and DiVincenzo; Dosunmu 34, led 87-70 after three",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -32978,7 +32997,7 @@
    "sos_rank_home": null,
    "open_line_home": 8.5,
    "public_bets_pct_home": 32,
-   "close_line_home": null,
+   "close_line_home": 9.5,
    "last5_margin_away": 6.8,
    "last5_margin_home": -11.4,
    "streak_away": -1,
@@ -32994,7 +33013,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say MIN -17, but Anthony Edwards and LaMelo Ball are out and Rudy Gobert is questionable, so my number is MIN -9.5 with the Wolves to win. Sacramento is 2-16 and 1-10 at home, so Timberwolves -7.5 at DraftKings."
+  "note": "Ratings say MIN -17, but Anthony Edwards and LaMelo Ball are out and Rudy Gobert is questionable, so my number is MIN -9.5 with the Wolves to win. Sacramento is 2-16 and 1-10 at home, so Timberwolves -7.5 at DraftKings.",
+  "clv": 2.0
  },
  {
   "id": "2026-11-29-CBB-MEM-DAY",
@@ -33013,16 +33033,16 @@
   "spread_pick": "DAY +6.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MEM -305 / DAY +245",
   "fd_ml": "MEM -275 / DAY +220",
   "kalshi_ml": "MEM 73%",
   "model_ml": "MEM 68%",
   "ml_pick": "MEM",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "MEM 70, DAY 78",
+  "result_context": "Travel / schedule spot: Memphis' 4th game in 8 days after winning Battle 4 Atlantis, went 0-for-13 from 3 with 18 turnovers; Dayton closed on a 7-0 run from 59-58",
   "lessons_applied": "L016",
   "official": false,
   "features": {
@@ -33046,7 +33066,7 @@
    "sos_rank_home": null,
    "open_line_home": 6.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 6.5,
    "last5_margin_away": 6.4,
    "last5_margin_home": -3.0,
    "streak_away": 4,
@@ -33062,7 +33082,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Memphis about 6.5 points better and the Tigers have won four straight, so Memphis to win with my number at MEM -5. Columbus is about an hour from Dayton so the crowd should lean Flyers, and Memphis is playing its third game in five days after the Bahamas while Dayton has had a week off, so per L016 I kept the dog, Dayton +6.5."
+  "note": "Torvik has Memphis about 6.5 points better and the Tigers have won four straight, so Memphis to win with my number at MEM -5. Columbus is about an hour from Dayton so the crowd should lean Flyers, and Memphis is playing its third game in five days after the Bahamas while Dayton has had a week off, so per L016 I kept the dog, Dayton +6.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-11-29-CBB-QUC-HOU",
@@ -33081,16 +33102,16 @@
   "spread_pick": "QUC +36.5 (DK)",
   "spread_side": "away",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "",
   "fd_ml": "HOU -100000 / QUC +7000",
   "kalshi_ml": "HOU 99%",
   "model_ml": "HOU 99%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "QUC 60, HOU 95",
+  "result_context": "Backdoor cover, Lucky win: Houston led 95-57, then Queens' meaningless 3 at 0:29 made it 35, under the 36.5",
   "lessons_applied": "L017",
   "official": false,
   "features": {
@@ -33114,7 +33135,7 @@
    "sos_rank_home": null,
    "open_line_home": -39.5,
    "public_bets_pct_home": 43,
-   "close_line_home": null,
+   "close_line_home": -36.5,
    "last5_margin_away": -20.2,
    "last5_margin_home": 21.6,
    "streak_away": -2,
@@ -33130,6 +33151,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik makes Houston about 29 points better, and Queens ranks 360th in adjusted defense and lost by 50 at Oklahoma State, so my number is HOU -32 with the Cougars winning big. Houston plays slow, and +36.5 is a 4.5-point edge, short of L004's 5-point bar, so per L017 Queens is only a pass-level lean."
+  "note": "Torvik makes Houston about 29 points better, and Queens ranks 360th in adjusted defense and lost by 50 at Oklahoma State, so my number is HOU -32 with the Cougars winning big. Houston plays slow, and +36.5 is a 4.5-point edge, short of L004's 5-point bar, so per L017 Queens is only a pass-level lean.",
+  "clv": 0.0
  }
 ]
