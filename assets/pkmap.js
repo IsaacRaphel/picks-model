@@ -1,16 +1,16 @@
-/* Model map: an engineering-style 3D view of the forecasting model, drawn from the live data.
+/* Model map: an engineering-drawing style 3D view of the forecasting model, drawn from the live data.
    pkMap(root, games, lessons, v1)
-   Scene (world units, y up):
-     left zone   - input coverage matrix: one bar per input per sport (height = share of that sport's games where the input is logged,
-                   or the input's weight in Formula v1 once it exists)
-     junction    - each sport's model line
-     right zone  - running against-the-spread win rate over time per sport, with its 95% range, against a 52.4% break-even plane
-     back row    - lessons being tested (height = progress to the 50 picks a lesson needs)
-     above       - Formula v1: one version per sport plus the shared (pooled) version */
+   Scene (world units, y up), read left to right:
+     01 inputs      - one bar per input per sport (height = share of that sport's games where the input is logged,
+                      or the input's weight in Formula v1 once it exists)
+     02 model line  - one node per sport
+     03 results     - running win rate against the spread over time per sport, with its 95% range, against a 52.4% break-even plane
+     04 Formula v1  - one version per sport plus the shared (pooled) version
+     back row       - lessons being tested (height = progress to the 50 picks a lesson needs) */
 window.pkMap = function (root, games, lessons, v1) {
   'use strict';
   const BE = 0.524;
-  const COL = { bg: '#07090b', ink: '255,255,255', acc: '84,183,232', up: '79,209,139', dn: '255,107,94', v1: '84,183,232' };
+  const C = { bg: '#f3f4f6', ink: '17,20,24', acc: '31,127,179', up: '35,134,74', dn: '201,59,49' };
   const SPORTS = [
     { id: 'NFL', name: 'NFL', z: -165, football: true },
     { id: 'NBA', name: 'NBA', z: -55 },
@@ -37,14 +37,15 @@ window.pkMap = function (root, games, lessons, v1) {
     ['wx', 'Weather', ['temp_f', 'wind_mph'], 'Outdoor football only: kickoff temperature and wind. Added Nov 17.', 'football'],
     ['epa', 'Net EPA', ['epa_net_home', 'epa_net_away'], 'College football only: opponent-adjusted net EPA per play from HASHMARK, logged for the record. Added Nov 24.', 'CFB']
   ];
-  const X0 = -600, DX = 32, BW = 14, BD = 36, HMAX = 170;          // input matrix
-  const JX = 0, JY = 70;                                            // junctions
-  const PX0 = 70, PX1 = 540, PH = 210, PLO = 0.30, PHI = 0.70;      // performance zone
+  const X0 = -600, DX = 32, BW = 14, BD = 36, HMAX = 170;          // 01 inputs
+  const JX = 0, JY = 70;                                            // 02 model line
+  const PX0 = 70, PX1 = 540, PH = 210, PLO = 0.30, PHI = 0.70;      // 03 results
   const LZ = -262, WALLZ = -305, FRONTZ = 238;                      // lessons row, back wall, front edge
-  const V1Y = 330, V1PY = 430;                                      // Formula v1 nodes
+  const V1Y = 330, V1PY = 430;                                      // 04 Formula v1
   const GX0 = -640, GX1 = 580, GZ0 = -305, GZ1 = 260;               // floor grid
+  const HOME = { cx: -40, cy: 120, cz: 0 };
 
-  const rgba = (c, a) => 'rgba(' + c + ',' + a.toFixed(3) + ')';
+  const rgba = (c, a) => 'rgba(' + c + ',' + Math.max(0, Math.min(1, a)).toFixed(3) + ')';
   const el = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x != null) e.textContent = x; return e; };
   const fmtD = (d) => new Date(d + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
   const pct = (x, d) => (x * 100).toFixed(d == null ? 1 : d) + '%';
@@ -53,6 +54,7 @@ window.pkMap = function (root, games, lessons, v1) {
   function wilson(w, n) { if (!n) return [0, 0]; const z = 1.96, p = w / n, d = 1 + z * z / n, c = (p + z * z / (2 * n)) / d, h = z * Math.sqrt(p * (1 - p) / n + z * z / (4 * n * n)) / d; return [c - h, c + h]; }
   const isGraded = (g) => g.spread_result === 'W' || g.spread_result === 'L' || g.spread_result === 'P';
   const applies = (inp, s) => !inp[4] || (inp[4] === 'football' ? !!s.football : inp[4] === s.id);
+  const FONT = '"IBM Plex Mono", ui-monospace, Menlo, monospace';
 
   games = (games || []).filter((g) => g && g.date && g.league);
   lessons = (lessons || []).filter((l) => l && /^L\d+/.test(l.id || '') && !/^parlay/i.test(l.situation || ''));
@@ -66,18 +68,18 @@ window.pkMap = function (root, games, lessons, v1) {
   const V1 = v1 && typeof v1 === 'object' ? v1 : null;
   function coefFor(list, inp) {
     let best = null;
+    const stems = inp[2].map((k) => k.replace(/_(home|away)$/, ''));
     (list || []).forEach((i) => {
       const keys = [].concat(i.features || i.feature || []).map(String);
-      const stems = inp[2].map((k) => k.replace(/_(home|away)$/, ''));
       const hit = keys.some((k) => stems.some((s) => k.indexOf(s) === 0)) || stems.some((s) => String(i.name || '').toLowerCase().replace(/[^a-z0-9]+/g, '_').indexOf(s) >= 0);
-      if (hit && typeof +i.coefficient === 'number' && isFinite(+i.coefficient)) best = (best || 0) + +i.coefficient;
+      if (hit && isFinite(+i.coefficient)) best = (best || 0) + +i.coefficient;
     });
     return best;
   }
 
   // ---------- state ----------
   let asof = days[days.length - 1], sportF = null, metric = 'cov', S = null;
-  const cells = [];   // {s, inp, x, z, h, th, cov, n, na, w}
+  const cells = [];
   SPORTS.forEach((s) => INP.forEach((inp, i) => cells.push({ s, inp, x: X0 + i * DX, z: s.z, h: 0, th: 0, na: !applies(inp, s) })));
   const lesBars = lessons.map((l, i) => ({ l, x: X0 + (lessons.length > 1 ? i * ((INP.length - 1) * DX) / (lessons.length - 1) : 0), z: LZ, h: 0, th: 0 }));
 
@@ -87,7 +89,7 @@ window.pkMap = function (root, games, lessons, v1) {
     SPORTS.forEach((s) => {
       const sg = G.filter((g) => g.league === s.id), F = sg.filter((g) => g.features && typeof g.features === 'object');
       const sgr = sg.filter(isGraded).sort((a, b) => (a.date < b.date ? -1 : 1));
-      let w = 0, l = 0, p = 0; const pts = []; const byDay = {};
+      let w = 0, l = 0, p = 0; const pts = [], byDay = {};
       sgr.forEach((g) => { if (g.spread_result === 'W') w++; else if (g.spread_result === 'L') l++; else p++; byDay[g.date] = [w, l]; });
       Object.keys(byDay).sort().forEach((d) => { const [ww, ll] = byDay[d]; if (ww + ll >= 10) { const ci = wilson(ww, ww + ll); pts.push({ d, x: tx(d), p: ww / (ww + ll), lo: ci[0], hi: ci[1], n: ww + ll }); } });
       const off = sgr.filter((g) => g.official === true);
@@ -96,15 +98,13 @@ window.pkMap = function (root, games, lessons, v1) {
     let w = 0, l = 0; gr.forEach((g) => { if (g.spread_result === 'W') w++; else if (g.spread_result === 'L') l++; });
     const cl = gr.map((g) => g.clv).filter((c) => typeof c === 'number');
     const off = gr.filter((g) => g.official === true);
-    Object.assign(st, { w, l, ci: wilson(w, w + l), clvAvg: cl.length ? cl.reduce((a, b) => a + b, 0) / cl.length : null, clvN: cl.length,
+    Object.assign(st, { w, l, ci: wilson(w, w + l), clvAvg: cl.length ? cl.reduce((a, b) => a + b, 0) / cl.length : null,
       ow: off.filter((g) => g.spread_result === 'W').length, ol: off.filter((g) => g.spread_result === 'L').length });
     st.v1Live = !!V1 && (asof >= (V1.built || '9999') || G.some((g) => g.features && g.features.v1_side));
-    // weights per sport
     let wmax = 0;
     cells.forEach((c) => {
       const F = st.sport[c.s.id].F;
-      c.n = F.length; c.cov = F.filter((g) => c.inp[2].some((k) => has(g.features[k]))).length;
-      c.w = null;
+      c.n = F.length; c.cov = F.filter((g) => c.inp[2].some((k) => has(g.features[k]))).length; c.w = null;
       if (st.v1Live) { const lg = V1.leagues && V1.leagues[c.s.id]; c.w = coefFor(lg && lg.inputs ? lg.inputs : V1.inputs, c.inp); if (c.w != null) wmax = Math.max(wmax, Math.abs(c.w)); }
     });
     cells.forEach((c) => { c.th = c.na ? 0 : metric === 'w' && st.v1Live ? (c.w ? Math.abs(c.w) / (wmax || 1) * HMAX : 0) : (c.n ? c.cov / c.n * HMAX : 0); });
@@ -120,260 +120,305 @@ window.pkMap = function (root, games, lessons, v1) {
 
   // ---------- DOM ----------
   root.textContent = ''; root.classList.add('pkm');
-  const view = el('div', 'pkm-view'); const stageEl = el('div', 'pkm-stage'); const side = el('div', 'pkm-side'); const cv = document.createElement('canvas'); stageEl.append(cv); view.append(stageEl, side);
-  const hudTL = el('div', 'pkm-hud pkm-tl');
-  const ttl = el('div', 'pkm-title', 'PICKS MODEL // ARCHITECTURE'); const sub = el('div', 'pkm-sub'); const sub2 = el('div', 'pkm-sub');
-  const chips = el('div', 'pkm-chips');
   const mkBtn = (t, cls) => { const b = el('button', 'pkm-btn' + (cls ? ' ' + cls : ''), t); b.type = 'button'; return b; };
-  const chipEls = [[null, 'ALL']].concat(SPORTS.map((s) => [s.id, s.id])).map(([id, t]) => { const b = mkBtn(t); b.onclick = () => { sportF = id; chipEls.forEach((x) => x.classList.toggle('on', x === b));  }; chips.append(b); return b; });
-  chipEls[0].classList.add('on');
-  hudTL.append(ttl, sub, sub2, chips);
-  const hudTR = el('div', 'pkm-panel'); const tele = el('div', 'pkm-tele'); hudTR.append(tele);
-  const hudBL = el('div', 'pkm-hud pkm-bl');
+  const stageEl = el('div', 'pkm-stage'); const cv = document.createElement('canvas'); stageEl.append(cv);
+  const hudTL = el('div', 'pkm-tl');
+  const ttl = el('div', 'pkm-title', 'PICKS MODEL · ARCHITECTURE'); const sub = el('div', 'pkm-sub'); const cap = el('div', 'pkm-cap');
+  const chips = el('div', 'pkm-chips');
+  const chipEls = [[null, 'ALL']].concat(SPORTS.map((s) => [s.id, s.id])).map(([id, t]) => { const b = mkBtn(t); b.onclick = () => focusSport(id); chips.append(b); b._id = id; return b; });
+  hudTL.append(ttl, sub, chips, cap);
+  const hudTR = el('div', 'pkm-tr');
+  const fsB = mkBtn('⤢ FULL SCREEN'); const zin = mkBtn('+'), zout = mkBtn('−'); zin.setAttribute('aria-label', 'Zoom in'); zout.setAttribute('aria-label', 'Zoom out');
+  hudTR.append(fsB, zout, zin);
+  const readout = el('div', 'pkm-read');
+  const hint = el('div', 'pkm-hint');
+  stageEl.append(hudTL, hudTR, readout, hint);
+  const bar = el('div', 'pkm-bar');
   const presets = el('div', 'pkm-row'); const pBtns = {};
-  [['iso', 'ISO'], ['front', 'FRONT'], ['top', 'TOP'], ['side', 'SIDE']].forEach(([k, t]) => { const b = mkBtn(t); b.onclick = () => goPreset(k); pBtns[k] = b; presets.append(b); });
-  const autoB = mkBtn('AUTO'); presets.append(autoB);
+  [['iso', 'ANGLED'], ['front', 'FRONT'], ['top', 'TOP'], ['side', 'SIDE']].forEach(([k, t]) => { const b = mkBtn(t); b.onclick = () => goPreset(k); pBtns[k] = b; presets.append(b); });
+  const autoB = mkBtn('AUTO-ROTATE'); presets.append(autoB);
   const metricRow = el('div', 'pkm-row'); const mCov = mkBtn('BARS: DATA LOGGED', 'on'), mW = mkBtn('BARS: V1 WEIGHT'); metricRow.append(mCov, mW);
   const timeRow = el('div', 'pkm-row pkm-time'); const playB = mkBtn('▶ REPLAY'); const slider = el('input'); slider.type = 'range'; slider.min = 0; slider.max = days.length - 1; slider.value = days.length - 1; slider.setAttribute('aria-label', 'Show the model as of this date'); const dLab = el('span', 'pkm-date'); timeRow.append(playB, slider, dLab);
-  hudBL.append(presets, metricRow, timeRow);
-  const hudBR = el('div', 'pkm-panel'); const readout = el('div', 'pkm-read'); hudBR.append(readout);
-  const zoomBox = el('div', 'pkm-zoom'); const zin = mkBtn('+'), zout = mkBtn('−'); zin.setAttribute('aria-label', 'Zoom in'); zout.setAttribute('aria-label', 'Zoom out'); zoomBox.append(zin, zout);
-  stageEl.append(hudTL, hudBL, zoomBox); side.append(hudTR, hudBR);
+  bar.append(presets, metricRow, timeRow);
+  const strip = el('div', 'pkm-strip');
   const key = el('div', 'pkm-key');
-  [['bar', 'Input bars: share of each sport’s games where the input is logged (or its Formula v1 weight)'], ['line', 'Running win rate against the spread, from 10 games on, with its 95% range'], ['plane', 'Break-even plane at 52.4%'], ['les', 'Lessons: progress toward the 50 picks a lesson needs to be judged'], ['v1', 'Formula v1: one version per sport plus a shared version (dashed until built Dec 31)']]
+  [['bar', 'Bars: share of each sport’s games where the input is logged (or its Formula v1 weight)'], ['line', 'Line: running win rate against the spread, from 10 games on (pick a sport or hover a line to see its 95% range)'], ['plane', 'Flat plane: 52.4% break-even'], ['les', 'Back row: lessons, by progress toward the 50 picks they need'], ['v1', 'Diamonds up top: Formula v1, one per sport plus a shared version (dashed until built Dec 31)']]
     .forEach(([k, t]) => { const s = el('span'); s.append(el('i', 'k-' + k), t); key.append(s); });
-  root.append(view, key);
+  root.append(stageEl, bar, strip, key);
   const ctx = cv.getContext('2d');
 
   // ---------- camera ----------
-  const PRE = { iso: [-0.5, 0.44, 1], front: [0, 0.1, 1.05], top: [0, 1.5, 1.05], side: [-1.5708, 0.12, 1.05] };
+  const PRE = { iso: [-0.5, 0.42, 1], front: [0, 0.08, 1.08], top: [0, 1.5, 1.05], side: [-1.5708, 0.12, 1.08] };
   const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let yaw = PRE.iso[0], pitch = PRE.iso[1], zoom = 1, tgt = null, auto = !reduce, baseYaw = PRE.iso[0], autoT = 0, K0 = 1, OX = 0, OY = 0, W = 0, H = 0, t0 = performance.now(), dragging = false, moved = 0, lx = 0, ly = 0, hover = null, sel = null, panX = 0;
-  const CX = -40, CY = 120; // scene center
-  function goPreset(k) { const p = PRE[k]; let y = p[0]; while (y - yaw > Math.PI) y -= 2 * Math.PI; while (yaw - y > Math.PI) y += 2 * Math.PI; tgt = { yaw: y, pitch: p[1], zoom: p[2] * (W < 700 ? 1 : 1) }; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); pBtns[k].classList.add('on'); }
-  function setAuto(v) { if (v && !auto) { baseYaw = yaw; autoT = 0; } auto = v; autoB.classList.toggle('on', v); }
-  setAuto(auto); pBtns.iso.classList.add('on');
-  function size() { const r = stageEl.getBoundingClientRect(); W = Math.max(300, r.width); H = W < 700 ? Math.round(clamp(W * 0.98, 360, 540)) : Math.round(clamp(W * 0.62, 520, 660)); const d = window.devicePixelRatio || 1; cv.width = W * d; cv.height = H * d; cv.style.height = H + 'px'; ctx.setTransform(d, 0, 0, d, 0, 0); fit(); }
-  let ca = 1, sa = 0, cb = 1, sb = 0, K = 1;
+  const cam = { yaw: PRE.iso[0], pitch: PRE.iso[1], zoom: 1, cx: HOME.cx, cy: HOME.cy, cz: HOME.cz, ox: 0, oy: 0 };
+  let tgt = null, auto = false, baseYaw = cam.yaw, autoT = 0, K0 = 1, FOX = 0, FOY = 0, W = 0, H = 0, full = false, t0 = performance.now(), dragging = false, moved = 0, lx = 0, ly = 0, hover = null, sel = null, focused = false;
+  const small = () => W < 700;
+  function setAuto(v) { if (v && !auto) { baseYaw = cam.yaw; autoT = 0; } auto = v; autoB.classList.toggle('on', v); }
+  function nearYaw(y) { while (y - cam.yaw > Math.PI) y -= 2 * Math.PI; while (cam.yaw - y > Math.PI) y += 2 * Math.PI; return y; }
+  function goPreset(k) { const p = PRE[k]; focused = false; tgt = { yaw: nearYaw(p[0]), pitch: p[1], zoom: p[2], cx: HOME.cx, cy: HOME.cy, cz: HOME.cz, ox: FOX, oy: FOY }; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); pBtns[k].classList.add('on'); }
+  function focusSport(id) {
+    sportF = id; chipEls.forEach((x) => x.classList.toggle('on', x._id === id));
+    if (!id) goPreset('iso');
+    else { const s = SPORTS.find((x) => x.id === id); focused = true; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); tgt = { yaw: nearYaw(-0.3), pitch: 0.3, zoom: small() ? 1.6 : 1.3, cx: -30, cy: 95, cz: s.z, ox: W * 0.5, oy: H * (small() ? 0.64 : 0.68) }; }
+    sel = null; hover = null; renderRead(); renderCap();
+  }
+  function size() {
+    const r = stageEl.getBoundingClientRect(); W = Math.max(300, r.width);
+    if (full) H = Math.max(320, window.innerHeight - bar.offsetHeight - strip.offsetHeight);
+    else H = small() ? Math.round(clamp(W * 0.78, 300, 500)) : Math.round(clamp(W * 0.6, 560, 780));
+    const d = window.devicePixelRatio || 1; cv.width = W * d; cv.height = H * d; cv.style.height = H + 'px'; ctx.setTransform(d, 0, 0, d, 0, 0);
+    fit();
+    if (focused && sportF) { cam.ox = W * 0.5; cam.oy = H * (small() ? 0.64 : 0.68); } else { cam.ox = FOX; cam.oy = FOY; }
+    if (tgt && !focused) { tgt.ox = FOX; tgt.oy = FOY; }
+  }
   function fit() {
     const y0 = PRE.iso[0], p0 = PRE.iso[1], c1 = Math.cos(y0), s1 = Math.sin(y0), c2 = Math.cos(p0), s2 = Math.sin(p0);
     let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
-    [X0 - 70, PX1 + 40].forEach((x) => [WALLZ, FRONTZ].forEach((z) => [0, PH + 30, V1PY + 20].forEach((y) => { const xx = x - CX, yy = y - CY, x1 = xx * c1 - z * s1, z1 = xx * s1 + z * c1, y2 = yy * c2 - z1 * s2; a = Math.min(a, x1); b = Math.max(b, x1); c = Math.min(c, y2); d = Math.max(d, y2); })));
-    const small = W < 700, padL = small ? 40 : 110, padR = small ? 34 : 120, padT = small ? 108 : 40, padB = small ? 26 : 80;
-    K0 = Math.min((W - padL - padR) / (b - a), (H - padT - padB) / (d - c)) * (small ? 1.05 : 1.12);
-    OX = padL + (W - padL - padR) / 2 - ((a + b) / 2) * K0; OY = padT + (H - padT - padB) / 2 + ((c + d) / 2) * K0;
+    [X0 - 70, PX1 + 40].forEach((x) => [WALLZ, FRONTZ].forEach((z) => [0, PH + 30, V1PY + 20].forEach((y) => { const xx = x - HOME.cx, yy = y - HOME.cy, zz = z - HOME.cz, x1 = xx * c1 - zz * s1, z1 = xx * s1 + zz * c1, y2 = yy * c2 - z1 * s2; a = Math.min(a, x1); b = Math.max(b, x1); c = Math.min(c, y2); d = Math.max(d, y2); })));
+    const sm = small(), padL = sm ? 52 : 100, padR = sm ? 26 : 70, padT = sm ? 20 : 150, padB = sm ? 30 : 140;
+    K0 = Math.min((W - padL - padR) / (b - a), (H - padT - padB) / (d - c)) * (sm ? 1.12 : 1.22);
+    FOX = padL + (W - padL - padR) / 2 - ((a + b) / 2) * K0; FOY = padT + (H - padT - padB) / 2 + ((c + d) / 2) * K0;
   }
-  function setCam() { ca = Math.cos(yaw); sa = Math.sin(yaw); cb = Math.cos(pitch); sb = Math.sin(pitch); K = zoom * K0; }
-  function P(x, y, z) { x -= CX; y -= CY; const x1 = x * ca - z * sa, z1 = x * sa + z * ca; const y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb; const D = 2600, k = D / (D - z2) * K; return [OX + panX + x1 * k, OY - y2 * k, z2, k]; }
+  let ca = 1, sa = 0, cb = 1, sb = 0, K = 1;
+  function setCam() { ca = Math.cos(cam.yaw); sa = Math.sin(cam.yaw); cb = Math.cos(cam.pitch); sb = Math.sin(cam.pitch); K = cam.zoom * K0; }
+  function P(x, y, z) { x -= cam.cx; y -= cam.cy; z -= cam.cz; const x1 = x * ca - z * sa, z1 = x * sa + z * ca; const y2 = y * cb - z1 * sb, z2 = y * sb + z1 * cb; const D = 2600, k = D / (D - z2) * K; return [cam.ox + x1 * k, cam.oy - y2 * k, z2, k]; }
 
   // ---------- drawing helpers ----------
-  function seg(a, b, c, a1, w, dash) { const p = P(a[0], a[1], a[2]), q = P(b[0], b[1], b[2]); ctx.strokeStyle = rgba(c, a1); ctx.lineWidth = w || 1; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); }
+  function seg(a, b, c, al, w, dash) { const p = P(a[0], a[1], a[2]), q = P(b[0], b[1], b[2]); ctx.strokeStyle = rgba(c, al); ctx.lineWidth = w || 1; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); ctx.stroke(); }
   function poly(pts, fill, stroke, lw) { ctx.beginPath(); pts.forEach((v, i) => { const p = P(v[0], v[1], v[2]); if (i) ctx.lineTo(p[0], p[1]); else ctx.moveTo(p[0], p[1]); }); ctx.closePath(); if (fill) { ctx.fillStyle = fill; ctx.fill(); } if (stroke) { ctx.setLineDash([]); ctx.strokeStyle = stroke; ctx.lineWidth = lw || 1; ctx.stroke(); } }
-  function txt(s, x, y, z, o) { o = o || {}; const p = P(x, y, z); ctx.font = (o.w || 500) + ' ' + (o.size || 10) + 'px "IBM Plex Mono", ui-monospace, Menlo, monospace'; ctx.fillStyle = rgba(o.c || COL.ink, o.a == null ? 0.55 : o.a); ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'middle'; if (o.rot) { ctx.save(); ctx.translate(p[0] + (o.dx || 0), p[1] + (o.dy || 0)); ctx.rotate(o.rot); ctx.fillText(s, 0, 0); ctx.restore(); } else ctx.fillText(s, p[0] + (o.dx || 0), p[1] + (o.dy || 0)); return p; }
+  function txt(s, x, y, z, o) {
+    o = o || {}; const p = P(x, y, z);
+    ctx.font = (o.w || 500) + ' ' + (o.size || 11) + 'px ' + FONT; ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'middle';
+    const X = p[0] + (o.dx || 0), Y = p[1] + (o.dy || 0);
+    ctx.save(); ctx.translate(X, Y); if (o.rot) ctx.rotate(o.rot);
+    if (o.halo !== false) { ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(243,244,246,.92)'; ctx.strokeText(s, 0, 0); }
+    ctx.fillStyle = rgba(o.c || C.ink, o.a == null ? 0.7 : o.a); ctx.fillText(s, 0, 0); ctx.restore();
+    return p;
+  }
   function box(x, z, w, d, h, edgeA, faceA, c) {
     const x0 = x - w / 2, x1 = x + w / 2, z0 = z - d / 2, z1 = z + d / 2;
-    if (h < 0.5) { poly([[x0, 0, z0], [x1, 0, z0], [x1, 0, z1], [x0, 0, z1]], null, rgba(c, edgeA * 0.6), 1); return; }
-    poly([[x0, 0, z1], [x1, 0, z1], [x1, h, z1], [x0, h, z1]], rgba(c, faceA * 0.7));
-    poly([[x1, 0, z0], [x1, 0, z1], [x1, h, z1], [x1, h, z0]], rgba(c, faceA * 0.45));
-    poly([[x0, h, z0], [x1, h, z0], [x1, h, z1], [x0, h, z1]], rgba(c, faceA * 1.6), rgba(c, Math.min(1, edgeA * 1.25)), 1);
+    if (h < 0.5) { poly([[x0, 0, z0], [x1, 0, z0], [x1, 0, z1], [x0, 0, z1]], null, rgba(c, edgeA * 0.5), 1); return; }
+    poly([[x0, 0, z1], [x1, 0, z1], [x1, h, z1], [x0, h, z1]], rgba(c, faceA * 0.8));
+    poly([[x1, 0, z0], [x1, 0, z1], [x1, h, z1], [x1, h, z0]], rgba(c, faceA * 1.4));
+    poly([[x0, h, z0], [x1, h, z0], [x1, h, z1], [x0, h, z1]], rgba(c, faceA * 0.4), rgba(c, Math.min(1, edgeA * 1.15)), 1);
     ctx.strokeStyle = rgba(c, edgeA); ctx.lineWidth = 1; ctx.setLineDash([]); ctx.beginPath();
     [[x0, z0], [x1, z0], [x1, z1], [x0, z1]].forEach(([a, b]) => { const p = P(a, 0, b), q = P(a, h, b); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); });
-    const b0 = [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([a, b]) => P(a, 0, b)); b0.forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.stroke();
+    [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([a, b]) => P(a, 0, b)).forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.stroke();
   }
-  function diamond(x, y, z, r, c, a, hollow) { const p = P(x, y, z), rr = r * p[3] * 1.6 + 2; ctx.beginPath(); ctx.moveTo(p[0], p[1] - rr); ctx.lineTo(p[0] + rr, p[1]); ctx.lineTo(p[0], p[1] + rr); ctx.lineTo(p[0] - rr, p[1]); ctx.closePath(); ctx.setLineDash(hollow ? [2, 2] : []); if (!hollow) { ctx.fillStyle = rgba(c, a * 0.9); ctx.fill(); } ctx.strokeStyle = rgba(c, Math.min(1, a + 0.2)); ctx.lineWidth = 1.2; ctx.stroke(); ctx.setLineDash([]); return [p[0], p[1], rr]; }
+  function diamond(x, y, z, r, c, a, hollow) { const p = P(x, y, z), rr = r * p[3] * 1.6 + 2.5; ctx.beginPath(); ctx.moveTo(p[0], p[1] - rr); ctx.lineTo(p[0] + rr, p[1]); ctx.lineTo(p[0], p[1] + rr); ctx.lineTo(p[0] - rr, p[1]); ctx.closePath(); ctx.setLineDash(hollow ? [3, 2] : []); ctx.fillStyle = hollow ? C.bg : rgba(c, a); ctx.fill(); ctx.strokeStyle = rgba(c, Math.min(1, a + 0.15)); ctx.lineWidth = 1.4; ctx.stroke(); ctx.setLineDash([]); return [p[0], p[1], rr]; }
 
   // ---------- frame ----------
   const tok = {}; root._pkTok = tok; let picks = [];
-  const laneA = (s) => (!sportF || sportF === s.id ? 1 : 0.18);
+  const laneA = (s) => (!sportF || sportF === s.id ? 1 : 0.14);
   function frame(now) {
     if (root._pkTok !== tok || !root.isConnected) return;
     const t = (now - t0) / 1000;
-    if (tgt) { yaw += (tgt.yaw - yaw) * 0.12; pitch += (tgt.pitch - pitch) * 0.12; zoom += (tgt.zoom - zoom) * 0.12; if (Math.abs(tgt.yaw - yaw) + Math.abs(tgt.pitch - pitch) + Math.abs(tgt.zoom - zoom) < 0.002) tgt = null; }
-    else if (auto && !dragging) { autoT += 1 / 60; yaw = baseYaw + Math.sin(autoT * 0.16) * 0.38; }
+    if (tgt) { let done = true; Object.keys(tgt).forEach((k) => { const d = tgt[k] - cam[k]; cam[k] += d * 0.1; if (Math.abs(d) > (k === 'ox' || k === 'oy' || k[0] === 'c' ? 0.5 : 0.002)) done = false; }); if (done) { Object.assign(cam, tgt); tgt = null; } }
+    else if (auto && !dragging) { autoT += 1 / 60; cam.yaw = baseYaw + Math.sin(autoT * 0.16) * 0.34; }
     setCam();
     cells.forEach((c) => { c.h += (c.th - c.h) * 0.09; }); lesBars.forEach((b) => { b.h += (b.th - b.h) * 0.09; });
-    ctx.fillStyle = COL.bg; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = C.bg; ctx.fillRect(0, 0, W, H);
     picks = [];
-    // floor grid
-    for (let x = GX0; x <= GX1 + 0.1; x += 40) { const maj = Math.round(x) % 200 === 0; seg([x, 0, GZ0], [x, 0, GZ1], COL.ink, maj ? 0.1 : 0.045); }
-    for (let z = GZ0; z <= GZ1 + 0.1; z += 40) seg([GX0, 0, z], [GX1, 0, z], COL.ink, 0.045);
-    // back walls
-    const wallInp = [X0 - 24, X0 + (INP.length - 1) * DX + 24];
-    [0, 0.25, 0.5, 0.75, 1].forEach((f) => { const y = f * HMAX; seg([wallInp[0], y, WALLZ], [wallInp[1], y, WALLZ], COL.ink, f === 0 ? 0.18 : 0.07); txt(Math.round(f * 100) + '%', wallInp[0], y, WALLZ, { align: 'right', dx: -6, a: 0.38, size: 9 }); });
-    seg([wallInp[0], 0, WALLZ], [wallInp[0], HMAX, WALLZ], COL.ink, 0.18);
-    if (W >= 700) txt(metric === 'w' && S.v1Live ? 'FORMULA V1 WEIGHT (RELATIVE)' : 'INPUT LOGGED (% OF GAMES)', wallInp[0], HMAX + 22, WALLZ, { a: 0.6, size: 10, w: 600 });
-    for (let p = PLO; p <= PHI + 1e-6; p += 0.05) { const y = py(p), maj = Math.abs(p * 10 - Math.round(p * 10)) < 1e-6; seg([PX0, y, WALLZ], [PX1, y, WALLZ], COL.ink, maj ? 0.08 : 0.035); if (maj) txt(Math.round(p * 100) + '%', PX0, y, WALLZ, { align: 'right', dx: -6, a: 0.38, size: 9 }); }
-    seg([PX0, 0, WALLZ], [PX0, PH, WALLZ], COL.ink, 0.18);
-    if (W >= 700) txt('WIN RATE AGAINST THE SPREAD', PX1, PH + 22, WALLZ, { align: 'right', a: 0.6, size: 10, w: 600 });
+    const sm = small();
+    for (let x = GX0; x <= GX1 + 0.1; x += 40) { const maj = Math.round(x) % 200 === 0; seg([x, 0, GZ0], [x, 0, GZ1], C.ink, maj ? 0.1 : 0.05); }
+    for (let z = GZ0; z <= GZ1 + 0.1; z += 40) seg([GX0, 0, z], [GX1, 0, z], C.ink, 0.05);
+    // 01 wall
+    const wl = [X0 - 24, X0 + (INP.length - 1) * DX + 24];
+    [0, 0.25, 0.5, 0.75, 1].forEach((f) => { const y = f * HMAX; seg([wl[0], y, WALLZ], [wl[1], y, WALLZ], C.ink, f === 0 ? 0.25 : 0.09); if (!sm || f % 0.5 === 0) txt(Math.round(f * 100) + '%', wl[0], y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); });
+    seg([wl[0], 0, WALLZ], [wl[0], HMAX, WALLZ], C.ink, 0.3);
+    txt('01  INPUTS', wl[0], HMAX + 30, WALLZ, { a: 0.95, size: sm ? 11 : 13, w: 600 });
+    if (!sm) txt(metric === 'w' && S.v1Live ? 'FORMULA V1 WEIGHT, RELATIVE' : 'SHARE OF GAMES LOGGED', wl[0], HMAX + 14, WALLZ, { a: 0.55, size: 10 });
+    // 03 wall
+    for (let p = PLO; p <= PHI + 1e-6; p += 0.05) { const y = py(p), maj = Math.abs(p * 10 - Math.round(p * 10)) < 1e-6; seg([PX0, y, WALLZ], [PX1, y, WALLZ], C.ink, maj ? 0.1 : 0.045); if (maj && (!sm || Math.round(p * 100) % 20 === 10)) txt(Math.round(p * 100) + '%', PX0, y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); }
+    seg([PX0, 0, WALLZ], [PX0, PH, WALLZ], C.ink, 0.3);
+    txt('03  RESULTS', PX1, PH + 30, WALLZ, { align: 'right', a: 0.95, size: sm ? 11 : 13, w: 600 });
+    if (!sm) txt('WIN RATE AGAINST THE SPREAD', PX1, PH + 14, WALLZ, { align: 'right', a: 0.55, size: 10 });
     // time axis
-    [0, Math.floor((days.length - 1) / 2), days.length - 1].forEach((i) => { const x = tx(days[i]); seg([x, 0, FRONTZ - 8], [x, 0, FRONTZ + 4], COL.ink, 0.35); txt(fmtD(days[i]).toUpperCase(), x, 0, FRONTZ + 16, { align: 'center', a: 0.45, size: 9 }); });
-    const ax = tx(asof); seg([ax, 0, GZ0], [ax, 0, FRONTZ], COL.acc, 0.25, 1, [3, 4]);
+    [0, Math.floor((days.length - 1) / 2), days.length - 1].forEach((i) => { const x = tx(days[i]); seg([x, 0, FRONTZ - 8], [x, 0, FRONTZ + 4], C.ink, 0.4); txt(fmtD(days[i]).toUpperCase(), x, 0, FRONTZ + 18, { align: 'center', a: 0.6, size: 10 }); });
+    if (asof !== days[days.length - 1]) { const ax = tx(asof); seg([ax, 0, GZ0], [ax, 0, FRONTZ], C.acc, 0.5, 1, [3, 4]); }
     // break-even plane
     const by = py(BE);
-    poly([[PX0, by, WALLZ], [PX1, by, WALLZ], [PX1, by, FRONTZ - 10], [PX0, by, FRONTZ - 10]], rgba(COL.ink, 0.035), rgba(COL.ink, 0.22), 1);
-    txt('BREAK-EVEN 52.4%', PX0, by, FRONTZ - 10, { align: 'left', dx: 4, dy: -9, a: 0.6, size: 9, w: 600 });
+    poly([[PX0, by, WALLZ], [PX1, by, WALLZ], [PX1, by, FRONTZ - 10], [PX0, by, FRONTZ - 10]], rgba(C.ink, 0.035), rgba(C.ink, 0.35), 1);
+    txt('BREAK-EVEN 52.4%', PX0, by, FRONTZ - 10, { dx: 6, dy: -10, a: 0.8, size: 10, w: 600 });
     // lanes
     SPORTS.forEach((s) => {
       const A = laneA(s), st = S.sport[s.id];
-      seg([X0 - 26, 0, s.z], [PX1, 0, s.z], COL.ink, 0.1 * A, 1, [2, 6]);
-      const lp = txt(s.id, X0 - 40, 0, s.z, { align: 'right', a: 0.85 * A, size: W < 700 ? 10 : 12, w: 600 });
-      if (W >= 700) txt(st.n + ' GAMES', X0 - 40, 0, s.z, { align: 'right', a: 0.4 * A, size: 9, dy: 13 });
-      picks.push({ kind: 'lane', o: s, x: lp[0] - 18, y: lp[1], r: 18 });
+      seg([X0 - 26, 0, s.z], [PX1, 0, s.z], C.ink, 0.12 * A, 1, [2, 6]);
+      const lp = txt(s.id, X0 - 40, 0, s.z, { align: 'right', a: 0.95 * A, size: sm ? 11 : 15, w: 600 });
+      if (!sm) txt(st.n + ' GAMES', X0 - 40, 0, s.z, { align: 'right', a: 0.55 * A, size: 10, dy: 15 });
+      picks.push({ kind: 'lane', o: s, x: lp[0] - 18, y: lp[1], r: 20 });
     });
-    // lessons row
-    seg([X0 - 26, 0, LZ], [X0 + (INP.length - 1) * DX + 26, 0, LZ], COL.ink, 0.1, 1, [2, 6]);
-    if (W >= 700) txt('LESSONS', X0 - 40, 0, LZ, { align: 'right', a: 0.6, size: 10, w: 600 });
-    // bars sorted far to near
+    seg([X0 - 26, 0, LZ], [X0 + (INP.length - 1) * DX + 26, 0, LZ], C.ink, 0.12, 1, [2, 6]);
+    if (!sm) txt('LESSONS', X0 - 40, 0, LZ, { align: 'right', a: 0.7, size: 11, w: 600 });
+    // bars, far to near
     const items = [];
     cells.forEach((c) => items.push({ z: P(c.x, 0, c.z)[2], c }));
     lesBars.forEach((b) => { if (b.show) items.push({ z: P(b.x, 0, b.z)[2], b }); });
     items.sort((a, b) => a.z - b.z);
-    const selId = (o) => (sel && sel.o === o) || (hover && hover.o === o);
+    const isHot = (o) => (sel && sel.o === o) || (hover && hover.o === o);
     items.forEach((it) => {
       if (it.c) {
-        const c = it.c, A = laneA(c.s), hi = selId(c);
-        if (c.na) { const p = P(c.x, 0, c.z), r = 3.5 * p[3] + 1.5; ctx.strokeStyle = rgba(COL.ink, 0.22 * A); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p[0] - r, p[1] - r); ctx.lineTo(p[0] + r, p[1] + r); ctx.moveTo(p[0] + r, p[1] - r); ctx.lineTo(p[0] - r, p[1] + r); ctx.stroke(); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 9 }); return; }
-        const col = hi ? COL.acc : (metric === 'w' && S.v1Live && c.w != null && c.w < 0 ? COL.dn : COL.ink);
-        box(c.x, c.z, BW, BD, c.h, (hi ? 0.95 : 0.42) * A, (hi ? 0.16 : 0.05) * A, col);
-        const p = P(c.x, c.h, c.z); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 10 });
+        const c = it.c, A = laneA(c.s), hi = isHot(c);
+        if (c.na) { const p = P(c.x, 0, c.z), r = 3.5 * p[3] + 1.5; ctx.strokeStyle = rgba(C.ink, 0.3 * A); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p[0] - r, p[1] - r); ctx.lineTo(p[0] + r, p[1] + r); ctx.moveTo(p[0] + r, p[1] - r); ctx.lineTo(p[0] - r, p[1] + r); ctx.stroke(); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 10 }); return; }
+        const col = hi ? C.acc : (metric === 'w' && S.v1Live && c.w != null && c.w < 0 ? C.dn : C.ink);
+        box(c.x, c.z, BW, BD, c.h, (hi ? 1 : 0.62) * A, (hi ? 0.16 : 0.06) * A, col);
+        const p = P(c.x, c.h, c.z); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 11 });
       } else {
-        const b = it.b, hi = selId(b), col = hi ? COL.acc : b.status === 'Keep' ? COL.up : b.status === 'Dropped' ? COL.dn : COL.ink;
-        box(b.x, b.z, 7, 16, b.h, hi ? 0.95 : 0.5, hi ? 0.2 : 0.07, col);
-        const p = P(b.x, b.h, b.z); picks.push({ kind: 'les', o: b, x: p[0], y: p[1], r: 8 });
+        const b = it.b, hi = isHot(b), col = hi ? C.acc : b.status === 'Keep' ? C.up : b.status === 'Dropped' ? C.dn : C.ink, f = sportF ? 0.4 : 1;
+        box(b.x, b.z, 7, 16, b.h, (hi ? 1 : 0.5) * f, (hi ? 0.2 : 0.05) * f, col);
+        const p = P(b.x, b.h, b.z); picks.push({ kind: 'les', o: b, x: p[0], y: p[1], r: 9 });
       }
     });
-    // input column labels (front edge)
-    const showLab = W >= 700 || sel || hover;
+    // column labels
     INP.forEach((inp, i) => {
-      const x = X0 + i * DX, on = (sel && sel.o.inp === inp) || (hover && hover.o.inp === inp);
-      if (!showLab && !on) return;
-      if (W < 700 && !on) return;
-      txt(inp[1].toUpperCase(), x, 0, FRONTZ, { align: 'right', rot: -0.62, a: on ? 0.95 : 0.42, size: 9, c: on ? COL.acc : COL.ink });
+      const x = X0 + i * DX, on = (sel && sel.o && sel.o.inp === inp) || (hover && hover.o && hover.o.inp === inp);
+      if (sm && !on) return;
+      txt(inp[1].toUpperCase(), x, 0, FRONTZ, { align: 'right', rot: -0.62, a: on ? 1 : 0.62, size: 10.5, c: on ? C.acc : C.ink, w: on ? 600 : 500 });
     });
-    // wiring: bar tops to junction, junction to v1 and to performance
+    // 02 model line, wiring, 03 ribbons
     SPORTS.forEach((s) => {
       const A = laneA(s), st = S.sport[s.id];
-      ctx.globalAlpha = 1;
-      cells.forEach((c) => { if (c.s !== s || c.na || c.h < 1) return; seg([c.x, c.h, c.z], [JX, JY, s.z], (sel && sel.o === c) ? COL.acc : COL.ink, (sel && sel.o === c ? 0.7 : 0.05) * A); });
-      seg([JX, 0, s.z], [JX, JY, s.z], COL.ink, 0.25 * A, 1, [2, 3]);
-      const jd = diamond(JX, JY, s.z, 4.5, COL.ink, 0.85 * A);
+      cells.forEach((c) => { if (c.s !== s || c.na || c.h < 1) return; const hi = sel && sel.o === c; seg([c.x, c.h, c.z], [JX, JY, s.z], hi ? C.acc : C.ink, (hi ? 0.8 : 0.06) * A); });
+      seg([JX, 0, s.z], [JX, JY, s.z], C.ink, 0.35 * A, 1, [2, 3]);
+      const jd = diamond(JX, JY, s.z, 4.5, C.ink, 0.9 * A);
       picks.push({ kind: 'junc', o: s, x: jd[0], y: jd[1], r: jd[2] + 6 });
-      // performance ribbon
       const pts = st.pts;
       if (pts.length) {
-        seg([JX, JY, s.z], [pts[0].x, py(pts[0].p), s.z], COL.ink, 0.12 * A, 1, [2, 4]);
-        ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.hi), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); for (let i = pts.length - 1; i >= 0; i--) { const p = P(pts[i].x, py(pts[i].lo), s.z); ctx.lineTo(p[0], p[1]); } ctx.closePath(); ctx.fillStyle = rgba(COL.ink, 0.045 * A); ctx.fill();
-        ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.p), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.strokeStyle = rgba(COL.ink, 0.9 * A); ctx.lineWidth = 2; ctx.setLineDash([]); ctx.stroke();
-        // drop line + end marker
-        const e = pts[pts.length - 1], ec = e.p >= BE ? COL.up : COL.dn, ep = P(e.x, py(e.p), s.z);
-        seg([e.x, 0, s.z], [e.x, py(e.p), s.z], ec, 0.35 * A, 1, [2, 3]);
-        ctx.beginPath(); ctx.arc(ep[0], ep[1], 4.5, 0, 7); ctx.fillStyle = rgba(ec, A); ctx.fill(); ctx.strokeStyle = COL.bg; ctx.lineWidth = 2; ctx.stroke();
-        ctx.font = '600 10px "IBM Plex Mono", ui-monospace, monospace'; ctx.fillStyle = rgba(COL.ink, 0.9 * A); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-        if (W >= 700 || sportF === s.id) ctx.fillText(s.id + ' ' + pct(e.p) + '  N=' + e.n, ep[0] + 9, ep[1]);
-        picks.push({ kind: 'perf', o: s, x: ep[0], y: ep[1], r: 12 });
+        seg([JX, JY, s.z], [pts[0].x, py(pts[0].p), s.z], C.ink, 0.18 * A, 1, [2, 4]);
+        const showBand = sportF === s.id || ((sel || hover) && (sel || hover).kind === 'perf' && (sel || hover).o === s);
+        if (showBand) { ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.hi), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); for (let i = pts.length - 1; i >= 0; i--) { const p = P(pts[i].x, py(pts[i].lo), s.z); ctx.lineTo(p[0], p[1]); } ctx.closePath(); ctx.fillStyle = rgba(C.acc, 0.1); ctx.fill(); ctx.strokeStyle = rgba(C.acc, 0.35); ctx.lineWidth = 1; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]); }
+        ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.p), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.strokeStyle = rgba(C.ink, 0.92 * A); ctx.lineWidth = 2; ctx.setLineDash([]); ctx.lineJoin = 'round'; ctx.stroke();
+        const e = pts[pts.length - 1], ec = e.p >= BE ? C.up : C.dn, ep = P(e.x, py(e.p), s.z);
+        seg([e.x, 0, s.z], [e.x, py(e.p), s.z], ec, 0.45 * A, 1, [2, 3]);
+        ctx.beginPath(); ctx.arc(ep[0], ep[1], 5, 0, 7); ctx.fillStyle = rgba(ec, A); ctx.fill(); ctx.strokeStyle = C.bg; ctx.lineWidth = 2; ctx.stroke();
+        if (!sm || sportF === s.id) txt(s.id + '  ' + pct(e.p) + '  N=' + e.n, e.x, py(e.p), s.z, { dx: 10, a: 0.95 * A, size: sm ? 10.5 : 12, w: 600 });
+        picks.push({ kind: 'perf', o: s, x: ep[0], y: ep[1], r: 14 });
       } else {
-        const p = txt('<10 GRADED', PX0 + 10, 0, s.z, { a: 0.35 * A, size: 9 }); picks.push({ kind: 'perf', o: s, x: p[0] + 30, y: p[1], r: 14 });
+        const p = txt('UNDER 10 GRADED', PX0 + 10, 0, s.z, { a: 0.5 * A, size: 10 }); picks.push({ kind: 'perf', o: s, x: p[0] + 40, y: p[1], r: 16 });
       }
     });
-    // Formula v1
+    if (!sm) txt('02  MODEL LINE', JX, JY + 26, sportF ? SPORTS.find((x) => x.id === sportF).z : SPORTS[0].z, { align: 'center', a: 0.95, size: 13, w: 600 });
+    // 04 Formula v1
     const live = S.v1Live, dash = live ? null : [4, 4];
-    const pv = P(JX, V1PY, 0);
-    SPORTS.forEach((s) => { const A = laneA(s); seg([JX, JY, s.z], [JX, V1Y, s.z], COL.v1, (live ? 0.6 : 0.3) * A, 1, dash); seg([JX, V1Y, s.z], [JX, V1PY, 0], COL.v1, (live ? 0.5 : 0.25) * A, 1, dash); const d = diamond(JX, V1Y, s.z, 5, COL.v1, (live ? 0.95 : 0.7) * A, !live); if (W >= 700) txt('V1 · ' + s.id, JX, V1Y, s.z, { align: 'right', dx: -(d[2] + 6), a: 0.7 * A, size: 9, c: COL.v1 }); picks.push({ kind: 'v1', o: s, x: d[0], y: d[1], r: d[2] + 6 }); });
-    const pulse = live || reduce ? 1 : 1 + 0.12 * Math.sin(t * 2.2);
-    const dv = diamond(JX, V1PY, 0, 8 * pulse, COL.v1, live ? 1 : 0.85, !live);
-    txt('FORMULA V1', JX, V1PY, 0, { dx: dv[2] + 8, dy: -6, a: 0.95, size: 11, w: 600, c: COL.v1 });
-    if (W >= 700) txt(live ? 'LIVE · BUILT ' + fmtD(V1.built || asof).toUpperCase() : 'SHARED VERSION · BUILDS DEC 31', JX, V1PY, 0, { dx: dv[2] + 8, dy: 8, a: 0.5, size: 9 });
-    picks.push({ kind: 'v1p', o: 'v1', x: dv[0], y: dv[1], r: dv[2] + 8 });
-    // crosshair on hover target
+    SPORTS.forEach((s) => { const A = laneA(s); seg([JX, JY, s.z], [JX, V1Y, s.z], C.acc, (live ? 0.7 : 0.4) * A, 1, dash); seg([JX, V1Y, s.z], [JX, V1PY, 0], C.acc, (live ? 0.6 : 0.35) * A, 1, dash); const d = diamond(JX, V1Y, s.z, 5, C.acc, (live ? 0.95 : 0.85) * A, !live); if (!sm) txt('V1 · ' + s.id, JX, V1Y, s.z, { align: 'right', dx: -(d[2] + 6), a: 0.85 * A, size: 10, c: C.acc }); picks.push({ kind: 'v1', o: s, x: d[0], y: d[1], r: d[2] + 7 }); });
+    const pulse = live || reduce ? 1 : 1 + 0.1 * Math.sin(t * 2.2);
+    const dv = diamond(JX, V1PY, 0, 8 * pulse, C.acc, 1, !live);
+    txt('04  FORMULA V1', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: -7, a: 1, size: sm ? 11 : 13, w: 600, c: C.acc });
+    if (!sm) txt(live ? 'LIVE · BUILT ' + fmtD(V1.built || asof).toUpperCase() : 'SHARED VERSION · BUILDS DEC 31', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: 9, a: 0.65, size: 10 });
+    picks.push({ kind: 'v1p', o: 'v1', x: dv[0], y: dv[1], r: dv[2] + 9 });
     const h = sel || hover;
-    if (h) { ctx.strokeStyle = rgba(COL.acc, 0.9); ctx.lineWidth = 1; ctx.setLineDash([]); const r = 9; ctx.beginPath(); [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b]) => { ctx.moveTo(h.x + a * r, h.y + b * (r - 4)); ctx.lineTo(h.x + a * r, h.y + b * r); ctx.lineTo(h.x + a * (r - 4), h.y + b * r); }); ctx.stroke(); }
-    drawTriad();
+    if (h) { ctx.strokeStyle = rgba(C.acc, 1); ctx.lineWidth = 1.5; ctx.setLineDash([]); const r = 10; ctx.beginPath(); [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b]) => { ctx.moveTo(h.x + a * r, h.y + b * (r - 4)); ctx.lineTo(h.x + a * r, h.y + b * r); ctx.lineTo(h.x + a * (r - 4), h.y + b * r); }); ctx.stroke(); }
+    triad();
     requestAnimationFrame(frame);
   }
-  function drawTriad() {
-    const ox = W < 700 ? 30 : 40, oy = H - 34, L = 18;
-    [[1, 0, 0, 'X'], [0, 1, 0, 'Y'], [0, 0, 1, 'Z']].forEach(([x, y, z, n]) => { const x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb; ctx.strokeStyle = rgba(COL.ink, 0.5); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox + x1 * L, oy - y2 * L); ctx.stroke(); ctx.font = '500 9px "IBM Plex Mono", monospace'; ctx.fillStyle = rgba(COL.ink, 0.5); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(n, ox + x1 * (L + 8), oy - y2 * (L + 8)); });
+  function triad() {
+    const ox = 34, oy = H - 30, L = 16;
+    [[1, 0, 0, 'X'], [0, 1, 0, 'Y'], [0, 0, 1, 'Z']].forEach(([x, y, z, n]) => { const x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb; ctx.strokeStyle = rgba(C.ink, 0.55); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox + x1 * L, oy - y2 * L); ctx.stroke(); ctx.font = '500 9px ' + FONT; ctx.fillStyle = rgba(C.ink, 0.55); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(n, ox + x1 * (L + 8), oy - y2 * (L + 8)); });
   }
 
   // ---------- HUD text ----------
   const BUILD = Date.parse('2026-12-31T08:30:00Z');
-  function teleRow(k, v, cls) { const r = el('div', 'pkm-tr-row'); r.append(el('span', null, k), el('b', cls || null, v)); return r; }
   function tminus() { const ms = BUILD - Date.now(); if (ms <= 0) return 'BUILDING'; const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60; return 'T−' + d + 'D ' + String(h).padStart(2, '0') + ':' + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
   let tmEl = null;
-  function renderTele() {
-    tele.textContent = '';
-    const n = S.w + S.l;
-    tele.append(el('div', 'pkm-tele-h', 'TELEMETRY'),
-      teleRow('GAMES LOGGED', String(S.G.length)), teleRow('GRADED', String(S.gr.length)),
-      teleRow('ATS', n ? pct(S.w / n) : '—', n ? (S.w / n >= BE ? 'up' : 'dn') : null),
-      teleRow('95% RANGE', n ? pct(S.ci[0], 0) + '–' + pct(S.ci[1], 0) : '—'),
-      teleRow('OFFICIAL', S.ow + '–' + S.ol),
-      teleRow('AVG CLV', S.clvAvg == null ? '—' : (S.clvAvg >= 0 ? '+' : '') + S.clvAvg.toFixed(2) + ' PTS'),
-      teleRow('LESSONS', lesBars.filter((b) => b.show).length + ' (' + lesBars.filter((b) => b.show && b.status === 'Keep').length + ' KEPT)'));
-    const r = teleRow('FORMULA V1', S.v1Live ? 'LIVE' : tminus()); tmEl = r.lastChild; tele.append(r);
+  function cell(k, v, cls) { const c = el('div', 'pkm-cell'); c.append(el('span', null, k), el('b', cls || null, v)); return c; }
+  function renderStrip() {
+    strip.textContent = ''; const n = S.w + S.l;
+    strip.append(cell('GAMES LOGGED', String(S.G.length)), cell('GRADED', String(S.gr.length)),
+      cell('WIN RATE ATS', n ? pct(S.w / n) : '—', n ? (S.w / n >= BE ? 'up' : 'dn') : null),
+      cell('95% RANGE', n ? pct(S.ci[0], 0) + '–' + pct(S.ci[1], 0) : '—'),
+      cell('OFFICIAL PLAYS', S.ow + '–' + S.ol),
+      cell('AVG CLV', S.clvAvg == null ? '—' : (S.clvAvg >= 0 ? '+' : '') + S.clvAvg.toFixed(2) + ' PTS'),
+      cell('LESSONS', lesBars.filter((b) => b.show).length + ' · ' + lesBars.filter((b) => b.show && b.status === 'Keep').length + ' KEPT'));
+    const c = cell('FORMULA V1', S.v1Live ? 'LIVE' : tminus()); tmEl = c.lastChild; strip.append(c);
   }
-  setInterval(() => { if (tmEl && !S.v1Live && root.isConnected) tmEl.textContent = tminus(); }, 1000);
+  const ticker = setInterval(() => { if (!root.isConnected || root._pkTok !== tok) { clearInterval(ticker); return; } if (tmEl && !S.v1Live) tmEl.textContent = tminus(); }, 1000);
   function rr(k, v) { const p = el('div', 'pkm-rr'); p.append(el('span', null, k), el('b', null, v)); return p; }
   function renderRead() {
-    const h = sel || hover; readout.textContent = '';
-    if (!h) { readout.append(el('div', 'pkm-rh', 'READOUT'), el('p', null, 'Hover or tap any bar, line or node. Drag to rotate.')); return; }
+    const h = sel || hover; readout.textContent = ''; readout.classList.toggle('on', !!h); hint.classList.toggle('off', !!h);
+    if (!h) return;
     const o = h.o;
     if (h.kind === 'cell') {
       readout.append(el('div', 'pkm-rh', o.s.id + ' · INPUT'), el('div', 'pkm-rt', o.inp[1]));
       if (o.na) { readout.append(el('p', null, 'Doesn’t apply to ' + o.s.name + '.')); return; }
-      readout.append(rr('LOGGED', o.cov + ' / ' + o.n + ' GAMES'), rr('COVERAGE', o.n ? pct(o.cov / o.n, 0) : '—'));
+      readout.append(rr('LOGGED', o.cov + ' OF ' + o.n + ' GAMES'), rr('SHARE', o.n ? pct(o.cov / o.n, 0) : '—'));
       if (S.v1Live) readout.append(rr('V1 WEIGHT', o.w == null ? 'NOT USED' : (o.w >= 0 ? '+' : '') + o.w.toFixed(3)));
       readout.append(el('p', null, o.inp[3]));
     } else if (h.kind === 'les') {
       const b = o, k = b.w + b.lo;
-      readout.append(el('div', 'pkm-rh', 'LESSON · ' + b.l.id), el('div', 'pkm-rt', b.l.situation || 'Lesson'), rr('STATUS', String(b.status).toUpperCase()), rr('RECORD', b.w + '–' + b.lo + (b.p ? '–' + b.p : '') + (k ? ' (' + pct(b.w / k, 0) + ')' : '')), rr('PROGRESS', k + ' / 50 PICKS'), el('p', null, b.l.lesson || ''));
+      readout.append(el('div', 'pkm-rh', 'LESSON · ' + b.l.id), el('div', 'pkm-rt', b.l.situation || 'Lesson'), rr('STATUS', String(b.status).toUpperCase()), rr('RECORD', b.w + '–' + b.lo + (b.p ? '–' + b.p : '') + (k ? ' (' + pct(b.w / k, 0) + ')' : '')), rr('PROGRESS', k + ' OF 50 PICKS'), el('p', null, b.l.lesson || ''));
     } else if (h.kind === 'junc' || h.kind === 'lane') {
       const st = S.sport[o.id], k = st.w + st.l;
-      readout.append(el('div', 'pkm-rh', o.id + ' · MODEL LINE'), el('div', 'pkm-rt', o.name), rr('GAMES', String(st.n)), rr('WITH FULL INPUTS', String(st.F.length)), rr('ATS', k ? st.w + '–' + st.l + (st.p ? '–' + st.p : '') + ' (' + pct(st.w / k) + ')' : '—'), rr('OFFICIAL', st.ow + '–' + st.ol), el('p', null, 'The rating baseline adjusted for this sport’s game context. Each sport is modeled on its own.'));
+      readout.append(el('div', 'pkm-rh', o.id + ' · MODEL LINE'), el('div', 'pkm-rt', o.name), rr('GAMES', String(st.n)), rr('WITH FULL INPUTS', String(st.F.length)), rr('AGAINST THE SPREAD', k ? st.w + '–' + st.l + (st.p ? '–' + st.p : '') + ' (' + pct(st.w / k) + ')' : '—'), rr('OFFICIAL PLAYS', st.ow + '–' + st.ol), el('p', null, 'The rating baseline adjusted for this sport’s game context. Each sport is modeled on its own.'));
     } else if (h.kind === 'perf') {
       const st = S.sport[o.id], k = st.w + st.l, ci = wilson(st.w, k);
-      readout.append(el('div', 'pkm-rh', o.id + ' · RESULTS'), el('div', 'pkm-rt', 'Against the spread'), rr('RECORD', st.w + '–' + st.l + (st.p ? '–' + st.p : '')), rr('WIN RATE', k ? pct(st.w / k) : '—'), rr('95% RANGE', k ? pct(ci[0], 0) + '–' + pct(ci[1], 0) : '—'), rr('VS 52.4%', !k ? '—' : ci[0] > BE ? 'ABOVE' : ci[1] < BE ? 'BELOW' : 'TOO CLOSE TO CALL'));
+      readout.append(el('div', 'pkm-rh', o.id + ' · RESULTS'), el('div', 'pkm-rt', 'Against the spread'), rr('RECORD', st.w + '–' + st.l + (st.p ? '–' + st.p : '')), rr('WIN RATE', k ? pct(st.w / k) : '—'), rr('95% RANGE', k ? pct(ci[0], 0) + '–' + pct(ci[1], 0) : '—'), rr('VS 52.4% BREAK-EVEN', !k ? '—' : ci[0] > BE ? 'ABOVE' : ci[1] < BE ? 'BELOW' : 'TOO CLOSE TO CALL'));
     } else if (h.kind === 'v1' || h.kind === 'v1p') {
       const sp = h.kind === 'v1' ? o : null;
       readout.append(el('div', 'pkm-rh', 'FORMULA V1' + (sp ? ' · ' + sp.id : '')), el('div', 'pkm-rt', sp ? sp.name + ' version' : 'Shared version'));
       if (S.v1Live) {
-        const lg = sp && V1.leagues ? V1.leagues[sp.id] : null; const list = lg && lg.inputs ? lg.inputs : V1.inputs || [];
+        const lg = sp && V1.leagues ? V1.leagues[sp.id] : null, list = lg && lg.inputs ? lg.inputs : V1.inputs || [];
         if (lg && lg.home_edge != null) readout.append(rr('HOME EDGE', (+lg.home_edge >= 0 ? '+' : '') + (+lg.home_edge).toFixed(2) + ' PTS'));
-        list.slice(0, 8).forEach((i) => readout.append(rr(String(i.name || [].concat(i.features || []).join(', ')).toUpperCase().slice(0, 22), ((+i.coefficient >= 0 ? '+' : '') + (+i.coefficient).toFixed(3)))));
+        list.slice(0, 8).forEach((i) => readout.append(rr(String(i.name || [].concat(i.features || []).join(', ')).toUpperCase().slice(0, 24), (+i.coefficient >= 0 ? '+' : '') + (+i.coefficient).toFixed(3))));
       } else {
-        readout.append(rr('STATUS', 'NOT BUILT'), rr('BUILD', tminus()), el('p', null, sp ? 'Builds Dec 31 with its own home edge and its own weight for every input. Sports with fewer games lean on the shared version until they have enough data.' : 'The shared version the four sport versions are pulled toward when their own data is thin. Built Dec 31, then run unchanged on new games.'));
+        readout.append(rr('STATUS', 'NOT BUILT YET'), rr('BUILD', tminus()), el('p', null, sp ? 'Builds Dec 31 with its own home edge and its own weight for every input. Sports with fewer games lean on the shared version until they have enough data.' : 'The shared version the four sport versions are pulled toward when their own data is thin. Built Dec 31, then run unchanged on new games.'));
       }
     }
   }
+  function renderCap() {
+    if (sportF) {
+      const s = SPORTS.find((x) => x.id === sportF), st = S.sport[sportF], k = st.w + st.l;
+      cap.textContent = s.name + ': ' + st.n + ' games. Bars show how much of each input is logged for ' + s.id + ' games. The line shows ' + s.id + '’s running win rate against the spread' + (k ? ' (' + pct(st.w / k) + ' over ' + k + ' decided games)' : '') + '.';
+    } else cap.textContent = 'Read it left to right: 01 the inputs logged for each sport, 02 each sport’s model line, 03 results against the spread, 04 Formula v1 on Dec 31.';
+    hint.textContent = small() ? 'Tap anything for details · drag sideways to rotate' : 'Hover anything for details · drag or swipe sideways to rotate · pinch to zoom';
+  }
   function refresh() {
     compute();
-    sub.textContent = (S.v1Live ? 'PHASE 2 · FORMULA V1 LIVE' : 'PHASE 1 · DATA COLLECTION') + ' · ' + S.G.length + ' GAMES';
-    sub2.textContent = 'AS OF ' + fmtD(asof).toUpperCase() + (asof === days[days.length - 1] ? ' · LIVE DATA' : ' · REPLAY');
+    sub.textContent = (S.v1Live ? 'PHASE 2 · FORMULA V1 LIVE' : 'PHASE 1 · DATA COLLECTION') + ' · ' + (asof === days[days.length - 1] ? 'DATA THROUGH ' : 'REPLAY · AS OF ') + fmtD(asof).toUpperCase();
     dLab.textContent = fmtD(asof).toUpperCase();
     mW.disabled = !S.v1Live; mW.title = S.v1Live ? '' : 'Available once Formula v1 is built';
-    renderTele(); renderRead();
+    renderStrip(); renderRead(); renderCap();
   }
 
-  // ---------- events ----------
+  // ---------- input ----------
   const pos = (ev) => { const r = cv.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
   function pickAt(x, y) { let best = null, bd = 1e9; picks.forEach((p) => { const sp = p.o && (p.o.s || (SPORTS.includes(p.o) ? p.o : null)); if (sportF && sp && sp.id !== sportF) return; const d = Math.hypot(p.x - x, p.y - y); if (d < p.r && d < bd) { bd = d; best = p; } }); return best; }
+  function stopCam() { tgt = null; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); }
   cv.addEventListener('pointerdown', (ev) => { dragging = true; moved = 0; [lx, ly] = pos(ev); try { cv.setPointerCapture(ev.pointerId); } catch (e) { /* ignore */ } });
   cv.addEventListener('pointermove', (ev) => {
     const [x, y] = pos(ev);
-    if (dragging) { const dx = x - lx, dy = y - ly; moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { tgt = null; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); yaw += dx * 0.006; pitch = clamp(pitch + dy * 0.004, -0.05, 1.52); } lx = x; ly = y; return; }
+    if (dragging) { const dx = x - lx, dy = y - ly; moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { stopCam(); cam.yaw += dx * 0.006; cam.pitch = clamp(cam.pitch + dy * 0.004, -0.05, 1.52); } lx = x; ly = y; return; }
     if (ev.pointerType === 'mouse') { const p = pickAt(x, y); if ((p && p.o) !== (hover && hover.o)) { hover = p; renderRead(); } cv.style.cursor = p ? 'pointer' : 'grab'; }
   });
   cv.addEventListener('pointerup', (ev) => { dragging = false; if (moved > 4) return; const [x, y] = pos(ev); const p = pickAt(x, y); sel = p && (!sel || sel.o !== p.o) ? p : null; renderRead(); });
+  cv.addEventListener('pointercancel', () => { dragging = false; });
   cv.addEventListener('pointerleave', () => { if (hover) { hover = null; renderRead(); } });
-  cv.addEventListener('wheel', (ev) => { if (!(ev.ctrlKey || ev.metaKey)) return; ev.preventDefault(); zoom = clamp(zoom * (ev.deltaY < 0 ? 1.08 : 1 / 1.08), 0.6, 2.6); tgt = null; }, { passive: false });
+  // Trackpad and mouse wheel: a pinch (sent as ctrl+wheel) zooms, a sideways two-finger swipe rotates and is kept from
+  // triggering the browser's back/forward gesture, and an up/down swipe scrolls the page (in full screen it tilts instead).
+  stageEl.addEventListener('wheel', (ev) => {
+    if (ev.ctrlKey || ev.metaKey) { ev.preventDefault(); stopCam(); cam.zoom = clamp(cam.zoom * Math.exp(-ev.deltaY * 0.01), 0.6, 3); return; }
+    const ax = Math.abs(ev.deltaX), ay = Math.abs(ev.deltaY);
+    if (ax > 0 && ax > ay * 0.6) { ev.preventDefault(); stopCam(); cam.yaw -= ev.deltaX * 0.0045; return; }
+    if (full) { ev.preventDefault(); stopCam(); cam.pitch = clamp(cam.pitch + ev.deltaY * 0.003, -0.05, 1.52); }
+  }, { passive: false });
   cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab';
-  zin.onclick = () => { tgt = { yaw, pitch, zoom: clamp(zoom * 1.2, 0.6, 2.6) }; }; zout.onclick = () => { tgt = { yaw, pitch, zoom: clamp(zoom / 1.2, 0.6, 2.6) }; };
+  zin.onclick = () => { tgt = Object.assign({}, cam, tgt || {}, { zoom: clamp((tgt ? tgt.zoom : cam.zoom) * 1.25, 0.6, 3) }); setAuto(false); };
+  zout.onclick = () => { tgt = Object.assign({}, cam, tgt || {}, { zoom: clamp((tgt ? tgt.zoom : cam.zoom) / 1.25, 0.6, 3) }); setAuto(false); };
   autoB.onclick = () => { tgt = null; setAuto(!auto); };
   mCov.onclick = () => { metric = 'cov'; mCov.classList.add('on'); mW.classList.remove('on'); refresh(); };
   mW.onclick = () => { if (!S.v1Live) return; metric = 'w'; mW.classList.add('on'); mCov.classList.remove('on'); refresh(); };
   slider.oninput = () => { asof = days[+slider.value]; refresh(); };
   let timer = null;
   playB.onclick = () => { if (timer) { clearInterval(timer); timer = null; playB.textContent = '▶ REPLAY'; return; } let i = 0; playB.textContent = '■ STOP'; timer = setInterval(() => { slider.value = i; asof = days[i]; refresh(); if (++i >= days.length) { clearInterval(timer); timer = null; playB.textContent = '▶ REPLAY'; } }, 420); };
-  if (window.ResizeObserver) new ResizeObserver(size).observe(view); else window.addEventListener('resize', size);
-  size(); refresh(); requestAnimationFrame(frame);
+  // full screen: the real Fullscreen API where available, otherwise a fixed overlay
+  function setFull(v) { full = v; root.classList.toggle('pkm-full', v); fsB.textContent = v ? '✕ EXIT FULL SCREEN' : '⤢ FULL SCREEN'; document.documentElement.classList.toggle('pkm-lock', v && !document.fullscreenElement); requestAnimationFrame(size); }
+  fsB.onclick = () => {
+    if (full) { if (document.fullscreenElement) document.exitFullscreen(); else setFull(false); return; }
+    if (root.requestFullscreen) root.requestFullscreen().then(() => setFull(true)).catch(() => setFull(true)); else setFull(true);
+  };
+  document.addEventListener('fullscreenchange', () => { if (!document.fullscreenElement && full) setFull(false); });
+  document.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && full && !document.fullscreenElement) setFull(false); });
+  if (window.ResizeObserver) new ResizeObserver(() => size()).observe(stageEl); else window.addEventListener('resize', size);
+  window.addEventListener('resize', () => { if (full) size(); });
+  pBtns.iso.classList.add('on'); chipEls[0].classList.add('on');
+  size(); cam.ox = FOX; cam.oy = FOY; refresh(); requestAnimationFrame(frame);
 };
