@@ -165,7 +165,7 @@ window.pkMap = function (root, games, lessons, v1) {
   function size() {
     const r = stageEl.getBoundingClientRect(); W = Math.max(300, r.width);
     if (full) H = Math.max(320, window.innerHeight - bar.offsetHeight - strip.offsetHeight);
-    else H = small() ? Math.round(clamp(W * 0.78, 300, 500)) : Math.round(clamp(W * 0.6, 560, 780));
+    else H = small() ? Math.round(clamp(W * 0.78, 300, 500)) : Math.round(clamp(Math.min(W * 0.6, window.innerHeight * 0.8), 480, 780));
     const d = window.devicePixelRatio || 1; cv.width = W * d; cv.height = H * d; cv.style.height = H + 'px'; ctx.setTransform(d, 0, 0, d, 0, 0);
     fit();
     if (focused && sportF) { cam.ox = W * 0.5; cam.oy = H * (small() ? 0.64 : 0.68); } else { cam.ox = FOX; cam.oy = FOY; }
@@ -369,7 +369,7 @@ window.pkMap = function (root, games, lessons, v1) {
       const s = SPORTS.find((x) => x.id === sportF), st = S.sport[sportF], k = st.w + st.l;
       cap.textContent = s.name + ': ' + st.n + ' games. Bars show how much of each input is logged for ' + s.id + ' games. The line shows ' + s.id + '’s running win rate against the spread' + (k ? ' (' + pct(st.w / k) + ' over ' + k + ' decided games)' : '') + '.';
     } else cap.textContent = 'Read it left to right: 01 the inputs logged for each sport, 02 each sport’s model line, 03 results against the spread, 04 Formula v1 on Dec 31.';
-    hint.textContent = small() ? 'Tap anything for details · drag sideways to rotate' : 'Hover anything for details · drag or swipe sideways to rotate · pinch to zoom';
+    hint.textContent = small() ? 'Tap anything for details · drag sideways to rotate' : 'Hover anything for details · swipe or drag to rotate and tilt · pinch to zoom';
   }
   function refresh() {
     compute();
@@ -392,13 +392,15 @@ window.pkMap = function (root, games, lessons, v1) {
   cv.addEventListener('pointerup', (ev) => { dragging = false; if (moved > 4) return; const [x, y] = pos(ev); const p = pickAt(x, y); sel = p && (!sel || sel.o !== p.o) ? p : null; renderRead(); });
   cv.addEventListener('pointercancel', () => { dragging = false; });
   cv.addEventListener('pointerleave', () => { if (hover) { hover = null; renderRead(); } });
-  // Trackpad and mouse wheel: a pinch (sent as ctrl+wheel) zooms, a sideways two-finger swipe rotates and is kept from
-  // triggering the browser's back/forward gesture, and an up/down swipe scrolls the page (in full screen it tilts instead).
+  // Trackpad and mouse wheel are always locked to the map while the cursor is over it: a pinch (sent as ctrl+wheel) zooms,
+  // a sideways swipe rotates, an up/down swipe tilts, and the page never scrolls or swipes back to another page.
+  // Phones send touch events instead, so on a phone the page still scrolls normally and a sideways drag rotates.
   stageEl.addEventListener('wheel', (ev) => {
-    if (ev.ctrlKey || ev.metaKey) { ev.preventDefault(); stopCam(); cam.zoom = clamp(cam.zoom * Math.exp(-ev.deltaY * 0.01), 0.6, 3); return; }
-    const ax = Math.abs(ev.deltaX), ay = Math.abs(ev.deltaY);
-    if (ax > 0 && ax > ay * 0.6) { ev.preventDefault(); stopCam(); cam.yaw -= ev.deltaX * 0.0045; return; }
-    if (full) { ev.preventDefault(); stopCam(); cam.pitch = clamp(cam.pitch + ev.deltaY * 0.003, -0.05, 1.52); }
+    ev.preventDefault(); stopCam();
+    if (ev.ctrlKey || ev.metaKey) { cam.zoom = clamp(cam.zoom * Math.exp(-ev.deltaY * 0.01), 0.6, 3); return; }
+    const k = ev.deltaMode === 1 ? 16 : 1;
+    cam.yaw -= ev.deltaX * k * 0.0045;
+    cam.pitch = clamp(cam.pitch - ev.deltaY * k * 0.003, -0.05, 1.52);
   }, { passive: false });
   cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab';
   zin.onclick = () => { tgt = Object.assign({}, cam, tgt || {}, { zoom: clamp((tgt ? tgt.zoom : cam.zoom) * 1.25, 0.6, 3) }); setAuto(false); };
