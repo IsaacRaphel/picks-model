@@ -109,7 +109,8 @@ html.pkm-lock,html.pkm-lock body{overflow:hidden}
  .pkm-stage{display:flex;flex-direction:column}
  .pkm-tl{position:static;order:-1;max-width:none;padding:14px 14px 0}
  .pkm-title{font-size:11.5px}.pkm-cap{font-size:13px}
- .pkm-tr{top:auto;bottom:12px;right:12px}
+ .pkm-tr{position:static;order:1;justify-content:flex-end;padding:8px 12px 0}
+ .pkm-read{order:2}
  .pkm-tr .pkm-btn:first-child{display:none}
  .pkm-read{position:static;width:auto;margin:0;border-left:0;border-right:0}
  .pkm-hint{display:none}
@@ -145,7 +146,7 @@ html.pkm-lock,html.pkm-lock body{overflow:hidden}
   <span>Isaac Raphel · Indiana University · Research project · no real money wagered · not betting advice</span>
   <span class="flinks"><a href="method.html">Methodology</a> · <a href="changelog.html">Changelog</a> · <a href="method.html#data">Data</a> · <a href="model.html">See every game →</a></span>
 </div></footer>
-<script src="assets/pkmap.js?v=20261130"></script>
+<script src="assets/pkmap.js?v=20261130b"></script>
 <script>
 const j=(u,d)=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():d).catch(()=>d);
 Promise.all([j('data/games.json',[]),j('data/lessons.json',[]),j('data/formula_v1.json',null)]).then(([G,L,V])=>{window.pkMap(document.getElementById('map'),G,L,V);});

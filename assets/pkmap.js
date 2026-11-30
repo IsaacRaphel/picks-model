@@ -175,7 +175,7 @@ window.pkMap = function (root, games, lessons, v1) {
     const y0 = PRE.iso[0], p0 = PRE.iso[1], c1 = Math.cos(y0), s1 = Math.sin(y0), c2 = Math.cos(p0), s2 = Math.sin(p0);
     let a = 1e9, b = -1e9, c = 1e9, d = -1e9;
     [X0 - 70, PX1 + 40].forEach((x) => [WALLZ, FRONTZ].forEach((z) => [0, PH + 30, V1PY + 20].forEach((y) => { const xx = x - HOME.cx, yy = y - HOME.cy, zz = z - HOME.cz, x1 = xx * c1 - zz * s1, z1 = xx * s1 + zz * c1, y2 = yy * c2 - z1 * s2; a = Math.min(a, x1); b = Math.max(b, x1); c = Math.min(c, y2); d = Math.max(d, y2); })));
-    const sm = small(), padL = sm ? 52 : 100, padR = sm ? 26 : 70, padT = sm ? 20 : 150, padB = sm ? 30 : 140;
+    const sm = small(), padL = sm ? 52 : 100, padR = sm ? 26 : 70, padT = sm ? 10 : 150, padB = sm ? 90 : 140;
     K0 = Math.min((W - padL - padR) / (b - a), (H - padT - padB) / (d - c)) * (sm ? 1.12 : 1.22);
     FOX = padL + (W - padL - padR) / 2 - ((a + b) / 2) * K0; FOY = padT + (H - padT - padB) / 2 + ((c + d) / 2) * K0;
   }
@@ -190,6 +190,7 @@ window.pkMap = function (root, games, lessons, v1) {
     o = o || {}; const p = P(x, y, z);
     ctx.font = (o.w || 500) + ' ' + (o.size || 11) + 'px ' + FONT; ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'middle';
     const X = p[0] + (o.dx || 0), Y = p[1] + (o.dy || 0);
+    LT = { X, Y, w: ctx.measureText(s).width, align: ctx.textAlign, size: o.size || 11, rot: o.rot || 0 };
     ctx.save(); ctx.translate(X, Y); if (o.rot) ctx.rotate(o.rot);
     if (o.halo !== false) { ctx.lineWidth = 4; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(243,244,246,.92)'; ctx.strokeText(s, 0, 0); }
     ctx.fillStyle = rgba(o.c || C.ink, o.a == null ? 0.7 : o.a); ctx.fillText(s, 0, 0); ctx.restore();
@@ -205,10 +206,14 @@ window.pkMap = function (root, games, lessons, v1) {
     [[x0, z0], [x1, z0], [x1, z1], [x0, z1]].forEach(([a, b]) => { const p = P(a, 0, b), q = P(a, h, b); ctx.moveTo(p[0], p[1]); ctx.lineTo(q[0], q[1]); });
     [[x0, z0], [x1, z0], [x1, z1], [x0, z1], [x0, z0]].map(([a, b]) => P(a, 0, b)).forEach((p, i) => (i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]))); ctx.stroke();
   }
+  function hull(pts) { pts = pts.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]); const cr = (o, a, b) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]); const lo = [], up = []; pts.forEach((p) => { while (lo.length > 1 && cr(lo[lo.length - 2], lo[lo.length - 1], p) <= 0) lo.pop(); lo.push(p); }); for (let i = pts.length - 1; i >= 0; i--) { const p = pts[i]; while (up.length > 1 && cr(up[up.length - 2], up[up.length - 1], p) <= 0) up.pop(); up.push(p); } return lo.slice(0, -1).concat(up.slice(0, -1)); }
+  function boxHull(x, z, w, d, h) { const c = []; [x - w / 2, x + w / 2].forEach((a) => [z - d / 2, z + d / 2].forEach((b) => [0, Math.max(h, 0.5)].forEach((y) => { const p = P(a, y, b); c.push([p[0], p[1]]); }))); return hull(c); }
   function diamond(x, y, z, r, c, a, hollow) { const p = P(x, y, z), rr = r * p[3] * 1.6 + 2.5; ctx.beginPath(); ctx.moveTo(p[0], p[1] - rr); ctx.lineTo(p[0] + rr, p[1]); ctx.lineTo(p[0], p[1] + rr); ctx.lineTo(p[0] - rr, p[1]); ctx.closePath(); ctx.setLineDash(hollow ? [3, 2] : []); ctx.fillStyle = hollow ? C.bg : rgba(c, a); ctx.fill(); ctx.strokeStyle = rgba(c, Math.min(1, a + 0.15)); ctx.lineWidth = 1.4; ctx.stroke(); ctx.setLineDash([]); return [p[0], p[1], rr]; }
 
   // ---------- frame ----------
-  const tok = {}; root._pkTok = tok; let picks = [];
+  const tok = {}; root._pkTok = tok; let picks = [], LT = null;
+  // make the label drawn last clickable
+  function hitLabel(kind, o, pri) { if (!LT) return; const L = LT, x0 = L.align === 'right' ? -L.w : L.align === 'center' ? -L.w / 2 : 0; picks.push({ kind, o, shape: 'rot', X: L.X, Y: L.Y, u0: x0 - 4, u1: x0 + L.w + 4, hh: L.size / 2 + 4, ang: L.rot, pri: pri == null ? 2 : pri }); }
   const laneA = (s) => (!sportF || sportF === s.id ? 1 : 0.14);
   function frame(now) {
     if (root._pkTok !== tok || !root.isConnected) return;
@@ -224,32 +229,38 @@ window.pkMap = function (root, games, lessons, v1) {
     for (let z = GZ0; z <= GZ1 + 0.1; z += 40) seg([GX0, 0, z], [GX1, 0, z], C.ink, 0.05);
     // 01 wall
     const wl = [X0 - 24, X0 + (INP.length - 1) * DX + 24];
-    [0, 0.25, 0.5, 0.75, 1].forEach((f) => { const y = f * HMAX; seg([wl[0], y, WALLZ], [wl[1], y, WALLZ], C.ink, f === 0 ? 0.25 : 0.09); if (!sm || f % 0.5 === 0) txt(Math.round(f * 100) + '%', wl[0], y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); });
+    [0, 0.25, 0.5, 0.75, 1].forEach((f) => { const y = f * HMAX; seg([wl[0], y, WALLZ], [wl[1], y, WALLZ], C.ink, f === 0 ? 0.25 : 0.09); if (!sm || f % 0.5 === 0) { txt(Math.round(f * 100) + '%', wl[0], y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); hitLabel('step', 1); } });
     seg([wl[0], 0, WALLZ], [wl[0], HMAX, WALLZ], C.ink, 0.3);
-    txt('01  INPUTS', wl[0], HMAX + 30, WALLZ, { a: 0.95, size: sm ? 11 : 13, w: 600 });
-    if (!sm) txt(metric === 'w' && S.v1Live ? 'FORMULA V1 WEIGHT, RELATIVE' : 'SHARE OF GAMES LOGGED', wl[0], HMAX + 14, WALLZ, { a: 0.55, size: 10 });
+    [[[wl[0], 0, WALLZ], [wl[0], HMAX, WALLZ]], [[wl[0], 0, WALLZ], [wl[1], 0, WALLZ]]].forEach(([a, b]) => { const p = P(a[0], a[1], a[2]), q = P(b[0], b[1], b[2]); picks.push({ kind: 'step', o: 1, shape: 'seg', x1: p[0], y1: p[1], x2: q[0], y2: q[1], r: 4, pri: 3 }); });
+    txt('01  INPUTS', wl[0], HMAX + 30, WALLZ, { a: 0.95, size: sm ? 11 : 13, w: 600 }); hitLabel('step', 1);
+    if (!sm) txt(metric === 'w' && S.v1Live ? 'FORMULA V1 WEIGHT, RELATIVE' : 'SHARE OF GAMES LOGGED', wl[0], HMAX + 14, WALLZ, { a: 0.55, size: 10 }); if (!sm) hitLabel('step', 1);
     // 03 wall
-    for (let p = PLO; p <= PHI + 1e-6; p += 0.05) { const y = py(p), maj = Math.abs(p * 10 - Math.round(p * 10)) < 1e-6; seg([PX0, y, WALLZ], [PX1, y, WALLZ], C.ink, maj ? 0.1 : 0.045); if (maj && (!sm || Math.round(p * 100) % 20 === 10)) txt(Math.round(p * 100) + '%', PX0, y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); }
+    for (let p = PLO; p <= PHI + 1e-6; p += 0.05) { const y = py(p), maj = Math.abs(p * 10 - Math.round(p * 10)) < 1e-6; seg([PX0, y, WALLZ], [PX1, y, WALLZ], C.ink, maj ? 0.1 : 0.045); if (maj && (!sm || Math.round(p * 100) % 20 === 10)) { txt(Math.round(p * 100) + '%', PX0, y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); hitLabel('step', 3); } }
     seg([PX0, 0, WALLZ], [PX0, PH, WALLZ], C.ink, 0.3);
-    txt('03  RESULTS', PX1, PH + 30, WALLZ, { align: 'right', a: 0.95, size: sm ? 11 : 13, w: 600 });
-    if (!sm) txt('WIN RATE AGAINST THE SPREAD', PX1, PH + 14, WALLZ, { align: 'right', a: 0.55, size: 10 });
+    { const p = P(PX0, 0, WALLZ), q = P(PX0, PH, WALLZ); picks.push({ kind: 'step', o: 3, shape: 'seg', x1: p[0], y1: p[1], x2: q[0], y2: q[1], r: 4, pri: 3 }); }
+    txt('03  RESULTS', PX1, PH + 30, WALLZ, { align: 'right', a: 0.95, size: sm ? 11 : 13, w: 600 }); hitLabel('step', 3);
+    if (!sm) { txt('WIN RATE AGAINST THE SPREAD', PX1, PH + 14, WALLZ, { align: 'right', a: 0.55, size: 10 }); hitLabel('step', 3); }
     // time axis
-    [0, Math.floor((days.length - 1) / 2), days.length - 1].forEach((i) => { const x = tx(days[i]); seg([x, 0, FRONTZ - 8], [x, 0, FRONTZ + 4], C.ink, 0.4); txt(fmtD(days[i]).toUpperCase(), x, 0, FRONTZ + 18, { align: 'center', a: 0.6, size: 10 }); });
+    [0, Math.floor((days.length - 1) / 2), days.length - 1].forEach((i) => { const x = tx(days[i]); seg([x, 0, FRONTZ - 8], [x, 0, FRONTZ + 4], C.ink, 0.4); txt(fmtD(days[i]).toUpperCase(), x, 0, FRONTZ + 18, { align: 'center', a: 0.6, size: 10 }); hitLabel('time', null); });
     if (asof !== days[days.length - 1]) { const ax = tx(asof); seg([ax, 0, GZ0], [ax, 0, FRONTZ], C.acc, 0.5, 1, [3, 4]); }
     // break-even plane
     const by = py(BE);
-    poly([[PX0, by, WALLZ], [PX1, by, WALLZ], [PX1, by, FRONTZ - 10], [PX0, by, FRONTZ - 10]], rgba(C.ink, 0.035), rgba(C.ink, 0.35), 1);
-    txt('BREAK-EVEN 52.4%', PX0, by, FRONTZ - 10, { dx: 6, dy: -10, a: 0.8, size: 10, w: 600 });
+    const beP = [[PX0, by, WALLZ], [PX1, by, WALLZ], [PX1, by, FRONTZ - 10], [PX0, by, FRONTZ - 10]];
+    const beHot = (sel && sel.kind === 'be') || (hover && hover.kind === 'be');
+    poly(beP, rgba(beHot ? C.acc : C.ink, beHot ? 0.08 : 0.035), rgba(beHot ? C.acc : C.ink, beHot ? 0.8 : 0.35), 1);
+    picks.push({ kind: 'be', o: 'be', shape: 'poly', pts: beP.map((v) => P(v[0], v[1], v[2])), pri: 4 });
+    txt('BREAK-EVEN 52.4%', PX0, by, FRONTZ - 10, { dx: 6, dy: -10, a: 0.8, size: 10, w: 600 }); hitLabel('be', 'be');
     // lanes
     SPORTS.forEach((s) => {
       const A = laneA(s), st = S.sport[s.id];
       seg([X0 - 26, 0, s.z], [PX1, 0, s.z], C.ink, 0.12 * A, 1, [2, 6]);
       const lp = txt(s.id, X0 - 40, 0, s.z, { align: 'right', a: 0.95 * A, size: sm ? 11 : 15, w: 600 });
-      if (!sm) txt(st.n + ' GAMES', X0 - 40, 0, s.z, { align: 'right', a: 0.55 * A, size: 10, dy: 15 });
-      picks.push({ kind: 'lane', o: s, x: lp[0] - 18, y: lp[1], r: 20 });
+      hitLabel('lane', s);
+      if (!sm) { txt(st.n + ' GAMES', X0 - 40, 0, s.z, { align: 'right', a: 0.55 * A, size: 10, dy: 15 }); hitLabel('lane', s); }
     });
     seg([X0 - 26, 0, LZ], [X0 + (INP.length - 1) * DX + 26, 0, LZ], C.ink, 0.12, 1, [2, 6]);
-    if (!sm) txt('LESSONS', X0 - 40, 0, LZ, { align: 'right', a: 0.7, size: 11, w: 600 });
+    if (!sm) { txt('LESSONS', X0 - 40, 0, LZ, { align: 'right', a: 0.7, size: 11, w: 600 }); hitLabel('lesrow', 'lesrow'); }
+    { const a = P(X0 - 20, 0, LZ), b = P(X0 + (INP.length - 1) * DX + 20, 0, LZ); picks.push({ kind: 'lesrow', o: 'lesrow', shape: 'seg', x1: a[0], y1: a[1], x2: b[0], y2: b[1], r: 6, pri: 3 }); }
     // bars, far to near
     const items = [];
     cells.forEach((c) => items.push({ z: P(c.x, 0, c.z)[2], c }));
@@ -262,24 +273,24 @@ window.pkMap = function (root, games, lessons, v1) {
         if (c.na) { const p = P(c.x, 0, c.z), r = 3.5 * p[3] + 1.5; ctx.strokeStyle = rgba(C.ink, 0.3 * A); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(p[0] - r, p[1] - r); ctx.lineTo(p[0] + r, p[1] + r); ctx.moveTo(p[0] + r, p[1] - r); ctx.lineTo(p[0] - r, p[1] + r); ctx.stroke(); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 10 }); return; }
         const col = hi ? C.acc : (metric === 'w' && S.v1Live && c.w != null && c.w < 0 ? C.dn : C.ink);
         box(c.x, c.z, BW, BD, c.h, (hi ? 1 : 0.62) * A, (hi ? 0.16 : 0.06) * A, col);
-        const p = P(c.x, c.h, c.z); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 11 });
+        const p = P(c.x, c.h, c.z); picks.push({ kind: 'cell', o: c, x: p[0], y: p[1], r: 9, pri: 0 }); picks.push({ kind: 'cell', o: c, shape: 'poly', pts: boxHull(c.x, c.z, BW + 4, BD + 4, c.h), pri: 1 });
       } else {
         const b = it.b, hi = isHot(b), col = hi ? C.acc : b.status === 'Keep' ? C.up : b.status === 'Dropped' ? C.dn : C.ink, f = sportF ? 0.4 : 1;
         box(b.x, b.z, 7, 16, b.h, (hi ? 1 : 0.5) * f, (hi ? 0.2 : 0.05) * f, col);
-        const p = P(b.x, b.h, b.z); picks.push({ kind: 'les', o: b, x: p[0], y: p[1], r: 9 });
+        const p = P(b.x, b.h, b.z); picks.push({ kind: 'les', o: b, x: p[0], y: p[1], r: 8, pri: 0 }); picks.push({ kind: 'les', o: b, shape: 'poly', pts: boxHull(b.x, b.z, 11, 20, b.h), pri: 1 });
       }
     });
     // column labels
     INP.forEach((inp, i) => {
-      const x = X0 + i * DX, on = (sel && sel.o && sel.o.inp === inp) || (hover && hover.o && hover.o.inp === inp);
+      const x = X0 + i * DX, on = [sel, hover].some((h) => h && h.o && (h.o === inp || h.o.inp === inp));
       if (sm && !on) return;
-      txt(inp[1].toUpperCase(), x, 0, FRONTZ, { align: 'right', rot: -0.62, a: on ? 1 : 0.62, size: 10.5, c: on ? C.acc : C.ink, w: on ? 600 : 500 });
+      txt(inp[1].toUpperCase(), x, 0, FRONTZ, { align: 'right', rot: -0.62, a: on ? 1 : 0.62, size: 10.5, c: on ? C.acc : C.ink, w: on ? 600 : 500 }); hitLabel('col', inp);
     });
     // 02 model line, wiring, 03 ribbons
     SPORTS.forEach((s) => {
       const A = laneA(s), st = S.sport[s.id];
-      cells.forEach((c) => { if (c.s !== s || c.na || c.h < 1) return; const hi = sel && sel.o === c; seg([c.x, c.h, c.z], [JX, JY, s.z], hi ? C.acc : C.ink, (hi ? 0.8 : 0.06) * A); });
-      seg([JX, 0, s.z], [JX, JY, s.z], C.ink, 0.35 * A, 1, [2, 3]);
+      cells.forEach((c) => { if (c.s !== s || c.na || c.h < 1) return; const hi = sel && sel.o === c; seg([c.x, c.h, c.z], [JX, JY, s.z], hi ? C.acc : C.ink, (hi ? 0.8 : 0.06) * A); const a = P(c.x, c.h, c.z), b = P(JX, JY, s.z); picks.push({ kind: 'junc', o: s, shape: 'seg', x1: a[0], y1: a[1], x2: b[0], y2: b[1], r: 3, pri: 3 }); });
+      seg([JX, 0, s.z], [JX, JY, s.z], C.ink, 0.35 * A, 1, [2, 3]); { const a = P(JX, 0, s.z), b = P(JX, JY, s.z); picks.push({ kind: 'junc', o: s, shape: 'seg', x1: a[0], y1: a[1], x2: b[0], y2: b[1], r: 5, pri: 1 }); }
       const jd = diamond(JX, JY, s.z, 4.5, C.ink, 0.9 * A);
       picks.push({ kind: 'junc', o: s, x: jd[0], y: jd[1], r: jd[2] + 6 });
       const pts = st.pts;
@@ -287,32 +298,34 @@ window.pkMap = function (root, games, lessons, v1) {
         seg([JX, JY, s.z], [pts[0].x, py(pts[0].p), s.z], C.ink, 0.18 * A, 1, [2, 4]);
         const showBand = sportF === s.id || ((sel || hover) && (sel || hover).kind === 'perf' && (sel || hover).o === s);
         if (showBand) { ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.hi), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); for (let i = pts.length - 1; i >= 0; i--) { const p = P(pts[i].x, py(pts[i].lo), s.z); ctx.lineTo(p[0], p[1]); } ctx.closePath(); ctx.fillStyle = rgba(C.acc, 0.1); ctx.fill(); ctx.strokeStyle = rgba(C.acc, 0.35); ctx.lineWidth = 1; ctx.setLineDash([3, 3]); ctx.stroke(); ctx.setLineDash([]); }
-        ctx.beginPath(); pts.forEach((q, i) => { const p = P(q.x, py(q.p), s.z); i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.strokeStyle = rgba(C.ink, 0.92 * A); ctx.lineWidth = 2; ctx.setLineDash([]); ctx.lineJoin = 'round'; ctx.stroke();
+        const rp = pts.map((q) => P(q.x, py(q.p), s.z)); for (let i = 1; i < rp.length; i++) picks.push({ kind: 'perf', o: s, shape: 'seg', x1: rp[i - 1][0], y1: rp[i - 1][1], x2: rp[i][0], y2: rp[i][1], r: 6, pri: 1 });
+        const rHot = [sel, hover].some((h) => h && h.kind === 'perf' && h.o === s);
+        ctx.beginPath(); rp.forEach((p, i) => { i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.strokeStyle = rgba(rHot ? C.acc : C.ink, 0.92 * A); ctx.lineWidth = rHot ? 2.6 : 2; ctx.setLineDash([]); ctx.lineJoin = 'round'; ctx.stroke();
         const e = pts[pts.length - 1], ec = e.p >= BE ? C.up : C.dn, ep = P(e.x, py(e.p), s.z);
-        seg([e.x, 0, s.z], [e.x, py(e.p), s.z], ec, 0.45 * A, 1, [2, 3]);
+        seg([e.x, 0, s.z], [e.x, py(e.p), s.z], ec, 0.45 * A, 1, [2, 3]); { const a = P(e.x, 0, s.z); picks.push({ kind: 'perf', o: s, shape: 'seg', x1: a[0], y1: a[1], x2: ep[0], y2: ep[1], r: 5, pri: 1 }); }
         ctx.beginPath(); ctx.arc(ep[0], ep[1], 5, 0, 7); ctx.fillStyle = rgba(ec, A); ctx.fill(); ctx.strokeStyle = C.bg; ctx.lineWidth = 2; ctx.stroke();
-        if (!sm || sportF === s.id) txt(s.id + '  ' + pct(e.p) + '  N=' + e.n, e.x, py(e.p), s.z, { dx: 10, a: 0.95 * A, size: sm ? 10.5 : 12, w: 600 });
+        if (!sm || sportF === s.id) { txt(s.id + '  ' + pct(e.p) + '  N=' + e.n, e.x, py(e.p), s.z, { dx: 10, a: 0.95 * A, size: sm ? 10.5 : 12, w: 600 }); hitLabel('perf', s); }
         picks.push({ kind: 'perf', o: s, x: ep[0], y: ep[1], r: 14 });
       } else {
         const p = txt('UNDER 10 GRADED', PX0 + 10, 0, s.z, { a: 0.5 * A, size: 10 }); picks.push({ kind: 'perf', o: s, x: p[0] + 40, y: p[1], r: 16 });
       }
     });
-    if (!sm) txt('02  MODEL LINE', JX, JY + 26, sportF ? SPORTS.find((x) => x.id === sportF).z : SPORTS[0].z, { align: 'center', a: 0.95, size: 13, w: 600 });
+    if (!sm) { txt('02  MODEL LINE', JX, JY + 26, sportF ? SPORTS.find((x) => x.id === sportF).z : SPORTS[0].z, { align: 'center', a: 0.95, size: 13, w: 600 }); hitLabel('step', 2); }
     // 04 Formula v1
     const live = S.v1Live, dash = live ? null : [4, 4];
-    SPORTS.forEach((s) => { const A = laneA(s); seg([JX, JY, s.z], [JX, V1Y, s.z], C.acc, (live ? 0.7 : 0.4) * A, 1, dash); seg([JX, V1Y, s.z], [JX, V1PY, 0], C.acc, (live ? 0.6 : 0.35) * A, 1, dash); const d = diamond(JX, V1Y, s.z, 5, C.acc, (live ? 0.95 : 0.85) * A, !live); if (!sm) txt('V1 · ' + s.id, JX, V1Y, s.z, { align: 'right', dx: -(d[2] + 6), a: 0.85 * A, size: 10, c: C.acc }); picks.push({ kind: 'v1', o: s, x: d[0], y: d[1], r: d[2] + 7 }); });
+    SPORTS.forEach((s) => { const A = laneA(s); seg([JX, JY, s.z], [JX, V1Y, s.z], C.acc, (live ? 0.7 : 0.4) * A, 1, dash); seg([JX, V1Y, s.z], [JX, V1PY, 0], C.acc, (live ? 0.6 : 0.35) * A, 1, dash); const d = diamond(JX, V1Y, s.z, 5, C.acc, (live ? 0.95 : 0.85) * A, !live); { const a = P(JX, JY, s.z), b = P(JX, V1PY, 0); picks.push({ kind: 'v1', o: s, shape: 'seg', x1: a[0], y1: a[1], x2: d[0], y2: d[1], r: 5, pri: 1 }); picks.push({ kind: 'v1', o: s, shape: 'seg', x1: d[0], y1: d[1], x2: b[0], y2: b[1], r: 5, pri: 1 }); } if (!sm) { txt('V1 · ' + s.id, JX, V1Y, s.z, { align: 'right', dx: -(d[2] + 6), a: 0.85 * A, size: 10, c: C.acc }); hitLabel('v1', s); } picks.push({ kind: 'v1', o: s, x: d[0], y: d[1], r: d[2] + 7 }); });
     const pulse = live || reduce ? 1 : 1 + 0.1 * Math.sin(t * 2.2);
     const dv = diamond(JX, V1PY, 0, 8 * pulse, C.acc, 1, !live);
-    txt('04  FORMULA V1', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: -7, a: 1, size: sm ? 11 : 13, w: 600, c: C.acc });
-    if (!sm) txt(live ? 'LIVE · BUILT ' + fmtD(V1.built || asof).toUpperCase() : 'SHARED VERSION · BUILDS DEC 31', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: 9, a: 0.65, size: 10 });
+    txt('04  FORMULA V1', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: -7, a: 1, size: sm ? 11 : 13, w: 600, c: C.acc }); hitLabel('v1p', 'v1');
+    if (!sm) txt(live ? 'LIVE · BUILT ' + fmtD(V1.built || asof).toUpperCase() : 'SHARED VERSION · BUILDS DEC 31', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: 9, a: 0.65, size: 10 }); if (!sm) hitLabel('v1p', 'v1');
     picks.push({ kind: 'v1p', o: 'v1', x: dv[0], y: dv[1], r: dv[2] + 9 });
     const h = sel || hover;
-    if (h) { ctx.strokeStyle = rgba(C.acc, 1); ctx.lineWidth = 1.5; ctx.setLineDash([]); const r = 10; ctx.beginPath(); [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b]) => { ctx.moveTo(h.x + a * r, h.y + b * (r - 4)); ctx.lineTo(h.x + a * r, h.y + b * r); ctx.lineTo(h.x + a * (r - 4), h.y + b * r); }); ctx.stroke(); }
+    if (h && !h.shape) { ctx.strokeStyle = rgba(C.acc, 1); ctx.lineWidth = 1.5; ctx.setLineDash([]); const r = 10; ctx.beginPath(); [[-1, -1], [1, -1], [1, 1], [-1, 1]].forEach(([a, b]) => { ctx.moveTo(h.x + a * r, h.y + b * (r - 4)); ctx.lineTo(h.x + a * r, h.y + b * r); ctx.lineTo(h.x + a * (r - 4), h.y + b * r); }); ctx.stroke(); }
     triad();
     requestAnimationFrame(frame);
   }
   function triad() {
-    const ox = 34, oy = H - 30, L = 16;
+    const ox = 34, oy = H - 30, L = 16; picks.push({ kind: 'axes', o: 'axes', x: ox, y: oy - 4, r: 26, pri: 2 });
     [[1, 0, 0, 'X'], [0, 1, 0, 'Y'], [0, 0, 1, 'Z']].forEach(([x, y, z, n]) => { const x1 = x * ca - z * sa, z1 = x * sa + z * ca, y2 = y * cb - z1 * sb; ctx.strokeStyle = rgba(C.ink, 0.55); ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(ox, oy); ctx.lineTo(ox + x1 * L, oy - y2 * L); ctx.stroke(); ctx.font = '500 9px ' + FONT; ctx.fillStyle = rgba(C.ink, 0.55); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(n, ox + x1 * (L + 8), oy - y2 * (L + 8)); });
   }
 
@@ -352,6 +365,28 @@ window.pkMap = function (root, games, lessons, v1) {
     } else if (h.kind === 'perf') {
       const st = S.sport[o.id], k = st.w + st.l, ci = wilson(st.w, k);
       readout.append(el('div', 'pkm-rh', o.id + ' · RESULTS'), el('div', 'pkm-rt', 'Against the spread'), rr('RECORD', st.w + '–' + st.l + (st.p ? '–' + st.p : '')), rr('WIN RATE', k ? pct(st.w / k) : '—'), rr('95% RANGE', k ? pct(ci[0], 0) + '–' + pct(ci[1], 0) : '—'), rr('VS 52.4% BREAK-EVEN', !k ? '—' : ci[0] > BE ? 'ABOVE' : ci[1] < BE ? 'BELOW' : 'TOO CLOSE TO CALL'));
+    } else if (h.kind === 'step' || h.kind === 'time') {
+      const n = h.kind === 'time' ? 3 : o;
+      const T = {
+        1: ['01 \u00B7 INPUTS', 'What the model is fed', 'Each bar is one input for one sport. The taller the bar, the bigger the share of that sport\u2019s games where the input has been logged. 100% means it\u2019s logged on every game. An X means the input doesn\u2019t apply to that sport, like weather in basketball. Once Formula v1 is built, the bars can switch to show how much weight each input gets.'],
+        2: ['02 \u00B7 MODEL LINE', 'Where the inputs come together', 'Each diamond is one sport\u2019s model line: the spread the model thinks is fair, starting from the rating line and adjusted for game context. The thin lines show every input feeding into it. Each sport is modeled on its own.'],
+        3: ['03 \u00B7 RESULTS', 'How the picks are doing', 'Each line is one sport\u2019s running win rate against the spread, starting once it has 10 decided games. Left to right is time, from the first day of data to today. The flat plane is the 52.4% break-even. A line above it is winning often enough to beat the bookmaker\u2019s cut; below it is not. Pick a sport or hover a line to see its 95% range.']
+      }[n];
+      readout.append(el('div', 'pkm-rh', T[0]), el('div', 'pkm-rt', T[1]), el('p', null, T[2]));
+      if (n === 1) readout.append(rr('INPUTS TRACKED', String(INP.length)), rr('GAMES WITH INPUTS', String(SPORTS.reduce((a, x) => a + S.sport[x.id].F.length, 0))));
+      if (n === 3) readout.append(rr('DATES', fmtD(days[0]).toUpperCase() + ' \u2013 ' + fmtD(asof).toUpperCase()), rr('GRADED GAMES', String(S.gr.length)));
+    } else if (h.kind === 'axes') {
+      readout.append(el('div', 'pkm-rh', 'ORIENTATION'), el('div', 'pkm-rt', 'Which way is which'), el('p', null, 'X runs left to right through the steps: inputs, model line, results. Y is height: bar height, win rate, and Formula v1 on top. Z runs front to back across the four sports, with lessons in the back row. Drag or swipe to turn it; the little axes turn with it.'));
+    } else if (h.kind === 'be') {
+      readout.append(el('div', 'pkm-rh', 'BREAK-EVEN PLANE'), el('div', 'pkm-rt', '52.4% win rate'), el('p', null, 'A standard bet risks $110 to win $100, so you have to win 110 out of 210 bets, or 52.4%, just to break even. Lines above this plane are beating that mark; lines below are not. A line has to stay above it over hundreds of games before it means anything.'));
+      SPORTS.forEach((x) => { const st = S.sport[x.id], k = st.w + st.l; readout.append(rr(x.id, k ? pct(st.w / k) + (st.w / k >= BE ? ' \u00B7 ABOVE' : ' \u00B7 BELOW') : '\u2014')); });
+    } else if (h.kind === 'col') {
+      readout.append(el('div', 'pkm-rh', 'INPUT \u00B7 ALL SPORTS'), el('div', 'pkm-rt', o[1]));
+      SPORTS.forEach((x) => { const c = cells.find((q) => q.s === x && q.inp === o); readout.append(rr(x.id, c.na ? 'DOESN\u2019T APPLY' : c.cov + ' OF ' + c.n + (c.n ? ' (' + pct(c.cov / c.n, 0) + ')' : ''))); });
+      readout.append(el('p', null, o[3]));
+    } else if (h.kind === 'lesrow') {
+      const sh = lesBars.filter((b) => b.show), kept = sh.filter((b) => b.status === 'Keep').length, drop = sh.filter((b) => b.status === 'Dropped').length;
+      readout.append(el('div', 'pkm-rh', 'LESSONS'), el('div', 'pkm-rt', 'Ideas being tested'), rr('TESTING', String(sh.length - kept - drop)), rr('KEPT', String(kept)), rr('DROPPED', String(drop)), el('p', null, 'Each thin bar is one lesson: a rule the model is testing, like being careful with big favorites. Its height shows progress toward the 50 picks it needs before it can be judged. Green means it passed the tests and was kept; red means it was dropped. Click a bar for the details.'));
     } else if (h.kind === 'v1' || h.kind === 'v1p') {
       const sp = h.kind === 'v1' ? o : null;
       readout.append(el('div', 'pkm-rh', 'FORMULA V1' + (sp ? ' · ' + sp.id : '')), el('div', 'pkm-rt', sp ? sp.name + ' version' : 'Shared version'));
@@ -381,15 +416,31 @@ window.pkMap = function (root, games, lessons, v1) {
 
   // ---------- input ----------
   const pos = (ev) => { const r = cv.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; };
-  function pickAt(x, y) { let best = null, bd = 1e9; picks.forEach((p) => { const sp = p.o && (p.o.s || (SPORTS.includes(p.o) ? p.o : null)); if (sportF && sp && sp.id !== sportF) return; const d = Math.hypot(p.x - x, p.y - y); if (d < p.r && d < bd) { bd = d; best = p; } }); return best; }
+  function distSeg(x, y, x1, y1, x2, y2) { const dx = x2 - x1, dy = y2 - y1, L = dx * dx + dy * dy; let t = L ? ((x - x1) * dx + (y - y1) * dy) / L : 0; t = clamp(t, 0, 1); return Math.hypot(x - (x1 + t * dx), y - (y1 + t * dy)); }
+  function inPoly(x, y, pts) { let c = false; for (let i = 0, j = pts.length - 1; i < pts.length; j = i++) { const a = pts[i], b = pts[j]; if ((a[1] > y) !== (b[1] > y) && x < (b[0] - a[0]) * (y - a[1]) / (b[1] - a[1]) + a[0]) c = !c; } return c; }
+  function hitD(p, x, y) {
+    if (p.shape === 'seg') return distSeg(x, y, p.x1, p.y1, p.x2, p.y2) - p.r;
+    if (p.shape === 'poly') { if (inPoly(x, y, p.pts)) return 0; let m = 1e9; p.pts.forEach((a, i) => { const b = p.pts[(i + 1) % p.pts.length]; m = Math.min(m, distSeg(x, y, a[0], a[1], b[0], b[1])); }); return m - 4; }
+    if (p.shape === 'rot') { const dx = x - p.X, dy = y - p.Y, c = Math.cos(-p.ang), s2 = Math.sin(-p.ang), u = dx * c - dy * s2, v = dx * s2 + dy * c; return u >= p.u0 && u <= p.u1 && Math.abs(v) <= p.hh ? 0 : 1e9; }
+    return Math.hypot(p.x - x, p.y - y) - p.r;
+  }
+  function pickAt(x, y) {
+    let best = null, bs = 1e18;
+    picks.forEach((p) => {
+      const sp = p.o && (p.o.s || (SPORTS.includes(p.o) ? p.o : null));
+      const d = hitD(p, x, y); if (d > 0) return;
+      const sc = (sportF && sp && sp.id !== sportF ? 10000 : 0) + (p.pri == null ? 0 : p.pri) * 1000 + d; if (sc < bs) { bs = sc; best = p; }
+    });
+    return best;
+  }
   function stopCam() { tgt = null; setAuto(false); Object.values(pBtns).forEach((b) => b.classList.remove('on')); }
   cv.addEventListener('pointerdown', (ev) => { dragging = true; moved = 0; [lx, ly] = pos(ev); try { cv.setPointerCapture(ev.pointerId); } catch (e) { /* ignore */ } });
   cv.addEventListener('pointermove', (ev) => {
     const [x, y] = pos(ev);
     if (dragging) { const dx = x - lx, dy = y - ly; moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { stopCam(); cam.yaw += dx * 0.006; cam.pitch = clamp(cam.pitch + dy * 0.004, -0.05, 1.52); } lx = x; ly = y; return; }
-    if (ev.pointerType === 'mouse') { const p = pickAt(x, y); if ((p && p.o) !== (hover && hover.o)) { hover = p; renderRead(); } cv.style.cursor = p ? 'pointer' : 'grab'; }
+    if (ev.pointerType === 'mouse') { const p = pickAt(x, y); if ((p && p.o) !== (hover && hover.o) || (p && p.kind) !== (hover && hover.kind)) { hover = p; renderRead(); } cv.style.cursor = p ? 'pointer' : 'grab'; }
   });
-  cv.addEventListener('pointerup', (ev) => { dragging = false; if (moved > 4) return; const [x, y] = pos(ev); const p = pickAt(x, y); sel = p && (!sel || sel.o !== p.o) ? p : null; renderRead(); });
+  cv.addEventListener('pointerup', (ev) => { dragging = false; if (moved > 4) return; const [x, y] = pos(ev); const p = pickAt(x, y); sel = p && (!sel || sel.o !== p.o || sel.kind !== p.kind) ? p : null; renderRead(); });
   cv.addEventListener('pointercancel', () => { dragging = false; });
   cv.addEventListener('pointerleave', () => { if (hover) { hover = null; renderRead(); } });
   // Trackpad and mouse wheel over the map. A pinch (sent as ctrl+wheel) always zooms and a sideways swipe always rotates,
