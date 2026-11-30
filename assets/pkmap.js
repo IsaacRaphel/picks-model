@@ -392,15 +392,23 @@ window.pkMap = function (root, games, lessons, v1) {
   cv.addEventListener('pointerup', (ev) => { dragging = false; if (moved > 4) return; const [x, y] = pos(ev); const p = pickAt(x, y); sel = p && (!sel || sel.o !== p.o) ? p : null; renderRead(); });
   cv.addEventListener('pointercancel', () => { dragging = false; });
   cv.addEventListener('pointerleave', () => { if (hover) { hover = null; renderRead(); } });
-  // Trackpad and mouse wheel are always locked to the map while the cursor is over it: a pinch (sent as ctrl+wheel) zooms,
-  // a sideways swipe rotates, an up/down swipe tilts, and the page never scrolls or swipes back to another page.
+  // Trackpad and mouse wheel over the map. A pinch (sent as ctrl+wheel) always zooms and a sideways swipe always rotates,
+  // so the browser never swipes back to another page. Up/down swipes scroll the page until the whole map is on screen
+  // (stopping exactly there), and from then on they tilt the model. Move the cursor off the map to scroll the page again.
   // Phones send touch events instead, so on a phone the page still scrolls normally and a sideways drag rotates.
   stageEl.addEventListener('wheel', (ev) => {
+    const k = ev.deltaMode === 1 ? 16 : ev.deltaMode === 2 ? window.innerHeight : 1, dx = ev.deltaX * k, dy = ev.deltaY * k;
+    if (ev.ctrlKey || ev.metaKey) { ev.preventDefault(); stopCam(); cam.zoom = clamp(cam.zoom * Math.exp(-dy * 0.01), 0.6, 3); return; }
+    if (Math.abs(dx) > Math.abs(dy)) { ev.preventDefault(); stopCam(); cam.yaw -= dx * 0.0045; return; }
+    if (!full) {
+      const r = stageEl.getBoundingClientRect(), vh = window.innerHeight;
+      if (r.height <= vh) {
+        if (dy > 0 && r.bottom > vh + 1) { ev.preventDefault(); window.scrollBy(0, Math.min(dy, r.bottom - vh)); return; }
+        if (dy < 0 && r.top < -1) { ev.preventDefault(); window.scrollBy(0, Math.max(dy, r.top)); return; }
+      } else if ((dy > 0 && r.bottom > vh + 1) || (dy < 0 && r.top < -1)) return;
+    }
     ev.preventDefault(); stopCam();
-    if (ev.ctrlKey || ev.metaKey) { cam.zoom = clamp(cam.zoom * Math.exp(-ev.deltaY * 0.01), 0.6, 3); return; }
-    const k = ev.deltaMode === 1 ? 16 : 1;
-    cam.yaw -= ev.deltaX * k * 0.0045;
-    cam.pitch = clamp(cam.pitch - ev.deltaY * k * 0.003, -0.05, 1.52);
+    cam.pitch = clamp(cam.pitch - dy * 0.003, -0.05, 1.52);
   }, { passive: false });
   cv.style.touchAction = 'pan-y'; cv.style.cursor = 'grab';
   zin.onclick = () => { tgt = Object.assign({}, cam, tgt || {}, { zoom: clamp((tgt ? tgt.zoom : cam.zoom) * 1.25, 0.6, 3) }); setAuto(false); };

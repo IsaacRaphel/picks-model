@@ -145,7 +145,7 @@ html.pkm-lock,html.pkm-lock body{overflow:hidden}
   <span>Isaac Raphel · Indiana University · Research project · no real money wagered · not betting advice</span>
   <span class="flinks"><a href="method.html">Methodology</a> · <a href="changelog.html">Changelog</a> · <a href="method.html#data">Data</a> · <a href="model.html">See every game →</a></span>
 </div></footer>
-<script src="assets/pkmap.js"></script>
+<script src="assets/pkmap.js?v=20261130"></script>
 <script>
 const j=(u,d)=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():d).catch(()=>d);
 Promise.all([j('data/games.json',[]),j('data/lessons.json',[]),j('data/formula_v1.json',null)]).then(([G,L,V])=>{window.pkMap(document.getElementById('map'),G,L,V);});
