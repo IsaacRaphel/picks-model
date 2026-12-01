@@ -1,5 +1,55 @@
 [
  {
+  "id": "2026-12-01-month-one",
+  "date": "2026-12-01",
+  "title": "Month one: below break-even, and what I'm taking into Formula v1",
+  "summary": "In November the model went 315-326-1 against the spread (49.1%), below the 52.4% break-even, and simple rules did about as well. The useful part is what the data says to keep, drop and test before Formula v1 on December 31.",
+  "sections": [
+   {
+    "h": "Where things stand",
+    "p": [
+     "November was the first full month, so it is also the whole season so far. The model forecast and graded 642 games against the spread and went 315-326-1 (49.1%). Break-even is 52.4%, and the 95% range on that record is about 45% to 53%, so I can't claim an edge.",
+     "My official plays, the smaller set I flag ahead of time, went 19-38 (33.3%), while everything else went 296-288-1. Picking out the 'best' games made things worse, not better."
+    ]
+   },
+   {
+    "h": "What worked and what didn't",
+    "p": [
+     "NFL was the bright spot at 35-24 (59.3%), but that's only 59 games. College basketball went 114-118-1, the NBA 102-109 and college football 64-75 (46.0%).",
+     "The control groups keep me honest. On the same 641 games, always taking the favorite went 315-324-2 (49.3%), always taking the underdog went 324-315-2 (50.7%) and always taking the home team went 298-341-2 (46.6%). Taking whichever side the power ratings liked went 208-220-1 (48.6%) on the 429 games where I had them. The model landed right in that group, so it isn't adding anything a simple rule wouldn't yet.",
+     "Bigger disagreements with the market still did worse. Edges under 1 point went 109-109 and 1-2 points went 106-104-1, while 2-3 points went 60-68 and 3+ points went 40-45."
+    ]
+   },
+   {
+    "h": "What the market data shows",
+    "p": [
+     "Average closing line value was +0.16 points across 490 picks. Most picks (350) closed at the same number, 101 got a better number than the close and 39 got a worse one. That's a small step in the right direction, not an edge.",
+     "I also ran a simple regression on 429 games to see what predicts the home team covering: the gap between the ratings line and the market line, rest difference, back-to-backs, and the difference in key players out. None of them were statistically meaningful (every p-value above 0.2, and the model as a whole p = 0.67). Home teams covered only 46.4% of the time, which is the clearest pattern, and even that could be noise."
+    ]
+   },
+   {
+    "h": "Lessons kept and dropped",
+    "p": [
+     "No lesson earned Keep this month. Two were dropped: L008 (don't take the underdog's points when the moneyline pick is the favorite) went 25-26, and L011 (underdogs need a 2+ point edge and a specific reason) went 25-29.",
+     "The most promising one still being tested is L016, keeping the model's college basketball underdog lean when the edge is small, at 25-13-1 (p = 0.07, 38 of 50 picks). L001, checking the injury report before big NBA favorites, is 11-7. L012, passing on reverse line movement, is 5-13 and looks like the next one in trouble."
+    ]
+   },
+   {
+    "h": "Road to Formula v1",
+    "p": [
+     "On December 31 I'll build Formula v1, a fixed set of rules that gets tested on new games only. Right now the data points to three things: keep edges small and treat 2+ point disagreements with suspicion, don't lean on the power ratings alone, and keep tracking rest and injuries even though they haven't proven anything.",
+     "What decides it is December. L016, L001 and L017 should reach 50 picks, the regression will have a few hundred more games, and any lesson I keep has to beat the simple control groups, not just 50%."
+    ]
+   },
+   {
+    "h": "What changes next",
+    "p": [
+     "Official plays stop being a confidence tier until they earn it, and I'll keep logging the closing line and reporting the control groups every month. If December looks like November, the honest answer is that the market is hard to beat, and Formula v1 should be built around that."
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-13-two-weeks-in",
   "date": "2026-11-13",
   "title": "Two weeks in: what the data says so far",
