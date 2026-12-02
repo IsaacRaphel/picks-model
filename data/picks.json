@@ -298,5 +298,15 @@
   "fd_odds": "-120",
   "kalshi_odds": "-108",
   "result": "L"
+ },
+ {
+  "id": "2026-12-02-potd",
+  "date": "2026-12-02",
+  "kind": "Pick of the day",
+  "pick": "NEB -7.5",
+  "dk_odds": "-112",
+  "fd_odds": "-112",
+  "kalshi_odds": "-108",
+  "result": "pending"
  }
 ]
