@@ -33792,16 +33792,16 @@
   "spread_pick": "IND +3.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "CLE -161 / IND +136",
   "fd_ml": "CLE -154 / IND +130",
   "kalshi_ml": "CLE 58%",
   "model_ml": "CLE 60%",
   "ml_pick": "CLE",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "IND 124, CLE 107",
+  "result_context": "Blowout: Haliburton returned for Indiana and Siakam scored a season-high 38 as the Pacers won by 17 outright at Cleveland",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -33825,7 +33825,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 71,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": -7.2,
    "last5_margin_home": -6.4,
    "streak_away": -2,
@@ -33841,7 +33841,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have Cleveland about 6.7 better at home and Indiana is 6-14, so my morning number was CLE -5 with the Cavs snapping their 3-game skid even without Mobley. Cavs -3.5 was a small official play. Changed at 12pm: Haliburton is listed probable and expected back (possible minutes limit), so my number drops to CLE -3 and the small edge flips to Indiana +3.5; no longer a play."
+  "note": "Ratings have Cleveland about 6.7 better at home and Indiana is 6-14, so my morning number was CLE -5 with the Cavs snapping their 3-game skid even without Mobley. Cavs -3.5 was a small official play. Changed at 12pm: Haliburton is listed probable and expected back (possible minutes limit), so my number drops to CLE -3 and the small edge flips to Indiana +3.5; no longer a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-NBA-MEM-PHI",
@@ -33860,16 +33861,16 @@
   "spread_pick": "MEM +4.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "PHI -179 / MEM +150",
   "fd_ml": "PHI -176 / MEM +148",
   "kalshi_ml": "PHI 66%",
   "model_ml": "PHI 61%",
   "ml_pick": "PHI",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "MEM 97, PHI 103",
+  "result_context": "Close loss: Philly rallied to win by 6 behind Maxey's 29 and LeBron's 20; MEM +4.5 missed by 1.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -33893,7 +33894,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": 61,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": 2.4,
    "last5_margin_home": -4.2,
    "streak_away": -1,
@@ -33909,7 +33910,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings actually make Memphis a 4.6-point favorite, but Edey and Boozer are out while Embiid and LeBron are back for Philly, so my number is PHI -3.5 with the Sixers winning. The line dropped from 6.5 to 5.5 even with 61% of bets on Philly, so Grizzlies +5.5. Changed at 3pm: the line kept falling to 3.5 at DraftKings and 4.5 at FanDuel, so the edge on Memphis is down to a point at +4.5; still the side, but no longer a play."
+  "note": "Ratings actually make Memphis a 4.6-point favorite, but Edey and Boozer are out while Embiid and LeBron are back for Philly, so my number is PHI -3.5 with the Sixers winning. The line dropped from 6.5 to 5.5 even with 61% of bets on Philly, so Grizzlies +5.5. Changed at 3pm: the line kept falling to 3.5 at DraftKings and 4.5 at FanDuel, so the edge on Memphis is down to a point at +4.5; still the side, but no longer a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-NBA-ATL-MIA",
@@ -33928,16 +33930,16 @@
   "spread_pick": "ATL +3.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "MIA -170 / ATL +143",
   "fd_ml": "MIA -166 / ATL +140",
   "kalshi_ml": "MIA 56%",
   "model_ml": "MIA 59%",
   "ml_pick": "MIA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ATL 100, MIA 105",
+  "result_context": "Close loss: tied in the final minute until Giannis' tiebreaking bucket with 54 sec left; MIA won by 5, so ATL +3.5 missed by 1.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -33961,7 +33963,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 56,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 10.8,
    "last5_margin_home": 3.6,
    "streak_away": 6,
@@ -33977,7 +33979,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Atlanta has won 6 straight and is without McCollum, and rates a bit better, but Miami is at home, and with Giannis (lower leg) and Pelle Larsson (hip) both questionable this morning my number was MIA -1.5 with the Heat edging it. Hawks +2.5 was a small lean. Changed at 3pm: Giannis got upgraded to probable (Larsson is still questionable) and the line jumped to 3.5, so my number moves to MIA -3 and Hawks +3.5 is barely a lean."
+  "note": "Atlanta has won 6 straight and is without McCollum, and rates a bit better, but Miami is at home, and with Giannis (lower leg) and Pelle Larsson (hip) both questionable this morning my number was MIA -1.5 with the Heat edging it. Hawks +2.5 was a small lean. Changed at 3pm: Giannis got upgraded to probable (Larsson is still questionable) and the line jumped to 3.5, so my number moves to MIA -3 and Hawks +3.5 is barely a lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-NBA-NYK-CHI",
@@ -33996,16 +33999,16 @@
   "spread_pick": "NYK -7.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "NYK -324 / CHI +261",
   "fd_ml": "NYK -330 / CHI +265",
   "kalshi_ml": "NYK 74%",
   "model_ml": "NYK 75%",
   "ml_pick": "NYK",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "NYK 117, CHI 123",
+  "result_context": "Knicks led by 17 but Chicago rallied to win outright for its 4th straight (Buzelis and Jalen Smith 26 each); not a fluke ending, the lead just evaporated",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34029,7 +34032,7 @@
    "sos_rank_home": null,
    "open_line_home": 7.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 8.5,
    "last5_margin_away": 0.0,
    "last5_margin_home": 1.4,
    "streak_away": -2,
@@ -34045,7 +34048,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have the Knicks right at 7.5 better, Hart is questionable with a calf issue, and Chicago is missing Powell while Giddey is expected to play, so my number is NYK -8 with New York bouncing back from two home losses. Knicks -7.5 is basically the market number, so just a lean."
+  "note": "Ratings have the Knicks right at 7.5 better, Hart is questionable with a calf issue, and Chicago is missing Powell while Giddey is expected to play, so my number is NYK -8 with New York bouncing back from two home losses. Knicks -7.5 is basically the market number, so just a lean.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-NBA-TOR-HOU",
@@ -34064,16 +34068,16 @@
   "spread_pick": "HOU -5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "HOU -228 / TOR +189",
   "fd_ml": "HOU -225 / TOR +188",
   "kalshi_ml": "HOU 71%",
   "model_ml": "HOU 80%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TOR 114, HOU 119",
+  "result_context": "Hook, Back-to-back: Houston on the second night won by exactly 5 on -5.5 as Scottie Barnes scored 39; DK closed -6.5",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -34097,7 +34101,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -6.5,
    "last5_margin_away": 6.2,
    "last5_margin_home": 11.6,
    "streak_away": 2,
@@ -34113,7 +34117,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say HOU -12.8, but Houston is on the second night of a back-to-back, so my number is HOU -10 with the Rockets (11-1 at home) winning. L010: that's 4.5 off a line that dropped 2 points from the open, and Durant isn't on the injury report so I can't name the reason, so Rockets -5.5 is a lean, not a play."
+  "note": "Ratings say HOU -12.8, but Houston is on the second night of a back-to-back, so my number is HOU -10 with the Rockets (11-1 at home) winning. L010: that's 4.5 off a line that dropped 2 points from the open, and Durant isn't on the injury report so I can't name the reason, so Rockets -5.5 is a lean, not a play.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-NBA-LAC-PHX",
@@ -34132,16 +34137,16 @@
   "spread_pick": "PHX -6.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "PHX -249 / LAC +206",
   "fd_ml": "PHX -250 / LAC +205",
   "kalshi_ml": "PHX 69%",
   "model_ml": "PHX 73%",
   "ml_pick": "PHX",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "LAC 104, PHX 94",
+  "result_context": "Clippers (7 straight losses) got their first road win of the season by 10; Garland 28 with two late threes",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34165,7 +34170,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -6.5,
    "last5_margin_away": -8.6,
    "last5_margin_home": -1.8,
    "streak_away": -7,
@@ -34181,7 +34186,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "The Clippers have lost 7 straight and Beal is out again, so my number is PHX -7.5, right where the ratings are, with Phoenix ending its own 3-game skid. The line already moved a point toward Phoenix, so Suns -6.5 is just a small lean."
+  "note": "The Clippers have lost 7 straight and Beal is out again, so my number is PHX -7.5, right where the ratings are, with Phoenix ending its own 3-game skid. The line already moved a point toward Phoenix, so Suns -6.5 is just a small lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-NBA-UTA-GSW",
@@ -34200,16 +34206,16 @@
   "spread_pick": "UTA +4.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "GSW -185 / UTA +155",
   "fd_ml": "GSW -186 / UTA +156",
   "kalshi_ml": "GSW 62%",
   "model_ml": "GSW 60%",
   "ml_pick": "GSW",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "UTA 114, GSW 110",
+  "result_context": "Injury: Warriors without Curry, Butler and Porzingis; Utah rallied from 21 down to win outright (Ace Bailey 26)",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34233,7 +34239,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 58,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": -6.6,
    "last5_margin_home": -5.6,
    "streak_away": 1,
@@ -34249,7 +34255,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say GSW -7, but those were built with Curry, who's out with Butler and Porzingis, and Podziemski and Melton are questionable, so my number is GSW -3 with the Warriors still winning at home. Jazz +4.5 at FanDuel is the side, but too many question marks for a play."
+  "note": "Ratings say GSW -7, but those were built with Curry, who's out with Butler and Porzingis, and Podziemski and Melton are questionable, so my number is GSW -3 with the Warriors still winning at home. Jazz +4.5 at FanDuel is the side, but too many question marks for a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-NBA-MIN-POR",
@@ -34268,16 +34275,16 @@
   "spread_pick": "MIN +3.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "POR -142 / MIN +120",
   "fd_ml": "POR -138 / MIN +118",
   "kalshi_ml": "POR 57%",
   "model_ml": "POR 59%",
   "ml_pick": "POR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "MIN 113, POR 104",
+  "result_context": "Injury: shorthanded Wolves (no LaMelo) still won by 9 at Portland, which was without Lillard; Kuminga 20",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34301,7 +34308,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 25,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": 11.0,
    "last5_margin_home": 9.2,
    "streak_away": 1,
@@ -34317,7 +34324,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "These two rate almost even and Portland is without Lillard, so my number is POR -1 with the Blazers barely holding serve at home on a 4-game win streak. Wolves +3.5 is the side, but LaMelo Ball is out for Minnesota and Avdija is questionable, so it's not a play. Changed at 12pm: LaMelo is ruled out (not day-to-day), so my number moves to POR -3 and Wolves +3.5 is barely a lean."
+  "note": "These two rate almost even and Portland is without Lillard, so my number is POR -1 with the Blazers barely holding serve at home on a 4-game win streak. Wolves +3.5 is the side, but LaMelo Ball is out for Minnesota and Avdija is questionable, so it's not a play. Changed at 12pm: LaMelo is ruled out (not day-to-day), so my number moves to POR -3 and Wolves +3.5 is barely a lean.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-CBB-BC-UGA",
@@ -34336,16 +34344,16 @@
   "spread_pick": "BC +8.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "UGA -440 / BC +340",
   "fd_ml": "UGA -430 / BC +330",
   "kalshi_ml": "UGA 79%",
   "model_ml": "UGA 72%",
   "ml_pick": "UGA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BC 61, UGA 68",
+  "result_context": "Overtime: tied after regulation, Catchings scored 6 in OT and Georgia won by 7, still inside BC +8.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34369,7 +34377,7 @@
    "sos_rank_home": null,
    "open_line_home": -9.5,
    "public_bets_pct_home": 35,
-   "close_line_home": null,
+   "close_line_home": -8.5,
    "last5_margin_away": 5.6,
    "last5_margin_home": 9.0,
    "streak_away": -1,
@@ -34385,7 +34393,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Georgia about 7 better at home, and Boston College plays one of the slowest paces in the country, so my number is UGA -6.5 with the Dawgs winning. BC +8.5 is the side, but Smurf Millender's ankle is still a question for Georgia, so not a play."
+  "note": "Torvik has Georgia about 7 better at home, and Boston College plays one of the slowest paces in the country, so my number is UGA -6.5 with the Dawgs winning. BC +8.5 is the side, but Smurf Millender's ankle is still a question for Georgia, so not a play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-CLMB-SJU",
@@ -34404,16 +34413,16 @@
   "spread_pick": "CLMB +27.5 (DK)",
   "spread_side": "away",
   "spread_edge": 5.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "SJU -20000 / CLMB +3500",
   "fd_ml": "SJU -30000 / CLMB +3500",
   "kalshi_ml": "SJU 98%",
   "model_ml": "SJU 98%",
   "ml_pick": "SJU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "CLMB 57, SJU 92",
+  "result_context": "Line was right: St. John's rolled by 35; the Columbia +27.5 lean from L004/L017 never got close",
   "lessons_applied": "L004,L017",
   "official": false,
   "features": {
@@ -34437,7 +34446,7 @@
    "sos_rank_home": null,
    "open_line_home": -28.5,
    "public_bets_pct_home": 40,
-   "close_line_home": null,
+   "close_line_home": -26.5,
    "last5_margin_away": 13.2,
    "last5_margin_home": 15.4,
    "streak_away": -1,
@@ -34453,7 +34462,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik makes St. John's about 21 better, and Columbia is a real team that won by 22 at Northwestern, so my number is SJU -22 with the Johnnies winning easily. +27.5 clears L004's 5-point bar and L017 keeps me off the full chalk, so Columbia +27.5, but not a play at this size."
+  "note": "Torvik makes St. John's about 21 better, and Columbia is a real team that won by 22 at Northwestern, so my number is SJU -22 with the Johnnies winning easily. +27.5 clears L004's 5-point bar and L017 keeps me off the full chalk, so Columbia +27.5, but not a play at this size.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-CBB-FSU-TENN",
@@ -34472,16 +34482,16 @@
   "spread_pick": "FSU +5.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "TENN -230 / FSU +190",
   "fd_ml": "TENN -235 / FSU +190",
   "kalshi_ml": "TENN 69%",
   "model_ml": "TENN 75%",
   "ml_pick": "TENN",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "FSU 75, TENN 87",
+  "result_context": "Line was right: Tennessee won by 12 (Harris 16); the L012 reverse-line-move flip off the Vols was wrong",
   "lessons_applied": "L012",
   "official": false,
   "features": {
@@ -34505,7 +34515,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": 73,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": 17.8,
    "last5_margin_home": 8.2,
    "streak_away": 4,
@@ -34521,7 +34531,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Florida State is missing Shon Abaev, so my number is TENN -7.5 and the raw number leaned Vols -5.5, with Tennessee winning at home. But 73% of bets are on Tennessee and the line dropped from 6.5 to 5.5, so L012 flips me to Florida State +5.5."
+  "note": "Florida State is missing Shon Abaev, so my number is TENN -7.5 and the raw number leaned Vols -5.5, with Tennessee winning at home. But 73% of bets are on Tennessee and the line dropped from 6.5 to 5.5, so L012 flips me to Florida State +5.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-AUB-CLEM",
@@ -34540,16 +34551,16 @@
   "spread_pick": "AUB -3.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "AUB -162 / CLEM +136",
   "fd_ml": "AUB -162 / CLEM +136",
   "kalshi_ml": "AUB 60%",
   "model_ml": "AUB 66%",
   "ml_pick": "AUB",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "AUB 76, CLEM 51",
+  "result_context": "Blowout, Injury: Clemson without starters Foster and Welling; Auburn won by 25",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34573,7 +34584,7 @@
    "sos_rank_home": null,
    "open_line_home": 4.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 2.5,
    "last5_margin_away": 5.6,
    "last5_margin_home": 1.2,
    "streak_away": 1,
@@ -34589,7 +34600,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik only has Auburn by 3, but Clemson went 0-3 in Maui and is playing without starters Zac Foster and Carter Welling, so my number is AUB -4.5 with Auburn winning. Auburn -3.5 is a small lean."
+  "note": "Torvik only has Auburn by 3, but Clemson went 0-3 in Maui and is playing without starters Zac Foster and Carter Welling, so my number is AUB -4.5 with Auburn winning. Auburn -3.5 is a small lean.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-01-CBB-SC-NCST",
@@ -34608,16 +34620,16 @@
   "spread_pick": "SC +8.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "NCST -375 / SC +295",
   "fd_ml": "NCST -385 / SC +310",
   "kalshi_ml": "NCST 76%",
   "model_ml": "NCST 77%",
   "ml_pick": "NCST",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "SC 72, NCST 68",
+  "result_context": "South Carolina blew a big lead, then rallied to win outright by 4 (Mincy 22)",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34641,7 +34653,7 @@
    "sos_rank_home": null,
    "open_line_home": -8.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -8.5,
    "last5_margin_away": 13.2,
    "last5_margin_home": 15.6,
    "streak_away": 1,
@@ -34657,7 +34669,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has NC State about 8 better at home and the line hasn't moved, so my number is NCST -8 with the Wolfpack winning. South Carolina +8.5 is a coin-flip lean, nothing more."
+  "note": "Torvik has NC State about 8 better at home and the line hasn't moved, so my number is NCST -8 with the Wolfpack winning. South Carolina +8.5 is a coin-flip lean, nothing more.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-PITT-MIZZ",
@@ -34676,16 +34689,16 @@
   "spread_pick": "PITT +7.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MIZZ -325 / PITT +260",
   "fd_ml": "MIZZ -300 / PITT +245",
   "kalshi_ml": "MIZZ 72%",
   "model_ml": "MIZZ 72%",
   "ml_pick": "MIZZ",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "PITT 74, MIZZ 61",
+  "result_context": "8-0 Pitt won outright by 13 at Missouri (Foster 23 off the bench)",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34709,7 +34722,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": 47,
-   "close_line_home": null,
+   "close_line_home": -7.5,
    "last5_margin_away": 14.4,
    "last5_margin_home": 28.0,
    "streak_away": 8,
@@ -34725,7 +34738,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Pitt is 8-0 but Torvik still has Missouri about 6 better at home after six straight wins, so my number is MIZZ -6.5 with the Tigers winning. Pitt +7.5 is a small lean."
+  "note": "Pitt is 8-0 but Torvik still has Missouri about 6 better at home after six straight wins, so my number is MIZZ -6.5 with the Tigers winning. Pitt +7.5 is a small lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-IOWA-PUR",
@@ -34744,16 +34758,16 @@
   "spread_pick": "IOWA +1.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "PUR -142 / IOWA +120",
   "fd_ml": "PUR -125 / IOWA +104",
   "kalshi_ml": "PUR 53%",
   "model_ml": "PUR 54%",
   "ml_pick": "PUR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "IOWA 67, PUR 66",
+  "result_context": "Close win: Coleman scored all 19 in the 2nd half incl. the game-winner with 3.6 sec left; Iowa +1.5 would have covered a 1-pt loss too",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -34777,7 +34791,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 53,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": 18.4,
    "last5_margin_home": 13.0,
    "streak_away": 3,
@@ -34793,7 +34807,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Purdue is 4-4, but Mackey is still tough and Torvik has this about a point, so my number is PUR -1 with the Boilers squeaking it out. Iowa +1.5 is basically a coin flip."
+  "note": "Purdue is 4-4, but Mackey is still tough and Torvik has this about a point, so my number is PUR -1 with the Boilers squeaking it out. Iowa +1.5 is basically a coin flip.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-01-CBB-ARK-UNC",
@@ -34812,16 +34827,16 @@
   "spread_pick": "UNC +1.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "ARK -115 / UNC -105",
   "fd_ml": "ARK -111 / UNC -108",
   "kalshi_ml": "UNC 50%",
   "model_ml": "UNC 52%",
   "ml_pick": "UNC",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "ARK 83, UNC 82",
+  "result_context": "Hook: Arkansas went ahead on Richmond FTs with 28 sec left and got a final-play stop to win by 1, so UNC +1.5 covered by the half point while the UNC ML lost a coin flip",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -34845,7 +34860,7 @@
    "sos_rank_home": null,
    "open_line_home": 1.5,
    "public_bets_pct_home": 57,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 14.4,
    "last5_margin_home": 9.6,
    "streak_away": -1,
@@ -34861,7 +34876,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Arkansas's three losses all came to good teams, but Torvik still has UNC about a point better at home in the Dean Dome, so my number is UNC -0.5 with the Heels winning a coin flip. Getting +1.5 with the home team is an official play."
+  "note": "Arkansas's three losses all came to good teams, but Torvik still has UNC about a point better at home in the Dean Dome, so my number is UNC -0.5 with the Heels winning a coin flip. Getting +1.5 with the home team is an official play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-RUTG-IU",
@@ -34880,16 +34896,16 @@
   "spread_pick": "RUTG +11.5 (DK)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "IU -750 / RUTG +525",
   "fd_ml": "IU -671 / RUTG +490",
   "kalshi_ml": "IU 85%",
   "model_ml": "IU 79%",
   "ml_pick": "IU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "RUTG 61, IU 77",
+  "result_context": "Line was right: Indiana stayed unbeaten, won by 16 (Yigitoglu 20)",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -34913,7 +34929,7 @@
    "sos_rank_home": null,
    "open_line_home": -11.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -11.5,
    "last5_margin_away": 10.2,
    "last5_margin_home": 19.4,
    "streak_away": 2,
@@ -34929,7 +34945,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Indiana is 8-0, but Torvik only has the Hoosiers about 8 better at home, and Rutgers covered +17.5 against Houston and took Notre Dame to OT, so my number is IU -9 with Indiana winning. Rutgers +11.5 is an official play."
+  "note": "Indiana is 8-0, but Torvik only has the Hoosiers about 8 better at home, and Rutgers covered +17.5 against Houston and took Notre Dame to OT, so my number is IU -9 with Indiana winning. Rutgers +11.5 is an official play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-UNI-KU",
@@ -34948,15 +34965,15 @@
   "spread_pick": "UNI +30.5 (FD)",
   "spread_side": "away",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "",
   "fd_ml": "KU -50000 / UNI +3500",
   "kalshi_ml": "KU 99%",
   "model_ml": "KU 99%",
   "ml_pick": "KU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
+  "ml_result": "W",
+  "final": "UNI 57, KU 80",
   "result_context": "",
   "lessons_applied": "L017",
   "official": false,
@@ -34981,7 +34998,7 @@
    "sos_rank_home": null,
    "open_line_home": -31.5,
    "public_bets_pct_home": 43,
-   "close_line_home": null,
+   "close_line_home": -28.5,
    "last5_margin_away": -6.0,
    "last5_margin_home": 10.4,
    "streak_away": 1,
@@ -34997,7 +35014,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Kansas about 24 better and Northern Iowa is 4-5, so my number is KU -26 with the Jayhawks rolling. That's a 4.5-point edge on the dog, short of L004's bar, so per L017 Northern Iowa +30.5 is only a pass-level lean."
+  "note": "Torvik has Kansas about 24 better and Northern Iowa is 4-5, so my number is KU -26 with the Jayhawks rolling. That's a 4.5-point edge on the dog, short of L004's bar, so per L017 Northern Iowa +30.5 is only a pass-level lean.",
+  "clv": 2.0
  },
  {
   "id": "2026-12-01-CBB-SYR-OKLA",
@@ -35016,16 +35034,16 @@
   "spread_pick": "SYR +5.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "OKLA -218 / SYR +180",
   "fd_ml": "OKLA -220 / SYR +184",
   "kalshi_ml": "OKLA 66%",
   "model_ml": "OKLA 61%",
   "ml_pick": "OKLA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "SYR 66, OKLA 62",
+  "result_context": "Close win: Syracuse won outright by 4, sealed by Monroe's layup with 12 sec left",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -35049,7 +35067,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 42,
-   "close_line_home": null,
+   "close_line_home": -4.5,
    "last5_margin_away": 2.6,
    "last5_margin_home": 6.0,
    "streak_away": 3,
@@ -35065,7 +35083,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has these two about even on a neutral floor, and Oklahoma already lost at home to East Texas A&M, so my number is OKLA -3 with the Sooners winning a close one. Syracuse +5.5 is an official play."
+  "note": "Torvik has these two about even on a neutral floor, and Oklahoma already lost at home to East Texas A&M, so my number is OKLA -3 with the Sooners winning a close one. Syracuse +5.5 is an official play.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-CBB-UNO-ARIZ",
@@ -35084,15 +35103,15 @@
   "spread_pick": "UNO +36.5 (DK)",
   "spread_side": "away",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "",
   "fd_ml": "ARIZ -100000 / UNO +7000",
   "kalshi_ml": "ARIZ 99%",
   "model_ml": "ARIZ 99%",
   "ml_pick": "ARIZ",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
+  "ml_result": "W",
+  "final": "UNO 63, ARIZ 97",
   "result_context": "",
   "lessons_applied": "L017",
   "official": false,
@@ -35117,7 +35136,7 @@
    "sos_rank_home": null,
    "open_line_home": -36.5,
    "public_bets_pct_home": 64,
-   "close_line_home": null,
+   "close_line_home": -37.5,
    "last5_margin_away": -6.8,
    "last5_margin_home": 11.8,
    "streak_away": -2,
@@ -35133,7 +35152,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Arizona about 31 better, so my number is ARIZ -32 with the Wildcats rolling. That's a 4.5-point edge, short of L004's bar, so per L017 New Orleans +36.5 is only a pass-level lean."
+  "note": "Torvik has Arizona about 31 better, so my number is ARIZ -32 with the Wildcats rolling. That's a 4.5-point edge, short of L004's bar, so per L017 New Orleans +36.5 is only a pass-level lean.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-01-CBB-MISS-VT",
@@ -35152,16 +35172,16 @@
   "spread_pick": "MISS +1.5 (FD)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "VT -130 / MISS +110",
   "fd_ml": "VT -118 / MISS -102",
   "kalshi_ml": "",
   "model_ml": "VT 52%",
   "ml_pick": "VT",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "MISS 72, VT 66",
+  "result_context": "Ole Miss rallied from behind to win by 6",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -35185,7 +35205,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 41,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 18.8,
    "last5_margin_home": 7.4,
    "streak_away": -1,
@@ -35201,7 +35221,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ole Miss rates a few points better, but Cassell is a tough place and Virginia Tech's guards can handle the press, so my number is VT -0.5 with the Hokies winning a coin flip. Ole Miss +1.5 is a small lean."
+  "note": "Ole Miss rates a few points better, but Cassell is a tough place and Virginia Tech's guards can handle the press, so my number is VT -0.5 with the Hokies winning a coin flip. Ole Miss +1.5 is a small lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-WAKE-LSU",
@@ -35220,16 +35241,16 @@
   "spread_pick": "WAKE +10.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LSU -600 / WAKE +440",
   "fd_ml": "LSU -580 / WAKE +440",
   "kalshi_ml": "LSU 82%",
   "model_ml": "LSU 79%",
   "ml_pick": "LSU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WAKE 80, LSU 84",
+  "result_context": "Unbeaten LSU only won by 4; Wake +10.5 covered comfortably",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -35253,7 +35274,7 @@
    "sos_rank_home": null,
    "open_line_home": -10.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -10.5,
    "last5_margin_away": 14.8,
    "last5_margin_home": 11.0,
    "streak_away": -1,
@@ -35269,7 +35290,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "LSU is 8-0 but needed overtime against SMU and Arizona State, and Torvik has the Tigers about 9 better at home, so my number is LSU -9 with LSU winning. Wake +10.5 is a small official play."
+  "note": "LSU is 8-0 but needed overtime against SMU and Arizona State, and Torvik has the Tigers about 9 better at home, so my number is LSU -9 with LSU winning. Wake +10.5 is a small official play.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-TEX-LOU",
@@ -35288,16 +35310,16 @@
   "spread_pick": "LOU -4.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "LOU -238 / TEX +195",
   "fd_ml": "LOU -210 / TEX +172",
   "kalshi_ml": "LOU 61%",
   "model_ml": "LOU 71%",
   "ml_pick": "LOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "TEX 77, LOU 64",
+  "result_context": "Bad read, Travel / schedule spot: Louisville looked flat after 4 games in 5 days in Vegas and Texas won by 13; the model leaned on the Players Era run",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -35321,7 +35343,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 52,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": 15.0,
    "last5_margin_home": 14.4,
    "streak_away": 8,
@@ -35337,7 +35359,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Louisville just went 4-0 at the Players Era in Vegas, capped by a 27-point win over Creighton, while Texas is 8-0 but has been good, not great, so my number is LOU -6 with the Cards winning at home. Shaved a bit for the tired legs after 4 games in 5 days, but Louisville -4.5 is still an official play."
+  "note": "Louisville just went 4-0 at the Players Era in Vegas, capped by a 27-point win over Creighton, while Texas is 8-0 but has been good, not great, so my number is LOU -6 with the Cards winning at home. Shaved a bit for the tired legs after 4 games in 5 days, but Louisville -4.5 is still an official play.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-CBB-WIS-NU",
@@ -35356,16 +35379,16 @@
   "spread_pick": "NU +6.5 (FD)",
   "spread_side": "home",
   "spread_edge": 4.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "WIS -245 / NU +200",
   "fd_ml": "WIS -245 / NU +202",
   "kalshi_ml": "WIS 69%",
   "model_ml": "WIS 59%",
   "ml_pick": "WIS",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WIS 82, NU 73",
+  "result_context": "Line was right: Wisconsin won by 9 (Carrington 21) despite losing a guard; the 4-pt model gap flagged by L010 was off",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -35389,7 +35412,7 @@
    "sos_rank_home": null,
    "open_line_home": 6.5,
    "public_bets_pct_home": 74,
-   "close_line_home": null,
+   "close_line_home": 5.5,
    "last5_margin_away": 14.0,
    "last5_margin_home": -6.2,
    "streak_away": 1,
@@ -35405,7 +35428,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has this even at Welsh-Ryan, and I only bumped Wisconsin to WIS -2.5 for its program track record since the Badgers just lost a third guard for the season, with Wisconsin still winning. L010: that's 4 points off the market and I can't name what it's missing, so Northwestern +6.5 is a lean, not a play."
+  "note": "Torvik has this even at Welsh-Ryan, and I only bumped Wisconsin to WIS -2.5 for its program track record since the Badgers just lost a third guard for the season, with Wisconsin still winning. L010: that's 4 points off the market and I can't name what it's missing, so Northwestern +6.5 is a lean, not a play.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-01-CBB-DUKE-FLA",
@@ -35424,16 +35448,16 @@
   "spread_pick": "DUKE +3.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "FLA -166 / DUKE +140",
   "fd_ml": "FLA -176 / DUKE +146",
   "kalshi_ml": "FLA 59%",
   "model_ml": "FLA 61%",
   "ml_pick": "FLA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "DUKE 74, FLA 63",
+  "result_context": "Duke beat No. 3 Florida by 11 as a 3.5-pt dog (Boozer 25)",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -35457,7 +35481,7 @@
    "sos_rank_home": null,
    "open_line_home": -4.5,
    "public_bets_pct_home": 49,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 6.8,
    "last5_margin_home": 9.8,
    "streak_away": 2,
@@ -35473,7 +35497,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has these two dead even, so home court makes my number FLA -3 with the Gators winning. Both sides have a banged-up starter (Duke's Dame Sarr hurt his leg against UConn and his status is unclear, Florida's Boogie Fland is a game-time call with a shoulder), so Duke +3.5 is just a small lean."
+  "note": "Torvik has these two dead even, so home court makes my number FLA -3 with the Gators winning. Both sides have a banged-up starter (Duke's Dame Sarr hurt his leg against UConn and his status is unclear, Florida's Boogie Fland is a game-time call with a shoulder), so Duke +3.5 is just a small lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-01-CBB-ORE-UCLA",
@@ -35492,16 +35517,16 @@
   "spread_pick": "ORE +11.5 (FD)",
   "spread_side": "away",
   "spread_edge": 3.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "UCLA -700 / ORE +500",
   "fd_ml": "UCLA -780 / ORE +550",
   "kalshi_ml": "UCLA 86%",
   "model_ml": "UCLA 78%",
   "ml_pick": "UCLA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ORE 73, UCLA 88",
+  "result_context": "Line was right: UCLA won by 15; the 3-pt model gap flagged by L010 was off",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -35525,7 +35550,7 @@
    "sos_rank_home": null,
    "open_line_home": -12.5,
    "public_bets_pct_home": 50,
-   "close_line_home": null,
+   "close_line_home": -11.5,
    "last5_margin_away": 4.8,
    "last5_margin_home": 15.4,
    "streak_away": 1,
@@ -35541,6 +35566,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik only has UCLA about 7 better, and I bumped it to UCLA -8.5 for the Bruins at Pauley, with UCLA winning. L010: 3 points off the market with no clear reason, so Oregon +11.5 is only a lean."
+  "note": "Torvik only has UCLA about 7 better, and I bumped it to UCLA -8.5 for the Bruins at Pauley, with UCLA winning. L010: 3 points off the market with no clear reason, so Oregon +11.5 is only a lean.",
+  "clv": 0.0
  }
 ]
