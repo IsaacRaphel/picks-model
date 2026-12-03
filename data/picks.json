@@ -308,5 +308,15 @@
   "fd_odds": "-112",
   "kalshi_odds": "-108",
   "result": "L"
+ },
+ {
+  "id": "2026-12-03-potd",
+  "date": "2026-12-03",
+  "kind": "Pick of the day",
+  "pick": "LAR ML",
+  "dk_odds": "+102",
+  "fd_odds": "+108",
+  "kalshi_odds": "+122",
+  "result": "pending"
  }
 ]
