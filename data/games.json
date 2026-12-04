@@ -37035,16 +37035,16 @@
   "spread_pick": "WIU +37.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "",
   "fd_ml": "IU -100000 / WIU +7000",
   "kalshi_ml": "IU 99%",
   "model_ml": "IU 99%",
   "ml_pick": "IU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WIU 57, IU 88",
+  "result_context": "Indiana led 46-24 at half and cruised, but won by 31, well short of 37.5, so the Leathernecks covered",
   "lessons_applied": "L017",
   "official": false,
   "features": {
@@ -37068,7 +37068,7 @@
    "sos_rank_home": null,
    "open_line_home": -36.5,
    "public_bets_pct_home": 52,
-   "close_line_home": null,
+   "close_line_home": -37.5,
    "last5_margin_away": -1.2,
    "last5_margin_home": 17.8,
    "streak_away": -2,
@@ -37084,7 +37084,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik and KenPom both have this around IU by 30-31, but Indiana is 9-0 and Western Illinois is 2-8 and lost by 36 at Minnesota, so I bumped it for the mismatch and my number is IU -35. That's 2.5 short of 37.5; L004 would push me onto the chalk under a 5-point edge, but L017 keeps me off laying it, so Western Illinois +37.5 is only a pass-level lean with the Hoosiers winning easily."
+  "note": "Torvik and KenPom both have this around IU by 30-31, but Indiana is 9-0 and Western Illinois is 2-8 and lost by 36 at Minnesota, so I bumped it for the mismatch and my number is IU -35. That's 2.5 short of 37.5; L004 would push me onto the chalk under a 5-point edge, but L017 keeps me off laying it, so Western Illinois +37.5 is only a pass-level lean with the Hoosiers winning easily.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-03-NBA-WAS-MIA",
@@ -37103,16 +37104,16 @@
   "spread_pick": "WAS +10.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MIA -449 / WAS +348",
   "fd_ml": "MIA -450 / WAS +350",
   "kalshi_ml": "MIA 79%",
   "model_ml": "MIA 84%",
   "ml_pick": "MIA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WAS 121, MIA 125",
+  "result_context": "Washington led by 16 early in the third and covered easily; Miami rallied behind Giannis (29 and 13) to win by 4 while missing 16 free throws",
   "lessons_applied": "L022",
   "official": false,
   "features": {
@@ -37136,7 +37137,7 @@
    "sos_rank_home": null,
    "open_line_home": -10.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -10.5,
    "last5_margin_away": -5.6,
    "last5_margin_home": 3.2,
    "streak_away": -3,
@@ -37152,7 +37153,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings make Miami about 12 better at home, the Heat have won 9 of their last 10 and Giannis is available tonight, and Washington has lost 3 straight, so my number is MIA -12 and the Heat win. That's only 1.5 points of edge, so the raw number leaned Heat but L022 (no laying points in the NBA on an edge under 2) flips me to Wizards +10.5 as a pass-level pick."
+  "note": "Ratings make Miami about 12 better at home, the Heat have won 9 of their last 10 and Giannis is available tonight, and Washington has lost 3 straight, so my number is MIA -12 and the Heat win. That's only 1.5 points of edge, so the raw number leaned Heat but L022 (no laying points in the NBA on an edge under 2) flips me to Wizards +10.5 as a pass-level pick.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-03-NBA-CLE-CHI",
@@ -37171,16 +37173,16 @@
   "spread_pick": "CHI +3.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "CLE -179 / CHI +150",
   "fd_ml": "CLE -176 / CHI +148",
   "kalshi_ml": "CLE 58%",
   "model_ml": "CLE 55%",
   "ml_pick": "CLE",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "CLE 116, CHI 104",
+  "result_context": "Line was right, Turnovers: tied-up first half (CLE up 4), then Chicago's 20 turnovers became 27 Cleveland points and the Cavs won the paint 54-30 to pull away by 12",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37204,7 +37206,7 @@
    "sos_rank_home": null,
    "open_line_home": 4.5,
    "public_bets_pct_home": 49,
-   "close_line_home": null,
+   "close_line_home": 4.5,
    "last5_margin_away": -9.2,
    "last5_margin_home": 3.4,
    "streak_away": -4,
@@ -37220,7 +37222,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have these two close at Chicago, and Cleveland has lost 4 straight and is still without Mobley, while the Bulls have won 4 in a row and beat the Cavs by 14 on Nov 23. My number is CLE -1.5, so Bulls +3.5 with the Cavs barely winning, but Harden is questionable with an illness, so it's a lean, not an official play."
+  "note": "Ratings have these two close at Chicago, and Cleveland has lost 4 straight and is still without Mobley, while the Bulls have won 4 in a row and beat the Cavs by 14 on Nov 23. My number is CLE -1.5, so Bulls +3.5 with the Cavs barely winning, but Harden is questionable with an illness, so it's a lean, not an official play.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-03-NBA-UTA-POR",
@@ -37239,16 +37242,16 @@
   "spread_pick": "UTA +10.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "POR -423 / UTA +331",
   "fd_ml": "POR -420 / UTA +330",
   "kalshi_ml": "POR 77%",
   "model_ml": "POR 84%",
   "ml_pick": "POR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "UTA 109, POR 118",
+  "result_context": "Utah led by as many as 18 early, Portland took over with a 40-point second quarter and 19-3 fast-break edge, but only won by 9 so the Jazz covered",
   "lessons_applied": "L001,L022",
   "official": false,
   "features": {
@@ -37272,7 +37275,7 @@
    "sos_rank_home": null,
    "open_line_home": -10.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -10.5,
    "last5_margin_away": -3.8,
    "last5_margin_home": 7.6,
    "streak_away": 2,
@@ -37288,7 +37291,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say POR -14, but Lillard is out again with his calf, so my number is POR -12 with the Blazers winning at home, where they're 6-3. The raw number leaned Portland by 1.5, but L001 (a top-2 player out on a -8 or bigger favorite) and L022 flip me to Jazz +10.5 as a pass-level pick."
+  "note": "Ratings say POR -14, but Lillard is out again with his calf, so my number is POR -12 with the Blazers winning at home, where they're 6-3. The raw number leaned Portland by 1.5, but L001 (a top-2 player out on a -8 or bigger favorite) and L022 flip me to Jazz +10.5 as a pass-level pick.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-03-NFL-KC-LAR",
@@ -37307,16 +37311,16 @@
   "spread_pick": "LAR +1.5 (FD)",
   "spread_side": "home",
   "spread_edge": 3.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "KC -120 / LAR +102",
   "fd_ml": "KC -126 / LAR +108",
   "kalshi_ml": "KC 52%",
   "model_ml": "LAR 54%",
   "ml_pick": "LAR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "KC 17, LAR 10",
+  "result_context": "Close loss, Injury: Rams led 10-9 into the fourth; KC's 80-yard drive (Walker TD plus 2-pt) made it 17-10 and a Chris Jones sack on 4th-and-2 ended the tying drive. Myles Garrett left in Q3 (hamstring)",
   "lessons_applied": "L010",
   "official": false,
   "features": {
@@ -37340,7 +37344,7 @@
    "sos_rank_home": 20,
    "open_line_home": 1.5,
    "public_bets_pct_home": 43,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 13.0,
    "last5_margin_home": 15.4,
    "streak_away": -1,
@@ -37356,6 +37360,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "FPI has these two almost dead even, so the Rams are a slight favorite at home, and KC is without Pro Bowl guard Trey Smith and lineman Jaylon Moore while LA rides a 5-game win streak, so my number is LAR -1.5 and the Rams win. L010: that's 3 points off the market with 74% of the money on KC, and I can't name what the market is missing, so Rams +1.5 is a lean, not an official play."
+  "note": "FPI has these two almost dead even, so the Rams are a slight favorite at home, and KC is without Pro Bowl guard Trey Smith and lineman Jaylon Moore while LA rides a 5-game win streak, so my number is LAR -1.5 and the Rams win. L010: that's 3 points off the market with 74% of the money on KC, and I can't name what the market is missing, so Rams +1.5 is a lean, not an official play.",
+  "clv": 0.0
  }
 ]

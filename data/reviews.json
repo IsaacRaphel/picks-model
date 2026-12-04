@@ -389,5 +389,16 @@
   "went_well": "Michigan State -7.5 was the right read: Torvik had them 11+ better at home and they pulled away by 14. Vanderbilt -5.5 (won by 15), Miami -5.5 (won by 33) and Cal +1.5 (won outright, ratings had Cal 7.5 better) were all cases where the ratings saw it right and the game played out that way.",
   "went_wrong": "The NBA favorites got crushed: Orlando came back from 17 down at Dallas, Brooklyn and Indiana won outright at OKC and Atlanta, and a Philly team missing three stars beat Denver by 16, so the injury and back-to-back reads were too strong. Nebraska (Mobley hit 7 second-half threes) and Kentucky's 15-point comeback at Virginia were real misses too, and the market was right on Boston, San Antonio, A&M, Mississippi State and USC laying double digits.",
   "improve": "New L022 to test: in the NBA, don't lay points with a favorite on an edge under 2 - NBA favorites are 14-28 ATS since Nov 23 and 65-80 on the season, a repeated pattern but still not proof."
+ },
+ {
+  "id": "2026-12-03-daily",
+  "date": "2026-12-03",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 3-2 · ML 4-1 · POTD L · CLV -0.2",
+  "summary": "No official plays on a small 5-game Thursday. Neither loss was a bad beat: the Rams game was a close loss and Chicago was a real miss.",
+  "went_well": "Taking the points with Washington +10.5 and Utah +10.5 instead of laying double digits with the favorites was right: both dogs led big early and both lost by single digits (Miami by 4, Portland by 9). Western Illinois +37.5 also covered as Indiana won by 31, in line with the ratings saying 30.",
+  "went_wrong": "Chicago +3.5 was a real miss: the line moved to CLE -4.5 against us (-1 CLV) and the Bulls' 20 turnovers turned a 4-point halftime game into a 12-point loss. The Rams pick was a close loss, not a mistake: LA led 10-9 into the fourth, but a short-handed KC line still won 17-10 and Chris Jones sacked Stafford on the tying drive.",
+  "improve": "Nothing new to add from one small night. Keep testing L022 (NBA dogs over small-edge favorites, 2-0 in its first tagged games) and L010 (3+ edges, LAR lost, now 16-23); the Chicago miss came as the line moved back against us late, the kind of spot L012 already tracks."
  }
 ]
