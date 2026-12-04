@@ -318,5 +318,15 @@
   "fd_odds": "+108",
   "kalshi_odds": "+122",
   "result": "L"
+ },
+ {
+  "id": "2026-12-04-potd",
+  "date": "2026-12-04",
+  "kind": "Pick of the day",
+  "pick": "ILL -4.5",
+  "dk_odds": "-109",
+  "fd_odds": "-114",
+  "kalshi_odds": "+100",
+  "result": "pending"
  }
 ]
