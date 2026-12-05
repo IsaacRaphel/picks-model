@@ -328,5 +328,15 @@
   "fd_odds": "-114",
   "kalshi_odds": "+100",
   "result": "W"
+ },
+ {
+  "id": "2026-12-05-potd",
+  "date": "2026-12-05",
+  "kind": "Pick of the day",
+  "pick": "NEB +1.5",
+  "dk_odds": "-113",
+  "fd_odds": "-110",
+  "kalshi_odds": "+100",
+  "result": "pending"
  }
 ]
