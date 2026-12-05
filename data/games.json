@@ -37380,16 +37380,16 @@
   "spread_pick": "ATL +1.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "PHI -110 / ATL -108",
   "fd_ml": "PHI -108 / ATL -108",
   "kalshi_ml": "PHI 52%",
   "model_ml": "ATL 51%",
   "ml_pick": "ATL",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "PHI 98, ATL 107",
+  "result_context": "Injury: PHI led by 13 midway through the 3rd, but ATL won the 4th 30-16 behind Aaron Wiggins' 18 fourth-quarter points; Jaylen Brown (hamstring) out again for PHI",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -37413,7 +37413,7 @@
    "sos_rank_home": null,
    "open_line_home": 1.5,
    "public_bets_pct_home": 35,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 3.0,
    "last5_margin_home": 4.4,
    "streak_away": 2,
@@ -37429,7 +37429,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have Atlanta by about 3 at home, but Embiid and LeBron are off today's injury report, so I moved toward Philly; Jaylen Brown is still out, so my number is ATL -0.5. That's 2 points better than the line, so Hawks +1.5 and Atlanta to win."
+  "note": "Ratings have Atlanta by about 3 at home, but Embiid and LeBron are off today's injury report, so I moved toward Philly; Jaylen Brown is still out, so my number is ATL -0.5. That's 2 points better than the line, so Hawks +1.5 and Atlanta to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-04-NBA-SA-DAL",
@@ -37448,16 +37449,16 @@
   "spread_pick": "DAL +9.5 (FD)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "SA -327 / DAL +263",
   "fd_ml": "SA -335 / DAL +270",
   "kalshi_ml": "SA 75%",
   "model_ml": "SA 76%",
   "ml_pick": "SA",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "SA 129, DAL 122",
+  "result_context": "Close win: SA led by double digits early in the 4th, DAL tied it with a 14-2 run, then SA answered with its own 14-2 run; Wembanyama 40, Spurs won by 7, inside the 9.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37481,7 +37482,7 @@
    "sos_rank_home": null,
    "open_line_home": 8.5,
    "public_bets_pct_home": 61,
-   "close_line_home": null,
+   "close_line_home": 8.5,
    "last5_margin_away": 4.6,
    "last5_margin_home": -1.4,
    "streak_away": 1,
@@ -37497,7 +37498,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Wembanyama scored 34 against Toronto on Wednesday and Castle isn't on the injury report, while Dallas has lost two straight, so I like the Spurs to win. Ratings say SA -7 and my number is SA -8, so it's only a small edge on Dallas +9.5 at FanDuel (FanDuel is down to 8.5 now)."
+  "note": "Wembanyama scored 34 against Toronto on Wednesday and Castle isn't on the injury report, while Dallas has lost two straight, so I like the Spurs to win. Ratings say SA -7 and my number is SA -8, so it's only a small edge on Dallas +9.5 at FanDuel (FanDuel is down to 8.5 now).",
+  "clv": 1.0
  },
  {
   "id": "2026-12-04-CFB-TTU-UTAH",
@@ -37516,16 +37518,16 @@
   "spread_pick": "TTU +2.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "UTAH -120 / TTU +100",
   "fd_ml": "UTAH -115 / TTU -104",
   "kalshi_ml": "UTAH 57%",
   "model_ml": "UTAH 54%",
   "ml_pick": "UTAH",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TTU 33, UTAH 34",
+  "result_context": "Close win: TTU led 33-14 late in the 3rd, Utah scored the last 20 and won 34-33 on a TD pass with 3 seconds left, so TTU +2.5 covered and the Utah ML cashed",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37549,7 +37551,7 @@
    "sos_rank_home": null,
    "open_line_home": -2.5,
    "public_bets_pct_home": 72,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 13.8,
    "last5_margin_home": 15.6,
    "streak_away": 5,
@@ -37565,7 +37567,8 @@
    "epa_net_away": 0.206,
    "epa_net_home": 0.256
   },
-  "note": "Utah is 12-0 and FPI has them about 2 points better, so I lean the Utes to win. But the game is in Arlington, where Texas Tech has the closer crowd, and the line has slipped from 2.5 to 1.5 even with 72% of bets on Utah, so my number is UTAH -1.5 and I'll take Tech +2.5 (it's 1.5 now, which is my number)."
+  "note": "Utah is 12-0 and FPI has them about 2 points better, so I lean the Utes to win. But the game is in Arlington, where Texas Tech has the closer crowd, and the line has slipped from 2.5 to 1.5 even with 72% of bets on Utah, so my number is UTAH -1.5 and I'll take Tech +2.5 (it's 1.5 now, which is my number).",
+  "clv": 1.0
  },
  {
   "id": "2026-12-04-CFB-JVST-LIB",
@@ -37584,16 +37587,16 @@
   "spread_pick": "JVST +12.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LIB -500 / JVST +380",
   "fd_ml": "LIB -520 / JVST +390",
   "kalshi_ml": "LIB 82%",
   "model_ml": "LIB 82%",
   "ml_pick": "LIB",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "JVST 20, LIB 17",
+  "result_context": "Close loss (ML): LIB led 17-3 early in the 3rd, then JVST scored the last 17 and won on a 37-yd field goal at the end, so +12.5 cashed easily but the LIB ML lost to an upset",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37617,7 +37620,7 @@
    "sos_rank_home": null,
    "open_line_home": -13.5,
    "public_bets_pct_home": 61,
-   "close_line_home": null,
+   "close_line_home": -11.5,
    "last5_margin_away": 13.2,
    "last5_margin_home": 22.8,
    "streak_away": 2,
@@ -37633,7 +37636,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Liberty has won 11 straight, so I like the Flames to win at home. FPI says LIB -12, which is my number, and the line has dropped from 13.5 to 11.5 even with 61% of bets on Liberty, so it's a small lean on Jacksonville State +12.5 with rain in the forecast (it's 11.5 now, which is past my number)."
+  "note": "Liberty has won 11 straight, so I like the Flames to win at home. FPI says LIB -12, which is my number, and the line has dropped from 13.5 to 11.5 even with 61% of bets on Liberty, so it's a small lean on Jacksonville State +12.5 with rain in the forecast (it's 11.5 now, which is past my number).",
+  "clv": 1.0
  },
  {
   "id": "2026-12-04-CFB-SDSU-BSU",
@@ -37652,16 +37656,16 @@
   "spread_pick": "BSU -17.5 (FD)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "BSU -850 / SDSU +575",
   "fd_ml": "BSU -780 / SDSU +550",
   "kalshi_ml": "BSU 85%",
   "model_ml": "BSU 88%",
   "ml_pick": "BSU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "SDSU 17, BSU 28",
+  "result_context": "Line was right: BSU led 21-3 at half but didn't score again until late; SDSU's two 4th-quarter TDs made it 21-17 with 2:38 left before Sire Gaines' late TD sealed an 11-point win, short of 17.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37685,7 +37689,7 @@
    "sos_rank_home": null,
    "open_line_home": -16.5,
    "public_bets_pct_home": 49,
-   "close_line_home": null,
+   "close_line_home": -17.5,
    "last5_margin_away": null,
    "last5_margin_home": 10.2,
    "streak_away": -1,
@@ -37701,7 +37705,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "San Diego State won 22-20 in Boise on Nov 21, but Boise turned it over three times that night. FPI says BSU -18.5, which is my number, so it's a 1-point lean on Boise -17.5 with the Broncos to win, though laying this many points is risky."
+  "note": "San Diego State won 22-20 in Boise on Nov 21, but Boise turned it over three times that night. FPI says BSU -18.5, which is my number, so it's a 1-point lean on Boise -17.5 with the Broncos to win, though laying this many points is risky.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-04-CBB-CONN-ILL",
@@ -37720,16 +37725,16 @@
   "spread_pick": "ILL -4.5 (FD)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "ILL -238 / CONN +195",
   "fd_ml": "ILL -205 / CONN +168",
   "kalshi_ml": "ILL 67%",
   "model_ml": "ILL 70%",
   "ml_pick": "ILL",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "CONN 68, ILL 90",
+  "result_context": "Blowout, Injury: ILL led 49-35 at half and won by 22 in David Mirkovic's season debut; UConn played without Solo Ball (hamstring)",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -37753,7 +37758,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 54,
-   "close_line_home": null,
+   "close_line_home": -5.5,
    "last5_margin_away": 18.4,
    "last5_margin_home": 39.0,
    "streak_away": 1,
@@ -37769,7 +37774,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Illinois about 5 better on a neutral floor, this one is at the United Center with an Illini crowd, and Mirkovic is cleared to make his season debut, so my number is ILL -6.5. UConn has won the last five meetings with Illinois, but I'll take the Illini -4.5 at FanDuel and to win."
+  "note": "Torvik has Illinois about 5 better on a neutral floor, this one is at the United Center with an Illini crowd, and Mirkovic is cleared to make his season debut, so my number is ILL -6.5. UConn has won the last five meetings with Illinois, but I'll take the Illini -4.5 at FanDuel and to win.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-04-CBB-KSU-HALL",
@@ -37788,16 +37794,16 @@
   "spread_pick": "KSU +8.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "HALL -340 / KSU +270",
   "fd_ml": "HALL -360 / KSU +280",
   "kalshi_ml": "HALL 77%",
   "model_ml": "HALL 78%",
   "ml_pick": "HALL",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "KSU 57, HALL 72",
+  "result_context": "Line was right: K-State led 35-34 at half, but Seton Hall pulled away late even without Copeland Jr. and Wilcher; KSU made 1 of 12 shots in the last 7 minutes",
   "lessons_applied": "L012",
   "official": false,
   "features": {
@@ -37821,7 +37827,7 @@
    "sos_rank_home": null,
    "open_line_home": -10.5,
    "public_bets_pct_home": 56,
-   "close_line_home": null,
+   "close_line_home": -8.5,
    "last5_margin_away": -10.2,
    "last5_margin_home": null,
    "streak_away": -4,
@@ -37837,7 +37843,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "K-State has lost four straight, including by 40 to Gonzaga, and Seton Hall is 4-0 at home, so I like the Pirates to win and my raw number is HALL -9.5. But the line fell from 10.5 to as low as 7.5 at DraftKings (back to 8.5 now) with 56% of bets on Seton Hall, so L012 flips me to K-State +8.5."
+  "note": "K-State has lost four straight, including by 40 to Gonzaga, and Seton Hall is 4-0 at home, so I like the Pirates to win and my raw number is HALL -9.5. But the line fell from 10.5 to as low as 7.5 at DraftKings (back to 8.5 now) with 56% of bets on Seton Hall, so L012 flips me to K-State +8.5.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-04-CBB-HARV-DUKE",
@@ -37856,16 +37863,16 @@
   "spread_pick": "HARV +32.5 (DK)",
   "spread_side": "away",
   "spread_edge": 6.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "",
   "fd_ml": "DUKE -100000 / HARV +3500",
   "kalshi_ml": "DUKE 99%",
   "model_ml": "DUKE 99%",
   "ml_pick": "DUKE",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "HARV 46, DUKE 78",
+  "result_context": "Hook: Harvard was within 7 at half (35-28), Duke won the 2nd half 43-18 and by 32, a half point short of the 32.5; Harvard hit a 3 in the final two minutes",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37889,7 +37896,7 @@
    "sos_rank_home": null,
    "open_line_home": -32.5,
    "public_bets_pct_home": 49,
-   "close_line_home": null,
+   "close_line_home": -32.5,
    "last5_margin_away": -2.4,
    "last5_margin_home": 10.2,
    "streak_away": -3,
@@ -37905,6 +37912,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Harvard is 3-7 and has lost three straight, so Duke wins easily. Torvik has this around 25 and my number is DUKE -26, so the side is Harvard +32.5, but a 6.5-point gap on a spread this big is a warning sign, so it's only a pass-level lean."
+  "note": "Harvard is 3-7 and has lost three straight, so Duke wins easily. Torvik has this around 25 and my number is DUKE -26, so the side is Harvard +32.5, but a 6.5-point gap on a spread this big is a warning sign, so it's only a pass-level lean.",
+  "clv": 0.0
  }
 ]
