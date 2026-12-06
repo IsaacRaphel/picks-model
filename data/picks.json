@@ -338,5 +338,15 @@
   "fd_odds": "-110",
   "kalshi_odds": "+100",
   "result": "W"
+ },
+ {
+  "id": "2026-12-06-potd",
+  "date": "2026-12-06",
+  "kind": "Pick of the day",
+  "pick": "OSU -7.5",
+  "dk_odds": "-111",
+  "fd_odds": "-106",
+  "kalshi_odds": "+117",
+  "result": "pending"
  }
 ]
