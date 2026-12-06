@@ -37932,16 +37932,16 @@
   "spread_pick": "MICH +5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LOU -230 / MICH +190",
   "fd_ml": "LOU -210 / MICH +172",
   "kalshi_ml": "LOU 68%",
   "model_ml": "LOU 64%",
   "ml_pick": "LOU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "LOU 74, MICH 91",
+  "result_context": "Blowout: Michigan beat No. 7 Louisville by 17 in Detroit; MICH +5.5 never sweated",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -37965,7 +37965,7 @@
    "sos_rank_home": null,
    "open_line_home": 3.5,
    "public_bets_pct_home": 38,
-   "close_line_home": null,
+   "close_line_home": 5.5,
    "last5_margin_away": 9.0,
    "last5_margin_home": -1.4,
    "streak_away": -1,
@@ -37981,7 +37981,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Louisville about 5 better on a neutral floor, but this one is in Detroit with a Michigan crowd, so my number is LOU -4. The line has moved from 3.5 to 5.5, so I'll take Michigan +5.5, with Louisville still winning."
+  "note": "Torvik has Louisville about 5 better on a neutral floor, but this one is in Detroit with a Michigan crowd, so my number is LOU -4. The line has moved from 3.5 to 5.5, so I'll take Michigan +5.5, with Louisville still winning.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-ASU-OU",
@@ -38000,16 +38001,16 @@
   "spread_pick": "OU +1.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "ASU -125 / OU +105",
   "fd_ml": "ASU -125 / OU +104",
   "kalshi_ml": "ASU 54%",
   "model_ml": "ASU 52%",
   "ml_pick": "ASU",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ASU 59, OU 54",
+  "result_context": "Line was right: Murauskas had 24 and 14 for ASU; OU's comeback fell short, lost by 5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38033,7 +38034,7 @@
    "sos_rank_home": null,
    "open_line_home": 2.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": 1.5,
    "last5_margin_away": 7.8,
    "last5_margin_home": 3.4,
    "streak_away": 1,
@@ -38049,7 +38050,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "The ratings have Arizona State a bit better, but the game is in Tulsa, close to home for Oklahoma, so my number is ASU -0.5. Small lean to Oklahoma +1.5, with the Sun Devils barely winning."
+  "note": "The ratings have Arizona State a bit better, but the game is in Tulsa, close to home for Oklahoma, so my number is ASU -0.5. Small lean to Oklahoma +1.5, with the Sun Devils barely winning.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-ARIZ-SJU",
@@ -38068,16 +38070,16 @@
   "spread_pick": "ARIZ +3.5 (DK)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "SJU -155 / ARIZ +130",
   "fd_ml": "SJU -150 / ARIZ +126",
   "kalshi_ml": "SJU 57%",
   "model_ml": "SJU 54%",
   "ml_pick": "SJU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "ARIZ 62, SJU 64",
+  "result_context": "Close win: St. John's won by 2 on Hall's late free throws, so ARIZ +3.5 covered",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -38101,7 +38103,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.5,
    "public_bets_pct_home": 45,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 16.4,
    "last5_margin_home": 19.0,
    "streak_away": 8,
@@ -38117,7 +38119,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Arizona about 1.5 better on a neutral floor, but Madison Square Garden is basically home for St. John's, so my number is SJU -1. Getting 3.5 with an Arizona team that has won eight straight is the value, even if St. John's edges it."
+  "note": "Torvik has Arizona about 1.5 better on a neutral floor, but Madison Square Garden is basically home for St. John's, so my number is SJU -1. Getting 3.5 with an Arizona team that has won eight straight is the value, even if St. John's edges it.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-NEB-CREI",
@@ -38136,16 +38139,16 @@
   "spread_pick": "NEB +1.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "CREI -122 / NEB +102",
   "fd_ml": "CREI -122 / NEB +102",
   "kalshi_ml": "CREI 52%",
   "model_ml": "NEB 52%",
   "ml_pick": "NEB",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NEB 78, CREI 73",
+  "result_context": "Nebraska won outright by 5 in Omaha",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -38169,7 +38172,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 63,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 14.8,
    "last5_margin_home": 7.6,
    "streak_away": -1,
@@ -38185,7 +38188,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik rates Nebraska about 5 points per 100 better than Creighton, so even in Omaha my number is NEB -0.5. 63% of bets are on Creighton, but I'll take the better team: Huskers +1.5 and Nebraska to win."
+  "note": "Torvik rates Nebraska about 5 points per 100 better than Creighton, so even in Omaha my number is NEB -0.5. 63% of bets are on Creighton, but I'll take the better team: Huskers +1.5 and Nebraska to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-TCU-ND",
@@ -38204,16 +38208,16 @@
   "spread_pick": "TCU +1.5 (FD)",
   "spread_side": "away",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "TCU -110 / ND -110",
   "fd_ml": "TCU -110 / ND -110",
   "kalshi_ml": "",
   "model_ml": "ND 54%",
   "ml_pick": "ND",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "TCU 76, ND 73",
+  "result_context": "Close win: Sykes hit the go-ahead 3 late; TCU won outright by 3 after ND's second-half surge",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38237,7 +38241,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 6.2,
    "last5_margin_home": 7.4,
    "streak_away": 1,
@@ -38253,7 +38257,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "The line matches the ratings almost exactly, so this is close to a coin flip. TCU is rested after eight days off while Notre Dame just lost by 15 at home to Vanderbilt, so a tiny lean to TCU +1.5, with Notre Dame slightly favored to win at home."
+  "note": "The line matches the ratings almost exactly, so this is close to a coin flip. TCU is rested after eight days off while Notre Dame just lost by 15 at home to Vanderbilt, so a tiny lean to TCU +1.5, with Notre Dame slightly favored to win at home.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-WIS-MARQ",
@@ -38272,16 +38277,16 @@
   "spread_pick": "MARQ -6.5 (FD)",
   "spread_side": "home",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MARQ -270 / WIS +220",
   "fd_ml": "MARQ -255 / WIS +210",
   "kalshi_ml": "MARQ 70%",
   "model_ml": "MARQ 74%",
   "ml_pick": "MARQ",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "WIS 52, MARQ 85",
+  "result_context": "Blowout: Marquette by 33",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38305,7 +38310,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -6.5,
    "last5_margin_away": 6.4,
    "last5_margin_home": 15.2,
    "streak_away": 2,
@@ -38321,7 +38326,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say Marquette by about 6.5 at home, right on the number, so there's no real edge here. Tiny lean to Marquette -6.5 and the Golden Eagles to win."
+  "note": "Ratings say Marquette by about 6.5 at home, right on the number, so there's no real edge here. Tiny lean to Marquette -6.5 and the Golden Eagles to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-HOF-LSU",
@@ -38340,16 +38346,16 @@
   "spread_pick": "HOF +25.5 (DK)",
   "spread_side": "away",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "LSU -8000 / HOF +2200",
   "fd_ml": "LSU -20000 / HOF +2400",
   "kalshi_ml": "LSU 98%",
   "model_ml": "LSU 97%",
   "ml_pick": "LSU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "HOF 63, LSU 86",
+  "result_context": "LSU by 23, Hofstra covered +25.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38373,7 +38379,7 @@
    "sos_rank_home": null,
    "open_line_home": -24.5,
    "public_bets_pct_home": null,
-   "close_line_home": null,
+   "close_line_home": -25.5,
    "last5_margin_away": -9.0,
    "last5_margin_home": 11.6,
    "streak_away": -1,
@@ -38389,7 +38395,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "LSU is 9-0 and Hofstra is 3-6 and coming off a game at Saint Mary's, so my number is LSU -21, a bit more than Torvik's 19. Hofstra +25.5 is the side, but L004/L017 say a 25+ point dog needs a 5-point edge, so it's only a pass-level lean; LSU wins easily."
+  "note": "LSU is 9-0 and Hofstra is 3-6 and coming off a game at Saint Mary's, so my number is LSU -21, a bit more than Torvik's 19. Hofstra +25.5 is the side, but L004/L017 say a 25+ point dog needs a 5-point edge, so it's only a pass-level lean; LSU wins easily.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-DRKE-MSU",
@@ -38408,16 +38415,16 @@
   "spread_pick": "DRKE +23.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "MSU -6500 / DRKE +2000",
   "fd_ml": "MSU -8000 / DRKE +2000",
   "kalshi_ml": "MSU 97%",
   "model_ml": "MSU 97%",
   "ml_pick": "MSU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "DRKE 67, MSU 77",
+  "result_context": "Drake stayed within 10 as a 23.5-pt dog",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38441,7 +38448,7 @@
    "sos_rank_home": null,
    "open_line_home": -25.5,
    "public_bets_pct_home": 33,
-   "close_line_home": null,
+   "close_line_home": -23.5,
    "last5_margin_away": -1.2,
    "last5_margin_home": 11.4,
    "streak_away": -1,
@@ -38457,7 +38464,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Michigan State is 7-1 and should roll, but Torvik has this around 21 and my number is MSU -21.5, so Drake +23.5 is the side. With a spread this big it's just a lean; Spartans win."
+  "note": "Michigan State is 7-1 and should roll, but Torvik has this around 21 and my number is MSU -21.5, so Drake +23.5 is the side. With a spread this big it's just a lean; Spartans win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-WASH-UTAH",
@@ -38476,16 +38484,16 @@
   "spread_pick": "WASH +1.5 (FD)",
   "spread_side": "away",
   "spread_edge": 4.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "UTAH -115 / WASH -105",
   "fd_ml": "UTAH -118 / WASH -102",
   "kalshi_ml": "UTAH 51%",
   "model_ml": "WASH 59%",
   "ml_pick": "WASH",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "WASH 67, UTAH 76",
+  "result_context": "Line was right: Utah snapped its four-game skid and won by 9",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38509,7 +38517,7 @@
    "sos_rank_home": null,
    "open_line_home": -2.5,
    "public_bets_pct_home": 53,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 3.0,
    "last5_margin_home": -3.8,
    "streak_away": 1,
@@ -38525,7 +38533,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Utah has lost four straight, including at home to Cal, and Torvik has Washington about 3 better even in Salt Lake City, so my number is WASH -2.5 and the Huskies to win. But L010: a 4-point gap is a warning sign and Washington has several players listed questionable, so Washington +1.5 is just a lean."
+  "note": "Utah has lost four straight, including at home to Cal, and Torvik has Washington about 3 better even in Salt Lake City, so my number is WASH -2.5 and the Huskies to win. But L010: a 4-point gap is a warning sign and Washington has several players listed questionable, so Washington +1.5 is just a lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-TARL-PITT",
@@ -38544,16 +38553,16 @@
   "spread_pick": "TARL +22.5 (FD)",
   "spread_side": "away",
   "spread_edge": 4.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "PITT -6500 / TARL +2000",
   "fd_ml": "PITT -8000 / TARL +2000",
   "kalshi_ml": "PITT 97%",
   "model_ml": "PITT 95%",
   "ml_pick": "PITT",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TARL 50, PITT 70",
+  "result_context": "Tarleton led at half; Pitt pulled away late to win by 20, still short of 22.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38577,7 +38586,7 @@
    "sos_rank_home": null,
    "open_line_home": -22.5,
    "public_bets_pct_home": 50,
-   "close_line_home": null,
+   "close_line_home": -22.5,
    "last5_margin_away": 4.4,
    "last5_margin_home": 14.6,
    "streak_away": 2,
@@ -38593,7 +38602,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Pitt is 9-0 and Tarleton lost by 45 at USC, but Torvik only has Pitt by about 17 and my number is PITT -18. Tarleton +22.5 is the side, but L017 says a big dog needs a 5-point edge and a real reason, so it's a pass-level lean; Pitt wins."
+  "note": "Pitt is 9-0 and Tarleton lost by 45 at USC, but Torvik only has Pitt by about 17 and my number is PITT -18. Tarleton +22.5 is the side, but L017 says a big dog needs a 5-point edge and a real reason, so it's a pass-level lean; Pitt wins.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-NU-BYU",
@@ -38612,16 +38622,16 @@
   "spread_pick": "NU +14.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "BYU -1350 / NU +800",
   "fd_ml": "BYU -1449 / NU +860",
   "kalshi_ml": "BYU 90%",
   "model_ml": "BYU 86%",
   "ml_pick": "BYU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "NU 57, BYU 91",
+  "result_context": "Blowout, Bad read: BYU by 34; ratings had it at 12",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38645,7 +38655,7 @@
    "sos_rank_home": null,
    "open_line_home": -15.5,
    "public_bets_pct_home": 47,
-   "close_line_home": null,
+   "close_line_home": -14.5,
    "last5_margin_away": -4.0,
    "last5_margin_home": 11.6,
    "streak_away": -1,
@@ -38661,7 +38671,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has BYU about 10 better on a neutral floor, and the game is at the Delta Center with a BYU crowd, which gets my number to BYU -12. Northwestern +14.5 is the side, but with a double-digit spread it's just a lean; BYU wins."
+  "note": "Torvik has BYU about 10 better on a neutral floor, and the game is at the Delta Center with a BYU crowd, which gets my number to BYU -12. Northwestern +14.5 is the side, but with a double-digit spread it's just a lean; BYU wins.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-USC-ORE",
@@ -38680,16 +38691,16 @@
   "spread_pick": "ORE +5.5 (FD)",
   "spread_side": "home",
   "spread_edge": 3.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "USC -218 / ORE +180",
   "fd_ml": "USC -205 / ORE +168",
   "kalshi_ml": "USC 66%",
   "model_ml": "USC 57%",
   "ml_pick": "USC",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "USC 81, ORE 75",
+  "result_context": "Hook: USC led by 19 with 10:40 left, Oregon rallied to within 5 and lost by 6 on +5.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38713,7 +38724,7 @@
    "sos_rank_home": null,
    "open_line_home": 4.5,
    "public_bets_pct_home": 42,
-   "close_line_home": null,
+   "close_line_home": 4.5,
    "last5_margin_away": 14.8,
    "last5_margin_home": -5.0,
    "streak_away": 1,
@@ -38729,7 +38740,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings alone have this close to even, but Oregon has lost four of five and was missing four players last time out, so my number is USC -2 and the Trojans to win. L010: that's 3.5 off FanDuel's line with no clear reason the market is wrong, so Oregon +5.5 is only a lean."
+  "note": "Ratings alone have this close to even, but Oregon has lost four of five and was missing four players last time out, so my number is USC -2 and the Trojans to win. L010: that's 3.5 off FanDuel's line with no clear reason the market is wrong, so Oregon +5.5 is only a lean.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-05-CBB-VT-WVU",
@@ -38748,16 +38760,16 @@
   "spread_pick": "VT +7.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "WVU -355 / VT +280",
   "fd_ml": "WVU -335 / VT +270",
   "kalshi_ml": "WVU 75%",
   "model_ml": "WVU 69%",
   "ml_pick": "WVU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "VT 59, WVU 64",
+  "result_context": "Close loss for VT: WVU won by 5, VT +7.5 covered",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -38781,7 +38793,7 @@
    "sos_rank_home": null,
    "open_line_home": -8.5,
    "public_bets_pct_home": 50,
-   "close_line_home": null,
+   "close_line_home": -7.5,
    "last5_margin_away": 2.2,
    "last5_margin_home": 8.6,
    "streak_away": -1,
@@ -38797,7 +38809,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has West Virginia about 5 better at home, so my number is WVU -5.5 and 7.5 is too many. Hokies +7.5, but the Mountaineers to win."
+  "note": "Torvik has West Virginia about 5 better at home, so my number is WVU -5.5 and 7.5 is too many. Hokies +7.5, but the Mountaineers to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-STET-MIA",
@@ -38816,16 +38829,16 @@
   "spread_pick": "STET +36.5 (DK)",
   "spread_side": "away",
   "spread_edge": 5.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "",
   "fd_ml": "MIA -100000 / STET +7000",
   "kalshi_ml": "MIA 99%",
   "model_ml": "MIA 99%",
   "ml_pick": "MIA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "STET 61, MIA 102",
+  "result_context": "Blowout, Garbage time: Miami by 41",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38849,7 +38862,7 @@
    "sos_rank_home": null,
    "open_line_home": -34.5,
    "public_bets_pct_home": 48,
-   "close_line_home": null,
+   "close_line_home": -36.5,
    "last5_margin_away": 17.2,
    "last5_margin_home": 21.0,
    "streak_away": 2,
@@ -38865,7 +38878,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Miami has been crushing weak teams (106-54 over Manhattan, 101-68 over Alabama) and Stetson lost by 33 at South Florida, so my number is MIA -31, a few more than Torvik's 28. Stetson +36.5 clears L004's 5-point bar for a 25+ dog, but spreads this big are a coin flip, so it's just a lean."
+  "note": "Miami has been crushing weak teams (106-54 over Manhattan, 101-68 over Alabama) and Stetson lost by 33 at South Florida, so my number is MIA -31, a few more than Torvik's 28. Stetson +36.5 clears L004's 5-point bar for a 25+ dog, but spreads this big are a coin flip, so it's just a lean.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-TXST-HOU",
@@ -38884,16 +38898,16 @@
   "spread_pick": "TXST +22.5 (FD)",
   "spread_side": "away",
   "spread_edge": 3.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "HOU -6500 / TXST +2000",
   "fd_ml": "HOU -8000 / TXST +2000",
   "kalshi_ml": "HOU 96%",
   "model_ml": "HOU 96%",
   "ml_pick": "HOU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TXST 51, HOU 73",
+  "result_context": "Hook: Texas State pushed No. 1 Houston into the 2nd half and lost by 22 on +22.5",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38917,7 +38931,7 @@
    "sos_rank_home": null,
    "open_line_home": -21.5,
    "public_bets_pct_home": 43,
-   "close_line_home": null,
+   "close_line_home": -22.5,
    "last5_margin_away": 22.0,
    "last5_margin_home": 24.8,
    "streak_away": 11,
@@ -38933,7 +38947,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Texas State is 11-0, but Houston is 9-0 and the highest-rated team on this slate; Torvik says about 17.5 and my number is HOU -19. Texas State +22.5 is the side, but L017 makes a big dog without a 5-point edge a pass-level lean; Houston wins."
+  "note": "Texas State is 11-0, but Houston is 9-0 and the highest-rated team on this slate; Torvik says about 17.5 and my number is HOU -19. Texas State +22.5 is the side, but L017 makes a big dog without a 5-point edge a pass-level lean; Houston wins.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-SMU-DEP",
@@ -38952,16 +38967,16 @@
   "spread_pick": "SMU +7.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.5,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "DEP -310 / SMU +250",
   "fd_ml": "DEP -295 / SMU +235",
   "kalshi_ml": "DEP 73%",
   "model_ml": "DEP 71%",
   "ml_pick": "DEP",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "SMU 61, DEP 57",
+  "result_context": "SMU won outright by 4, holding off DePaul's late rally",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -38985,7 +39000,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": 51,
-   "close_line_home": null,
+   "close_line_home": -7.5,
    "last5_margin_away": 2.6,
    "last5_margin_home": 18.6,
    "streak_away": 1,
@@ -39001,7 +39016,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has DePaul about 6 better at home and that's my number, DEP -6, so SMU +7.5 is a small edge. DePaul to win."
+  "note": "Torvik has DePaul about 6 better at home and that's my number, DEP -6, so SMU +7.5 is a small edge. DePaul to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CBB-XAV-CIN",
@@ -39020,16 +39036,16 @@
   "spread_pick": "CIN -4.5 (DK)",
   "spread_side": "home",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "CIN -175 / XAV +145",
   "fd_ml": "CIN -210 / XAV +172",
   "kalshi_ml": "CIN 65%",
   "model_ml": "CIN 69%",
   "ml_pick": "CIN",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "XAV 81, CIN 95",
+  "result_context": "Blowout: Tejada scored 34 as Cincinnati won the Crosstown Shootout by 14",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -39053,7 +39069,7 @@
    "sos_rank_home": null,
    "open_line_home": -5.5,
    "public_bets_pct_home": 45,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 2.2,
    "last5_margin_home": 16.4,
    "streak_away": 1,
@@ -39069,7 +39085,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings say Cincinnati by about 5.5 at home and the line has dropped to 3.5 at DraftKings, so a small lean to Cincinnati -4.5. The Bearcats have won six straight and should win this one."
+  "note": "Ratings say Cincinnati by about 5.5 at home and the line has dropped to 3.5 at DraftKings, so a small lean to Cincinnati -4.5. The Bearcats have won six straight and should win this one.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-05-CBB-PUR-ISU",
@@ -39088,16 +39105,16 @@
   "spread_pick": "PUR +8.5 (DK)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "ISU -455 / PUR +350",
   "fd_ml": "ISU -345 / PUR +275",
   "kalshi_ml": "ISU 75%",
   "model_ml": "ISU 72%",
   "ml_pick": "ISU",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "PUR 43, ISU 69",
+  "result_context": "Blowout, Line was right: Iowa State rout by 26; the move from 6.5 to 9.5 was right",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -39121,7 +39138,7 @@
    "sos_rank_home": null,
    "open_line_home": -6.5,
    "public_bets_pct_home": 59,
-   "close_line_home": null,
+   "close_line_home": -9.5,
    "last5_margin_away": 9.2,
    "last5_margin_home": 12.8,
    "streak_away": -3,
@@ -39137,7 +39154,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Purdue has lost three straight and the line has jumped from 6.5 to 9.5 at DraftKings, but Torvik still has Iowa State only about 5 better at home, so my number is ISU -6.5. Boilermakers +8.5, Cyclones to win."
+  "note": "Purdue has lost three straight and the line has jumped from 6.5 to 9.5 at DraftKings, but Torvik still has Iowa State only about 5 better at home, so my number is ISU -6.5. Boilermakers +8.5, Cyclones to win.",
+  "clv": -1.0
  },
  {
   "id": "2026-12-05-CBB-GONZ-UCLA",
@@ -39156,16 +39174,16 @@
   "spread_pick": "GONZ +2.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "UCLA -130 / GONZ +110",
   "fd_ml": "UCLA -132 / GONZ +110",
   "kalshi_ml": "UCLA 54%",
   "model_ml": "UCLA 52%",
   "ml_pick": "UCLA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "GONZ 81, UCLA 89",
+  "result_context": "Bad beat, Overtime: Gonzaga was covering at the end of regulation; Fogle missed the go-ahead 2nd FT with 1.2s left, UCLA won OT by 8",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -39189,7 +39207,7 @@
    "sos_rank_home": null,
    "open_line_home": -1.5,
    "public_bets_pct_home": 57,
-   "close_line_home": null,
+   "close_line_home": -1.5,
    "last5_margin_away": 19.0,
    "last5_margin_home": 10.6,
    "streak_away": 1,
@@ -39205,7 +39223,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Torvik has Gonzaga about 2 better on a neutral floor, but the game is in Anaheim, close to home for UCLA, so my number is UCLA -0.5. Gonzaga +2.5 is the side, but Gonzaga has Isiah Harwell questionable with a back injury and Javon Bennett out with a knee injury, so it's just a lean, with UCLA slightly favored to win."
+  "note": "Torvik has Gonzaga about 2 better on a neutral floor, but the game is in Anaheim, close to home for UCLA, so my number is UCLA -0.5. Gonzaga +2.5 is the side, but Gonzaga has Isiah Harwell questionable with a back injury and Javon Bennett out with a knee injury, so it's just a lean, with UCLA slightly favored to win.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-05-CFB-WAKE-MIA",
@@ -39224,16 +39243,16 @@
   "spread_pick": "MIA -2.5 (FD)",
   "spread_side": "home",
   "spread_edge": 0.5,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "MIA -155 / WAKE +130",
   "fd_ml": "MIA -152 / WAKE +128",
   "kalshi_ml": "MIA 58%",
   "model_ml": "MIA 58%",
   "ml_pick": "MIA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "WAKE 34, MIA 31",
+  "result_context": "Close loss: tied 31-31 in Q4, Miami's fake FG on 4th-and-5 failed, Wake's 44-yd FG off the upright won it",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -39257,7 +39276,7 @@
    "sos_rank_home": null,
    "open_line_home": -3.0,
    "public_bets_pct_home": 46,
-   "close_line_home": null,
+   "close_line_home": -2.5,
    "last5_margin_away": 41.6,
    "last5_margin_home": 9.8,
    "streak_away": 9,
@@ -39273,7 +39292,8 @@
    "epa_net_away": 0.321,
    "epa_net_home": 0.261
   },
-  "note": "Miami beat Wake 33-20 in September and FPI has the Canes about 3.5 better on a neutral field, so my number is MIA -3. Getting it under the key number at 2.5 is a small edge: Miami -2.5 and the Canes to win."
+  "note": "Miami beat Wake 33-20 in September and FPI has the Canes about 3.5 better on a neutral field, so my number is MIA -3. Getting it under the key number at 2.5 is a small edge: Miami -2.5 and the Canes to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-CFB-TEX-UGA",
@@ -39292,16 +39312,16 @@
   "spread_pick": "TEX +8.5 (FD)",
   "spread_side": "away",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "UGA -345 / TEX +275",
   "fd_ml": "UGA -345 / TEX +275",
   "kalshi_ml": "UGA 74%",
   "model_ml": "UGA 68%",
   "ml_pick": "UGA",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "TEX 17, UGA 34",
+  "result_context": "Line was right: Georgia pulled away late, won by 17",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -39325,7 +39345,7 @@
    "sos_rank_home": null,
    "open_line_home": -7.5,
    "public_bets_pct_home": 59,
-   "close_line_home": null,
+   "close_line_home": -7.5,
    "last5_margin_away": 19.0,
    "last5_margin_home": 34.4,
    "streak_away": 6,
@@ -39341,7 +39361,8 @@
    "epa_net_away": 0.253,
    "epa_net_home": 0.382
   },
-  "note": "FPI has Georgia about 5 better and the game is in Atlanta, so my number is UGA -6.5. Texas +8.5 at FanDuel gets past the 7, but star pass rusher Colin Simmons is questionable with an ankle injury, so it's a lean; Georgia to win."
+  "note": "FPI has Georgia about 5 better and the game is in Atlanta, so my number is UGA -6.5. Texas +8.5 at FanDuel gets past the 7, but star pass rusher Colin Simmons is questionable with an ankle injury, so it's a lean; Georgia to win.",
+  "clv": 1.0
  },
  {
   "id": "2026-12-05-CFB-UCLA-IND",
@@ -39360,16 +39381,16 @@
   "spread_pick": "UCLA +14.5 (DK)",
   "spread_side": "away",
   "spread_edge": 1.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "IND -650 / UCLA +470",
   "fd_ml": "IND -670 / UCLA +490",
   "kalshi_ml": "IND 84%",
   "model_ml": "IND 83%",
   "ml_pick": "IND",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "UCLA 21, IND 31",
+  "result_context": "UCLA got within 3 with under 6 min left; Indiana's late 43-yd TD made it 10",
   "lessons_applied": "",
   "official": false,
   "features": {
@@ -39393,7 +39414,7 @@
    "sos_rank_home": null,
    "open_line_home": -11.5,
    "public_bets_pct_home": 48,
-   "close_line_home": null,
+   "close_line_home": -14.0,
    "last5_margin_away": 2.4,
    "last5_margin_home": 10.4,
    "streak_away": -2,
@@ -39409,7 +39430,8 @@
    "epa_net_away": 0.206,
    "epa_net_home": 0.297
   },
-  "note": "UCLA has lost its last two, including 45-10 at home to USC, and FPI has Indiana about 11 better before the Indianapolis crowd, so my number is IND -13.5. The line has already climbed from 11.5 to as high as 14.5, so UCLA +14.5 is a small lean; Indiana wins. QB Ty Dieffenbach, hurt in the loss at Michigan, is expected to start for UCLA."
+  "note": "UCLA has lost its last two, including 45-10 at home to USC, and FPI has Indiana about 11 better before the Indianapolis crowd, so my number is IND -13.5. The line has already climbed from 11.5 to as high as 14.5, so UCLA +14.5 is a small lean; Indiana wins. QB Ty Dieffenbach, hurt in the loss at Michigan, is expected to start for UCLA.",
+  "clv": 0.5
  },
  {
   "id": "2026-12-05-NBA-BOS-DET",
@@ -39428,16 +39450,16 @@
   "spread_pick": "DET +5.5 (DK)",
   "spread_side": "home",
   "spread_edge": 2.0,
-  "spread_result": "pending",
+  "spread_result": "L",
   "dk_ml": "BOS -205 / DET +171",
   "fd_ml": "BOS -210 / DET +176",
   "kalshi_ml": "BOS 62%",
   "model_ml": "BOS 61%",
   "ml_pick": "BOS",
   "ml_side": "away",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "W",
+  "final": "BOS 117, DET 103",
+  "result_context": "Injury, Line was right: no Cunningham or Duren; DET led by 8 at half, BOS won the 3rd 38-23 and by 14",
   "lessons_applied": "",
   "official": true,
   "features": {
@@ -39461,7 +39483,7 @@
    "sos_rank_home": null,
    "open_line_home": 1.5,
    "public_bets_pct_home": 45,
-   "close_line_home": null,
+   "close_line_home": 5.5,
    "last5_margin_away": 4.6,
    "last5_margin_home": 9.4,
    "streak_away": 2,
@@ -39477,7 +39499,8 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Cade Cunningham is out again (he's missed the last five) and Jalen Duren is still out, but Detroit went 4-1 in those five games while this line jumped from 1.5 to 5.5. Ratings say about even, minus Cade gets my number to BOS -3.5, so Pistons +5.5, with the healthier Celtics to win."
+  "note": "Cade Cunningham is out again (he's missed the last five) and Jalen Duren is still out, but Detroit went 4-1 in those five games while this line jumped from 1.5 to 5.5. Ratings say about even, minus Cade gets my number to BOS -3.5, so Pistons +5.5, with the healthier Celtics to win.",
+  "clv": 0.0
  },
  {
   "id": "2026-12-05-NBA-MEM-POR",
@@ -39496,16 +39519,16 @@
   "spread_pick": "MEM +4.5 (DK)",
   "spread_side": "away",
   "spread_edge": 0.0,
-  "spread_result": "pending",
+  "spread_result": "W",
   "dk_ml": "POR -170 / MEM +142",
   "fd_ml": "POR -166 / MEM +140",
   "kalshi_ml": "POR 60%",
   "model_ml": "POR 66%",
   "ml_pick": "POR",
   "ml_side": "home",
-  "ml_result": "pending",
-  "final": "",
-  "result_context": "",
+  "ml_result": "L",
+  "final": "MEM 102, POR 88",
+  "result_context": "Injury: Portland without Lillard and Holiday shot 36%; Memphis won outright by 14",
   "lessons_applied": "L022",
   "official": false,
   "features": {
@@ -39529,7 +39552,7 @@
    "sos_rank_home": null,
    "open_line_home": -2.5,
    "public_bets_pct_home": 59,
-   "close_line_home": null,
+   "close_line_home": -3.5,
    "last5_margin_away": 0.2,
    "last5_margin_home": 6.0,
    "streak_away": -3,
@@ -39545,6 +39568,7 @@
    "epa_net_away": null,
    "epa_net_home": null
   },
-  "note": "Ratings have Portland about 5 better at home and Memphis has lost three straight, so my raw number is POR -5 and the Blazers to win. But that's only 1.5 better than FanDuel's -3.5, and L022 says don't lay points with an NBA favorite on an edge under 2, so it flips to Memphis +4.5; Lillard and Jrue Holiday are both out for Portland."
+  "note": "Ratings have Portland about 5 better at home and Memphis has lost three straight, so my raw number is POR -5 and the Blazers to win. But that's only 1.5 better than FanDuel's -3.5, and L022 says don't lay points with an NBA favorite on an edge under 2, so it flips to Memphis +4.5; Lillard and Jrue Holiday are both out for Portland.",
+  "clv": 1.0
  }
 ]
