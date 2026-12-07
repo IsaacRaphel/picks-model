@@ -348,5 +348,15 @@
   "fd_odds": "-106",
   "kalshi_odds": "+117",
   "result": "pending"
+ },
+ {
+  "id": "2026-12-07-potd",
+  "date": "2026-12-07",
+  "kind": "Pick of the day",
+  "pick": "DAL +7",
+  "dk_odds": "-112",
+  "fd_odds": "-105",
+  "kalshi_odds": "-100",
+  "result": "pending"
  }
 ]
