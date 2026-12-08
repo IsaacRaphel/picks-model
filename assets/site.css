@@ -65,3 +65,12 @@ nav{background:rgba(249,249,255,.96)!important;backdrop-filter:none!important}
 .seg button[aria-pressed="true"],.seg button.on{background:#16324a!important;color:#fff!important}
 .pt,.offtag,.pbar,.pfill{border-radius:2px!important}
 .navlinks a.navbtn.on{outline:0!important;text-decoration:underline;text-underline-offset:4px}
+
+/* Formula v1 goal banner */
+.v1goal{border:1px solid var(--text);border-left-width:4px;background:#fff;padding:14px 18px;margin:18px 0 30px;max-width:860px}
+.v1goal .v1top{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:baseline;font-family:var(--monof);font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.v1goal .v1top b{font-weight:600}
+.v1goal .v1cd{color:var(--muted)}
+.v1goal p{margin:8px 0 0;font-size:15px;line-height:1.6;color:#2c3d4f}
+.v1goal a{color:inherit}
+.phaselab{font-family:var(--monof);font-size:12px;letter-spacing:.06em;color:var(--muted);margin-top:14px}

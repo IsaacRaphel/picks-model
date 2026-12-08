@@ -146,8 +146,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <main class="wrap">
 <header>
   <h1>Live Model <span class="beta">Beta</span></h1>
-  <p class="sub">The project is in its data-collection phase: these are baseline forecasts used to build the dataset for the real model, not finished picks. Every game is shown next to DraftKings, FanDuel and Kalshi prices. The picked side is highlighted in green. Results are graded overnight, with notes on what actually happened.</p>
+  <p class="sub">The project is in its data-collection phase for Formula v1: these are baseline forecasts used to build the dataset v1 will be fit on (Dec 31), not finished picks. Every game is shown next to DraftKings, FanDuel and Kalshi prices. The picked side is highlighted in green. Results are graded overnight, with notes on what actually happened.</p>
   <p class="updated" id="updated"></p>
+<div class="v1goal" role="note"><div class="v1top"><b>Current goal: Formula v1</b><span>Build date: Dec 31, 2026</span><span class="v1cd" data-v1cd></span></div><p>Everything on this site right now is building toward one thing: Formula v1. Since November, every game has been logged with the same inputs, compared with the market and graded. On December 31 that data gets fit into one written formula, with its own version for each sport. Then v1 runs on new games without any changes, which is the real test. Until then, the picks and records here are the data-collection phase, not the finished model. <a href="method.html#card">How v1 will be built →</a></p></div>
 </header>
 
 <section class="tiles">
@@ -369,5 +370,6 @@ Promise.all([get('games'),get('picks'),get('reviews'),get('lessons')]).then(([g,
   fetch('data/updated.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(u=>{if(u&&u.at){$('updated').textContent='Data last synced '+new Date(u.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});}}).catch(()=>{});
 });
 </script>
+<script>(function(){var t=Date.UTC(2026,11,31,13,30),d=Math.ceil((t-Date.now())/864e5);document.querySelectorAll('[data-v1cd]').forEach(function(e){e.textContent=d>1?d+' days to go':d===1?'1 day to go':'Built - now testing on new games';});})();</script>
 </body>
 </html>
