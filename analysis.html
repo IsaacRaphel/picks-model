@@ -120,7 +120,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <p class="what">A forecast only matters if it beats something simpler. These are the same graded games, picked by rules anyone could follow: always take the favorite, always the underdog, always the home team, and the public rating system with no adjustments. Everything here is against the spread: "always favorite" means laying the points with the favorite every game, not just picking them to win.</p>
   <div class="chartbox"><canvas id="c-ctrl"></canvas></div>
   <p class="takeaway" id="t-ctrl"></p>
-  <p class="small">Simple strategies are graded on each game's latest posted DraftKings spread; the model is graded on the line it actually picked. "Ratings only" starts once rating data is logged (from Nov 13).</p>
+  <p class="small">Simple strategies are graded at the same market snapshot the model picked against (the line logged when the forecast was made, from Dec 9 on; the latest posted DraftKings spread for older games). The model is graded on the line it actually picked. "Ratings only" starts once rating data is logged (from Nov 13).</p>
 </section>
 
 <section class="card">
@@ -137,7 +137,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <section class="card">
     <div class="eyebrow">Closing line value by day</div>
     <h2 class="head" id="h-clv">Closing line value by day</h2>
-    <p class="what">Did the model's number beat the market's final number? Positive means the line moved toward our pick before tip-off, which is the best early sign of a sharp model.</p>
+    <p class="what">Did the model's number beat the market's final number? Positive means the line moved toward our pick before tip-off, which is the best early sign of a sharp model. Only games that tipped at 6:30pm ET or later count, since that's when the last line check runs; earlier games don't have a true closing line.</p>
     <div class="chartbox" style="height:260px"><canvas id="c-clv"></canvas></div>
     <p class="takeaway" id="t-clv"></p>
   </section>
@@ -235,6 +235,9 @@ const impl=o=>o<0?(-o)/(-o+100):100/(o+100);
 function rec(arr){const w=arr.filter(x=>x==='W').length,l=arr.filter(x=>x==='L').length,p=arr.filter(x=>x==='P').length;return{w,l,p,n:w+l,rate:w+l?w/(w+l):null,s:w+'-'+l+(p?'-'+p:'')};}
 function wilson(w,n,z=1.96){if(!n)return null;const p=w/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return[c-h,c+h];}
 const rng=(w,n)=>{const c=wilson(w,n);return c?Math.round(100*c[0])+'–'+Math.round(100*c[1])+'%':'';};
+// a closing line only counts if the 6:30pm pregame check refreshed it before tip
+function realClose(g){if(g.features&&typeof g.features.close_is_real==='boolean')return g.features.close_is_real;
+  const m=/^(\d{1,2}):(\d{2})\s*(AM|PM)/i.exec(g.tip||'');if(!m)return false;let h=+m[1]%12;if(/pm/i.test(m[3]))h+=12;return h*60+ +m[2]>=18*60+30;}
 function coverResult(margin){return margin>0?'W':margin<0?'L':'P';}
 
 // per-game outcome for a team at a home-perspective line
@@ -242,7 +245,8 @@ function gameInfo(g){
   const f=parseFinal(g.final), sp=parseSpread(g.dk_spread)||parseSpread(g.fd_spread);
   if(!f||!sp)return null;
   let lineHome;
-  if(sp.team===f.home.team)lineHome=sp.line;else if(sp.team===f.away.team)lineHome=-sp.line;else return null;
+  if(g.features&&typeof g.features.mkt_line_home==='number')lineHome=g.features.mkt_line_home;
+  else if(sp.team===f.home.team)lineHome=sp.line;else if(sp.team===f.away.team)lineHome=-sp.line;else return null;
   const homeMargin=f.home.pts-f.away.pts;
   const homeRes=coverResult(homeMargin+lineHome), awayRes=coverResult(-homeMargin-lineHome);
   return{f,lineHome,homeRes,awayRes,favRes:lineHome<0?homeRes:lineHome>0?awayRes:null,dogRes:lineHome<0?awayRes:lineHome>0?homeRes:null};
@@ -280,7 +284,7 @@ fetch('data/games.json',{cache:'no-store'}).then(r=>r.json()).then(G=>{
   const offRows=graded.filter(g=>g.official===true), off=rec(offRows.map(g=>g.spread_result));
   $('k-all').textContent=all.s;$('k-all-s').textContent=all.rate!=null?pct(all.rate)+' · 95% range '+rng(all.w,all.n):'';
   $('k-off').textContent=off.n?off.s:'—';if(off.n)$('k-off-s').textContent=pct(off.rate)+' · 95% range '+rng(off.w,off.n);
-  const clvRows=graded.filter(g=>typeof g.clv==='number');const avgClv=clvRows.length?clvRows.reduce((a,g)=>a+g.clv,0)/clvRows.length:null;
+  const clvRows=graded.filter(g=>typeof g.clv==='number'&&realClose(g));const avgClv=clvRows.length?clvRows.reduce((a,g)=>a+g.clv,0)/clvRows.length:null;
   $('k-clv').textContent=avgClv==null?'—':(avgClv>=0?'+':'')+avgClv.toFixed(2)+' pts';$('k-clv-s').textContent=clvRows.length?clvRows.length+' games measured':'';
   $('k-n').textContent=G.length.toLocaleString();$('k-n-s').textContent=days.length+' days graded';
 
