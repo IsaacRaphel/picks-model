@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Changelog | Isaac Raphel</title>
+<title>Changelog | SAC Model by Isaac Raphel</title>
 <meta name="description" content="Dated record of every change to the forecasting process: new data fields, rule changes and lessons added for testing.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -92,7 +92,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="index.html">Isaac Raphel<span>.</span></a>
+  <a class="brand" href="index.html">SAC Model<span>.</span><small class="byline">by Isaac Raphel</small></a>
   <div class="navlinks">
     <a href="index.html">Overview</a>
     <a href="model.html" class="navbtn">Live model<span class="arr"> →</span></a>
@@ -117,6 +117,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <script>
 // Hand-written entries for process changes. Lesson additions are read from data/lessons.json.
 const CHANGES=[
+ {d:'2026-12-09',t:'data',ti:'Logging what changed and whether it helped',tx:'Every game now saves the market line at the moment of the forecast (with a timestamp), the ratings-only line and our line, plus how much each kind of reason (injuries, rest, travel, form, matchup) moved our number. The analysis page has a new section comparing how far each line landed from the final score.'},
+ {d:'2026-12-09',t:'model',ti:'The project gets a name: SAC Model',tx:'SAC stands for Signals, Adjustments, Calibration, the three parts of the model, and it is also my nickname. Formula v1 is now called SAC v1. Nothing about the data or picks changed.'},
  {d:'2026-11-29',t:'rules',ti:'Formula v1 gets a version for each sport',tx:'NFL, NBA, college football and college basketball each get their own home advantage and their own weights, since home field in the NFL works nothing like home court in college basketball. Sports with fewer games lean on a shared version until they have enough data of their own.'},
  {d:'2026-11-24',t:'rules',ti:'One fixed rating source per league',tx:'NBA ratings now always come from Basketball-Reference\'s adjusted net rating instead of whichever site loaded, so numbers stay comparable from day to day. Pro Football Reference is the backup if ESPN FPI won\'t load for the NFL.'},
  {d:'2026-11-24',t:'data',ti:'College football efficiency logged',tx:'Each team\'s opponent-adjusted net EPA per play from HASHMARK, recorded on college football games for the record only. It doesn\'t change any forecast this season.'},

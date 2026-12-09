@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Methodology | Isaac Raphel</title>
+<title>Methodology | SAC Model by Isaac Raphel</title>
 <meta name="description" content="How the forecasting project works: data sources, stack, forecasting rules, grading and the statistical tests.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -80,7 +80,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </head>
 <body>
 <nav><div class="wrap">
-  <a class="brand" href="index.html">Isaac Raphel<span>.</span></a>
+  <a class="brand" href="index.html">SAC Model<span>.</span><small class="byline">by Isaac Raphel</small></a>
   <div class="navlinks">
     <a href="index.html">Overview</a>
     <a href="model.html" class="navbtn">Live model<span class="arr"> →</span></a>
@@ -94,7 +94,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <header>
     <h1>Methodology</h1>
     <p class="sub">How the project works, what I decided versus what's automated, and the statistical rules everything is held to.</p>
-    <p class="sub"><b>The goal right now is Formula v1.</b> Everything logged from Nov 2 through Dec 30 (prices, ratings, rest, injuries, form and the other inputs in <a href="#features">What's logged</a>) is the training data. On Dec 31 it gets fit into one written formula with its own version for each sport, then tested on new games without changes. The current picks are the baseline that v1 has to beat.</p>
+    <p class="sub"><b>The goal right now is SAC v1.</b> Everything logged from Nov 2 through Dec 30 (prices, ratings, rest, injuries, form and the other inputs in <a href="#features">What's logged</a>) is the training data. On Dec 31 it gets fit into one written formula with its own version for each sport, then tested on new games without changes. The current picks are the baseline that v1 has to beat.</p>
     <div class="toc2">
       <a href="#design">What I designed</a><a href="#stack">Stack and data</a><a href="#pipeline">Daily pipeline</a><a href="#features">What's logged</a><a href="#forecast">How forecasts are made</a><a href="#grading">How it's graded</a><a href="#stats">Statistical rules</a><a href="#card">Model card</a><a href="#data">Download the data</a><a href="#limits">Limitations</a>
     </div>
@@ -161,13 +161,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <li>and an average <b>closing line value of zero or better</b>, so a lesson that wins while getting worse numbers than the market doesn't count.</li>
   </ul>
   <p>A lesson is dropped once it has 50+ picks and is below 50%, or 100+ picks without passing. Dropped lessons stay on file so the same idea isn't relearned. Early on, almost nothing should pass; that's the expected result, not a failure.</p>
-  <p><b>Out-of-sample testing.</b> Formula v1 is built from the first phase of data and then run on new games without changes, so it can't be tuned to fit the results it's judged on.</p>
+  <p><b>Out-of-sample testing.</b> SAC v1 is built from the first phase of data and then run on new games without changes, so it can't be tuned to fit the results it's judged on.</p>
 
   <h2 id="card">Model card</h2>
-  <p>A model card is a one-page summary of what a model is, what it's for and where it falls short. This one covers the current daily process, before Formula v1.</p>
+  <p>A model card is a one-page summary of what a model is, what it's for and where it falls short. This one covers the current daily process, before SAC v1.</p>
   <table>
     <tr><td>What it is</td><td>A written forecasting process run every morning by scheduled AI agents: start from a public rating system's line, adjust for game context, and pick a side on the spread and moneyline. There are no fitted coefficients yet.</td></tr>
-    <tr><td>Version</td><td>Phase 1, data collection. Formula v1, the first fitted model, is scheduled for December 31, 2026 (trained through Dec 23, checked on Dec 24-30, then run unchanged on new games).</td></tr>
+    <tr><td>Version</td><td>Phase 1, data collection. SAC v1, the first fitted model, is scheduled for December 31, 2026 (trained through Dec 23, checked on Dec 24-30, then run unchanged on new games).</td></tr>
     <tr><td>Intended use</td><td>Research and teaching: measuring how close a disciplined process gets to market prices, and where markets are weakest. Not betting advice.</td></tr>
     <tr><td>Inputs</td><td>Market lines at three books, public betting splits, team ratings and the structured game context listed above.</td></tr>
     <tr><td>Outputs</td><td>A forecast spread, a pick on the spread and moneyline, a win probability for the moneyline side, an official-play flag and a short written reason.</td></tr>

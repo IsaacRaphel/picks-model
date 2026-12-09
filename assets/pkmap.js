@@ -2,10 +2,10 @@
    pkMap(root, games, lessons, v1)
    Scene (world units, y up), read left to right:
      01 inputs      - one bar per input per sport (height = share of that sport's games where the input is logged,
-                      or the input's weight in Formula v1 once it exists)
+                      or the input's weight in SAC v1 once it exists)
      02 model line  - one node per sport
      03 results     - running win rate against the spread over time per sport, with its 95% range, against a 52.4% break-even plane
-     04 Formula v1  - one version per sport plus the shared (pooled) version
+     04 SAC v1  - one version per sport plus the shared (pooled) version
      back row       - lessons being tested (height = progress to the 50 picks a lesson needs) */
 window.pkMap = function (root, games, lessons, v1) {
   'use strict';
@@ -19,7 +19,7 @@ window.pkMap = function (root, games, lessons, v1) {
   ];
   const INP = [
     ['rating', 'Rating line', ['rating_line'], 'The spread public rating systems imply on their own. Every forecast starts here.'],
-    ['home', 'Home edge', ['home_edge'], 'Points of home advantage used for the game. Zero at a neutral site. Each sport gets its own value in Formula v1.'],
+    ['home', 'Home edge', ['home_edge'], 'Points of home advantage used for the game. Zero at a neutral site. Each sport gets its own value in SAC v1.'],
     ['open', 'Opening line', ['open_line_home'], 'Where the spread opened, from the home team’s view.'],
     ['close', 'Closing line', ['close_line_home'], 'Where the spread closed. Used to measure closing line value.'],
     ['mkt', 'Market consensus', ['mkt_prob_home'], 'DraftKings, FanDuel and Kalshi moneylines with the bookmaker margin removed. Added Nov 23.'],
@@ -41,7 +41,7 @@ window.pkMap = function (root, games, lessons, v1) {
   const JX = 0, JY = 70;                                            // 02 model line
   const PX0 = 70, PX1 = 540, PH = 210, PLO = 0.30, PHI = 0.70;      // 03 results
   const LZ = -262, WALLZ = -305, FRONTZ = 238;                      // lessons row, back wall, front edge
-  const V1Y = 330, V1PY = 430;                                      // 04 Formula v1
+  const V1Y = 330, V1PY = 430;                                      // 04 SAC v1
   const GX0 = -640, GX1 = 580, GZ0 = -305, GZ1 = 260;               // floor grid
   const HOME = { cx: -40, cy: 120, cz: 0 };
 
@@ -64,7 +64,7 @@ window.pkMap = function (root, games, lessons, v1) {
   const tx = (d) => PX0 + (days.length > 1 ? dayIx[d] / (days.length - 1) : 0.5) * (PX1 - PX0);
   const py = (p) => clamp((p - PLO) / (PHI - PLO), 0, 1) * PH;
 
-  // ---------- Formula v1 (optional) ----------
+  // ---------- SAC v1 (optional) ----------
   const V1 = v1 && typeof v1 === 'object' ? v1 : null;
   function coefFor(list, inp) {
     let best = null;
@@ -123,7 +123,7 @@ window.pkMap = function (root, games, lessons, v1) {
   const mkBtn = (t, cls) => { const b = el('button', 'pkm-btn' + (cls ? ' ' + cls : ''), t); b.type = 'button'; return b; };
   const stageEl = el('div', 'pkm-stage'); const cv = document.createElement('canvas'); stageEl.append(cv);
   const hudTL = el('div', 'pkm-tl');
-  const ttl = el('div', 'pkm-title', 'PICKS MODEL · ARCHITECTURE'); const sub = el('div', 'pkm-sub'); const cap = el('div', 'pkm-cap');
+  const ttl = el('div', 'pkm-title', 'SAC MODEL · ARCHITECTURE'); const sub = el('div', 'pkm-sub'); const cap = el('div', 'pkm-cap');
   const chips = el('div', 'pkm-chips');
   const chipEls = [[null, 'ALL']].concat(SPORTS.map((s) => [s.id, s.id])).map(([id, t]) => { const b = mkBtn(t); b.onclick = () => focusSport(id); chips.append(b); b._id = id; return b; });
   hudTL.append(ttl, sub, chips, cap);
@@ -142,7 +142,7 @@ window.pkMap = function (root, games, lessons, v1) {
   bar.append(presets, metricRow, timeRow);
   const strip = el('div', 'pkm-strip');
   const key = el('div', 'pkm-key');
-  [['bar', 'Bars: share of each sport’s games where the input is logged (or its Formula v1 weight)'], ['line', 'Line: running win rate against the spread, from 10 games on (pick a sport or hover a line to see its 95% range)'], ['plane', 'Flat plane: 52.4% break-even'], ['les', 'Back row: lessons, by progress toward the 50 picks they need'], ['v1', 'Diamonds up top: Formula v1, one per sport plus a shared version (dashed until built Dec 31)']]
+  [['bar', 'Bars: share of each sport’s games where the input is logged (or its SAC v1 weight)'], ['line', 'Line: running win rate against the spread, from 10 games on (pick a sport or hover a line to see its 95% range)'], ['plane', 'Flat plane: 52.4% break-even'], ['les', 'Back row: lessons, by progress toward the 50 picks they need'], ['v1', 'Diamonds up top: SAC v1, one per sport plus a shared version (dashed until built Dec 31)']]
     .forEach(([k, t]) => { const s = el('span'); s.append(el('i', 'k-' + k), t); key.append(s); });
   root.append(stageEl, bar, strip, key);
   const ctx = cv.getContext('2d');
@@ -233,7 +233,7 @@ window.pkMap = function (root, games, lessons, v1) {
     seg([wl[0], 0, WALLZ], [wl[0], HMAX, WALLZ], C.ink, 0.3);
     [[[wl[0], 0, WALLZ], [wl[0], HMAX, WALLZ]], [[wl[0], 0, WALLZ], [wl[1], 0, WALLZ]]].forEach(([a, b]) => { const p = P(a[0], a[1], a[2]), q = P(b[0], b[1], b[2]); picks.push({ kind: 'step', o: 1, shape: 'seg', x1: p[0], y1: p[1], x2: q[0], y2: q[1], r: 4, pri: 3 }); });
     txt('01  INPUTS', wl[0], HMAX + 30, WALLZ, { a: 0.95, size: sm ? 11 : 13, w: 600 }); hitLabel('step', 1);
-    if (!sm) txt(metric === 'w' && S.v1Live ? 'FORMULA V1 WEIGHT, RELATIVE' : 'SHARE OF GAMES LOGGED', wl[0], HMAX + 14, WALLZ, { a: 0.55, size: 10 }); if (!sm) hitLabel('step', 1);
+    if (!sm) txt(metric === 'w' && S.v1Live ? 'SAC V1 WEIGHT, RELATIVE' : 'SHARE OF GAMES LOGGED', wl[0], HMAX + 14, WALLZ, { a: 0.55, size: 10 }); if (!sm) hitLabel('step', 1);
     // 03 wall
     for (let p = PLO; p <= PHI + 1e-6; p += 0.05) { const y = py(p), maj = Math.abs(p * 10 - Math.round(p * 10)) < 1e-6; seg([PX0, y, WALLZ], [PX1, y, WALLZ], C.ink, maj ? 0.1 : 0.045); if (maj && (!sm || Math.round(p * 100) % 20 === 10)) { txt(Math.round(p * 100) + '%', PX0, y, WALLZ, { align: 'right', dx: -6, a: 0.55, size: 10 }); hitLabel('step', 3); } }
     seg([PX0, 0, WALLZ], [PX0, PH, WALLZ], C.ink, 0.3);
@@ -311,12 +311,12 @@ window.pkMap = function (root, games, lessons, v1) {
       }
     });
     if (!sm) { txt('02  MODEL LINE', JX, JY + 26, sportF ? SPORTS.find((x) => x.id === sportF).z : SPORTS[0].z, { align: 'center', a: 0.95, size: 13, w: 600 }); hitLabel('step', 2); }
-    // 04 Formula v1
+    // 04 SAC v1
     const live = S.v1Live, dash = live ? null : [4, 4];
     SPORTS.forEach((s) => { const A = laneA(s); seg([JX, JY, s.z], [JX, V1Y, s.z], C.acc, (live ? 0.7 : 0.4) * A, 1, dash); seg([JX, V1Y, s.z], [JX, V1PY, 0], C.acc, (live ? 0.6 : 0.35) * A, 1, dash); const d = diamond(JX, V1Y, s.z, 5, C.acc, (live ? 0.95 : 0.85) * A, !live); { const a = P(JX, JY, s.z), b = P(JX, V1PY, 0); picks.push({ kind: 'v1', o: s, shape: 'seg', x1: a[0], y1: a[1], x2: d[0], y2: d[1], r: 5, pri: 1 }); picks.push({ kind: 'v1', o: s, shape: 'seg', x1: d[0], y1: d[1], x2: b[0], y2: b[1], r: 5, pri: 1 }); } if (!sm) { txt('V1 · ' + s.id, JX, V1Y, s.z, { align: 'right', dx: -(d[2] + 6), a: 0.85 * A, size: 10, c: C.acc }); hitLabel('v1', s); } picks.push({ kind: 'v1', o: s, x: d[0], y: d[1], r: d[2] + 7 }); });
     const pulse = live || reduce ? 1 : 1 + 0.1 * Math.sin(t * 2.2);
     const dv = diamond(JX, V1PY, 0, 8 * pulse, C.acc, 1, !live);
-    txt('04  FORMULA V1', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: -7, a: 1, size: sm ? 11 : 13, w: 600, c: C.acc }); hitLabel('v1p', 'v1');
+    txt('04  SAC V1', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: -7, a: 1, size: sm ? 11 : 13, w: 600, c: C.acc }); hitLabel('v1p', 'v1');
     if (!sm) txt(live ? 'LIVE · BUILT ' + fmtD(V1.built || asof).toUpperCase() : 'SHARED VERSION · BUILDS DEC 31', JX, V1PY, 0, { align: 'right', dx: -(dv[2] + 10), dy: 9, a: 0.65, size: 10 }); if (!sm) hitLabel('v1p', 'v1');
     picks.push({ kind: 'v1p', o: 'v1', x: dv[0], y: dv[1], r: dv[2] + 9 });
     const h = sel || hover;
@@ -342,7 +342,7 @@ window.pkMap = function (root, games, lessons, v1) {
       cell('OFFICIAL PLAYS', S.ow + '–' + S.ol),
       cell('AVG CLV', S.clvAvg == null ? '—' : (S.clvAvg >= 0 ? '+' : '') + S.clvAvg.toFixed(2) + ' PTS'),
       cell('LESSONS', lesBars.filter((b) => b.show).length + ' · ' + lesBars.filter((b) => b.show && b.status === 'Keep').length + ' KEPT'));
-    const c = cell('FORMULA V1', S.v1Live ? 'LIVE' : tminus()); tmEl = c.lastChild; strip.append(c);
+    const c = cell('SAC V1', S.v1Live ? 'LIVE' : tminus()); tmEl = c.lastChild; strip.append(c);
   }
   const ticker = setInterval(() => { if (!root.isConnected || root._pkTok !== tok) { clearInterval(ticker); return; } if (tmEl && !S.v1Live) tmEl.textContent = tminus(); }, 1000);
   function rr(k, v) { const p = el('div', 'pkm-rr'); p.append(el('span', null, k), el('b', null, v)); return p; }
@@ -368,7 +368,7 @@ window.pkMap = function (root, games, lessons, v1) {
     } else if (h.kind === 'step' || h.kind === 'time') {
       const n = h.kind === 'time' ? 3 : o;
       const T = {
-        1: ['01 \u00B7 INPUTS', 'What the model is fed', 'Each bar is one input for one sport. The taller the bar, the bigger the share of that sport\u2019s games where the input has been logged. 100% means it\u2019s logged on every game. An X means the input doesn\u2019t apply to that sport, like weather in basketball. Once Formula v1 is built, the bars can switch to show how much weight each input gets.'],
+        1: ['01 \u00B7 INPUTS', 'What the model is fed', 'Each bar is one input for one sport. The taller the bar, the bigger the share of that sport\u2019s games where the input has been logged. 100% means it\u2019s logged on every game. An X means the input doesn\u2019t apply to that sport, like weather in basketball. Once SAC v1 is built, the bars can switch to show how much weight each input gets.'],
         2: ['02 \u00B7 MODEL LINE', 'Where the inputs come together', 'Each diamond is one sport\u2019s model line: the spread the model thinks is fair, starting from the rating line and adjusted for game context. The thin lines show every input feeding into it. Each sport is modeled on its own.'],
         3: ['03 \u00B7 RESULTS', 'How the picks are doing', 'Each line is one sport\u2019s running win rate against the spread, starting once it has 10 decided games. Left to right is time, from the first day of data to today. The flat plane is the 52.4% break-even. A line above it is winning often enough to beat the bookmaker\u2019s cut; below it is not. Pick a sport or hover a line to see its 95% range.']
       }[n];
@@ -376,7 +376,7 @@ window.pkMap = function (root, games, lessons, v1) {
       if (n === 1) readout.append(rr('INPUTS TRACKED', String(INP.length)), rr('GAMES WITH INPUTS', String(SPORTS.reduce((a, x) => a + S.sport[x.id].F.length, 0))));
       if (n === 3) readout.append(rr('DATES', fmtD(days[0]).toUpperCase() + ' \u2013 ' + fmtD(asof).toUpperCase()), rr('GRADED GAMES', String(S.gr.length)));
     } else if (h.kind === 'axes') {
-      readout.append(el('div', 'pkm-rh', 'ORIENTATION'), el('div', 'pkm-rt', 'Which way is which'), el('p', null, 'X runs left to right through the steps: inputs, model line, results. Y is height: bar height, win rate, and Formula v1 on top. Z runs front to back across the four sports, with lessons in the back row. Drag or swipe to turn it; the little axes turn with it.'));
+      readout.append(el('div', 'pkm-rh', 'ORIENTATION'), el('div', 'pkm-rt', 'Which way is which'), el('p', null, 'X runs left to right through the steps: inputs, model line, results. Y is height: bar height, win rate, and SAC v1 on top. Z runs front to back across the four sports, with lessons in the back row. Drag or swipe to turn it; the little axes turn with it.'));
     } else if (h.kind === 'be') {
       readout.append(el('div', 'pkm-rh', 'BREAK-EVEN PLANE'), el('div', 'pkm-rt', '52.4% win rate'), el('p', null, 'A standard bet risks $110 to win $100, so you have to win 110 out of 210 bets, or 52.4%, just to break even. Lines above this plane are beating that mark; lines below are not. A line has to stay above it over hundreds of games before it means anything.'));
       SPORTS.forEach((x) => { const st = S.sport[x.id], k = st.w + st.l; readout.append(rr(x.id, k ? pct(st.w / k) + (st.w / k >= BE ? ' \u00B7 ABOVE' : ' \u00B7 BELOW') : '\u2014')); });
@@ -389,7 +389,7 @@ window.pkMap = function (root, games, lessons, v1) {
       readout.append(el('div', 'pkm-rh', 'LESSONS'), el('div', 'pkm-rt', 'Ideas being tested'), rr('TESTING', String(sh.length - kept - drop)), rr('KEPT', String(kept)), rr('DROPPED', String(drop)), el('p', null, 'Each thin bar is one lesson: a rule the model is testing, like being careful with big favorites. Its height shows progress toward the 50 picks it needs before it can be judged. Green means it passed the tests and was kept; red means it was dropped. Click a bar for the details.'));
     } else if (h.kind === 'v1' || h.kind === 'v1p') {
       const sp = h.kind === 'v1' ? o : null;
-      readout.append(el('div', 'pkm-rh', 'FORMULA V1' + (sp ? ' · ' + sp.id : '')), el('div', 'pkm-rt', sp ? sp.name + ' version' : 'Shared version'));
+      readout.append(el('div', 'pkm-rh', 'SAC V1' + (sp ? ' · ' + sp.id : '')), el('div', 'pkm-rt', sp ? sp.name + ' version' : 'Shared version'));
       if (S.v1Live) {
         const lg = sp && V1.leagues ? V1.leagues[sp.id] : null, list = lg && lg.inputs ? lg.inputs : V1.inputs || [];
         if (lg && lg.home_edge != null) readout.append(rr('HOME EDGE', (+lg.home_edge >= 0 ? '+' : '') + (+lg.home_edge).toFixed(2) + ' PTS'));
@@ -403,14 +403,14 @@ window.pkMap = function (root, games, lessons, v1) {
     if (sportF) {
       const s = SPORTS.find((x) => x.id === sportF), st = S.sport[sportF], k = st.w + st.l;
       cap.textContent = s.name + ': ' + st.n + ' games. Bars show how much of each input is logged for ' + s.id + ' games. The line shows ' + s.id + '’s running win rate against the spread' + (k ? ' (' + pct(st.w / k) + ' over ' + k + ' decided games)' : '') + '.';
-    } else cap.textContent = 'Read it left to right: 01 the inputs logged for each sport, 02 each sport’s model line, 03 results against the spread, 04 Formula v1 on Dec 31.';
+    } else cap.textContent = 'Read it left to right: 01 the inputs logged for each sport, 02 each sport’s model line, 03 results against the spread, 04 SAC v1 on Dec 31.';
     hint.textContent = small() ? 'Tap anything for details · drag sideways to rotate' : 'Hover anything for details · swipe or drag to rotate and tilt · pinch to zoom';
   }
   function refresh() {
     compute();
-    sub.textContent = (S.v1Live ? 'PHASE 2 · FORMULA V1 LIVE' : 'PHASE 1 · DATA COLLECTION') + ' · ' + (asof === days[days.length - 1] ? 'DATA THROUGH ' : 'REPLAY · AS OF ') + fmtD(asof).toUpperCase();
+    sub.textContent = (S.v1Live ? 'PHASE 2 · SAC V1 LIVE' : 'PHASE 1 · DATA COLLECTION') + ' · ' + (asof === days[days.length - 1] ? 'DATA THROUGH ' : 'REPLAY · AS OF ') + fmtD(asof).toUpperCase();
     dLab.textContent = fmtD(asof).toUpperCase();
-    mW.disabled = !S.v1Live; mW.title = S.v1Live ? '' : 'Available once Formula v1 is built';
+    mW.disabled = !S.v1Live; mW.title = S.v1Live ? '' : 'Available once SAC v1 is built';
     renderStrip(); renderRead(); renderCap();
   }
 

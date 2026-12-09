@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Isaac Raphel | Sports Forecasting Model (Beta)</title>
+<title>SAC Model | Sports Forecasting by Isaac Raphel (Beta)</title>
 <meta name="description" content="An economics project testing how efficiently sports markets price games, using daily data collection, a prediction model and a self-correcting feedback loop.">
 <meta property="og:title" content="Can a disciplined model find where markets misprice outcomes?">
 <meta property="og:description" content="Isaac Raphel's daily sports forecasting model: predictions benchmarked against DraftKings, FanDuel and Kalshi, graded overnight, with a self-correcting lessons system.">
@@ -195,7 +195,7 @@ header.hero{padding:44px 0 56px!important}
 <body>
 
 <nav><div class="wrap">
-  <a class="brand" href="index.html">Isaac Raphel<span>.</span></a>
+  <a class="brand" href="index.html">SAC Model<span>.</span><small class="byline">by Isaac Raphel</small></a>
   <div class="navlinks">
     <a href="index.html" class="on" aria-current="page">Overview</a>
     <a href="model.html" class="navbtn">Live model<span class="arr"> →</span></a>
@@ -207,8 +207,9 @@ header.hero{padding:44px 0 56px!important}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="dateline"><span>Research project</span><span>Phase 1: data collection for Formula v1</span><span id="dl-upd">Updated daily</span><span class="beta">Beta</span></div>
-  <div class="v1goal" role="note"><div class="v1top"><b>Current goal: Formula v1</b><span>Build date: Dec 31, 2026</span><span class="v1cd" data-v1cd></span></div><p>Everything on this site right now is building toward one thing: Formula v1. Since November, every game has been logged with the same inputs, compared with the market and graded. On December 31 that data gets fit into one written formula, with its own version for each sport. Then v1 runs on new games without any changes, which is the real test. Until then, the picks and records here are the data-collection phase, not the finished model. <a href="#plan">How v1 will be built →</a></p></div>
+  <div class="dateline"><span>Research project</span><span>Phase 1: data collection for SAC v1</span><span id="dl-upd">Updated daily</span><span class="beta">Beta</span></div>
+  <div class="sacname sactop">SAC Model<span>Signals · Adjustments · Calibration</span></div>
+  <div class="v1goal" role="note"><div class="v1top"><b>Current goal: SAC v1</b><span>Build date: Dec 31, 2026</span><span class="v1cd" data-v1cd></span></div><p>Everything on this site right now is building toward one thing: SAC v1. Since November, every game has been logged with the same inputs, compared with the market and graded. On December 31 that data gets fit into one written formula, with its own version for each sport. Then v1 runs on new games without any changes, which is the real test. Until then, the picks and records here are the data-collection phase, not the finished model. <a href="#plan">How v1 will be built →</a></p></div>
   <div class="herogrid">
     <div class="herotext">
       <h1>Can a disciplined model find where markets misprice outcomes?</h1>
@@ -232,7 +233,7 @@ header.hero{padding:44px 0 56px!important}
     <div class="stat"><div class="n" id="st-lessons">—</div><div class="l">Hypotheses being tested</div></div>
     <div class="stat"><div class="n">3</div><div class="l">Sportsbooks compared</div></div>
   </div>
-  <div class="phaselab">Data-collection phase (Nov 2 – Dec 30): these numbers are the baseline forecasts, not Formula v1.</div>
+  <div class="phaselab">Data-collection phase (Nov 2 – Dec 30): these numbers are the baseline forecasts, not SAC v1.</div>
   <div class="asof" id="st-asof"></div>
 </div></header>
 
@@ -252,6 +253,7 @@ header.hero{padding:44px 0 56px!important}
     <div><span>Graduating</span><span>May 2028</span></div>
     <div><span>Focus</span><span>Markets, forecasting, data</span></div>
     <div><span>Project started</span><span>November 2026</span></div>
+    <div><span>Name</span><span>SAC = Signals, Adjustments, Calibration (also my nickname)</span></div>
   </div>
 </div></section>
 
@@ -301,7 +303,7 @@ header.hero{padding:44px 0 56px!important}
   <div class="timeline">
     <div class="tl" data-start="2026-10-25" data-end="2026-11-02"><div class="when"></div><h3>Build the data pipeline</h3><p>Daily data collection, forecasts across four leagues, automatic grading, and a live dashboard.</p></div>
     <div class="tl" data-start="2026-11-02" data-end="2026-12-31"><div class="when"></div><h3>Phase 1: collect data and test hypotheses</h3><p>Log hundreds of graded games with baseline forecasts and structured features while the lessons system adds and tests hypotheses. The goal of this phase is a clean dataset, not a winning record.</p></div>
-    <div class="tl" data-start="2026-12-31" data-end="2027-01-01"><div class="when"></div><h3>Phase 2: formula v1 (target: December 31)</h3><p>Fit a simple model on the logged features and combine it with any lessons that passed the statistical tests into one written formula, with the evidence behind each piece.</p></div>
+    <div class="tl" data-start="2026-12-31" data-end="2027-01-01"><div class="when"></div><h3>Phase 2: SAC v1 (target: December 31)</h3><p>Fit a simple model on the logged features and combine it with any lessons that passed the statistical tests into one written formula, with the evidence behind each piece.</p></div>
     <div class="tl" data-start="2027-01-01" data-end="2027-02-01"><div class="when"></div><h3>Phase 3: out-of-sample test</h3><p>Run v1 on new games without changing it, judged on official plays, closing line value and calibration against the simple-strategy controls.</p></div>
     <div class="tl" data-start="2027-02-01" data-end="2099-01-01"><div class="when"></div><h3>Phase 4: revise or scale</h3><p>If v1 holds up, keep it and widen the test. If not, write up why, revise and test v2.</p></div>
   </div>
