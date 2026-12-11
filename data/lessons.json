@@ -6,15 +6,15 @@
   "league": "NBA",
   "situation": "Big favorite, star injury",
   "status": "Testing",
-  "picks": 19,
-  "wins": 12,
+  "picks": 20,
+  "wins": 13,
   "losses": 7,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 7,
-  "without_losses": 11,
+  "without_losses": 12,
   "without_pushes": 0,
-  "evidence": "From Nov 2 review: DAL -9.5 lost outright to SAC with Kyrie sitting. Dec 10 recount: 12-7 (63%), 95% range 41-81%, p=0.24, with lesson 12-7 vs without 7-11, avg CLV +0.3 on 14, 19/50 picks needed."
+  "evidence": "From Nov 2 review: DAL -9.5 lost outright to SAC with Kyrie sitting. Dec 11 recount: 13-7 (65%), 95% range 43-82%, p=0.18, with lesson 13-7 vs without 7-12, avg CLV +0.3 on 15, 20/50 picks needed. Dec 10: SAC +9.5 W."
  },
  {
   "id": "L002",
@@ -27,11 +27,11 @@
   "wins": 0,
   "losses": 4,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 1,
   "without_losses": 3,
   "without_pushes": 0,
-  "evidence": "From Nov 2 review: neutral-site ranked games went 2-3 ATS (MIA, OSU, ISU lost). Often left untagged on official neutral-site majors, so it isn't getting tested where it matters. Dec 10 recount: 0-4 (0%), 95% range 0-49%, p=1.00, with lesson 0-4 vs without 1-3, avg CLV -1.0 on 1, 4/50 picks needed."
+  "evidence": "From Nov 2 review: neutral-site ranked games went 2-3 ATS (MIA, OSU, ISU lost). Often left untagged on official neutral-site majors, so it isn't getting tested where it matters. Dec 11 recount: 0-4 (0%), 95% range 0-49%, p=1.00, with lesson 0-4 vs without 1-3, avg CLV -1.0 on 1, 4/50 picks needed."
  },
  {
   "id": "L004",
@@ -44,11 +44,11 @@
   "wins": 19,
   "losses": 21,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 19,
   "without_losses": 20,
   "without_pushes": 0,
-  "evidence": "Nov 2-3: 25+ dogs went 4-4 with two backdoor wins while laying 23.5+ went 7-3. Re-opened under stricter rules (Nov 13) after being Keep under the old 15-pick rule. Dec 10 recount: 19-21 (48%), 95% range 33-63%, p=0.78, with lesson 19-21 vs without 19-20, avg CLV +0.5 on 25, 40/50 picks needed. Dec 8: 2-0 (BCU +33.5 W, MVSU +43.5 W)."
+  "evidence": "Nov 2-3: 25+ dogs went 4-4 with two backdoor wins while laying 23.5+ went 7-3. Re-opened under stricter rules (Nov 13) after being Keep under the old 15-pick rule. Dec 11 recount: 19-21 (48%), 95% range 33-63%, p=0.78, with lesson 19-21 vs without 19-20, avg CLV +0.5 on 25, 40/50 picks needed."
  },
  {
   "id": "L005",
@@ -61,11 +61,11 @@
   "wins": 1,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 2,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From Nov 4 review: MEM -6.5 (1.5-pt edge) lost outright to an IND team missing four rotation players. Dec 10 recount: 1-1 (50%), 95% range 9-91%, p=0.77, with lesson 1-1 vs without 2-0, avg CLV +2.0 on 1, 2/50 picks needed."
+  "evidence": "From Nov 4 review: MEM -6.5 (1.5-pt edge) lost outright to an IND team missing four rotation players. Dec 11 recount: 1-1 (50%), 95% range 9-91%, p=0.77, with lesson 1-1 vs without 2-0, avg CLV +2.0 on 1, 2/50 picks needed."
  },
  {
   "id": "L006",
@@ -78,11 +78,11 @@
   "wins": 6,
   "losses": 7,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 6,
   "without_losses": 7,
   "without_pushes": 0,
-  "evidence": "From Nov 5 review: BAL +10.5 (rookie QB, 1-pt edge) lost by 23 and ORL +1.5 (no Banchero/Suggs) lost by 13. Mirror of L005. Dec 10 recount: 6-7 (46%), 95% range 23-71%, p=0.77, with lesson 6-7 vs without 6-7, avg CLV -0.7 on 6, 13/50 picks needed."
+  "evidence": "From Nov 5 review: BAL +10.5 (rookie QB, 1-pt edge) lost by 23 and ORL +1.5 (no Banchero/Suggs) lost by 13. Mirror of L005. Dec 11 recount: 6-7 (46%), 95% range 23-71%, p=0.77, with lesson 6-7 vs without 6-7, avg CLV -0.7 on 6, 13/50 picks needed."
  },
  {
   "id": "L007",
@@ -95,11 +95,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 1,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Nov 6: dogs picked mainly off line drops or money splits went 1-5 ATS. Dec 10 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 1-0, 1/50 picks needed."
+  "evidence": "Nov 6: dogs picked mainly off line drops or money splits went 1-5 ATS. Dec 11 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 1-0, 1/50 picks needed."
  },
  {
   "id": "L008",
@@ -112,11 +112,11 @@
   "wins": 25,
   "losses": 26,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 26,
   "without_losses": 25,
   "without_pushes": 0,
-  "evidence": "Nov 7 review: split picks went 21-27 ATS across Nov 2-7. Re-opened under stricter rules (Nov 13); Testing -> Dropped Nov 19 (under 50% at 51 picks). Dec 10 recount: 25-26 (49%), 95% range 36-62%, p=0.73, with lesson 25-26 vs without 26-25, avg CLV +0.0 on 28, doesn't pass BH, stays Dropped."
+  "evidence": "Nov 7 review: split picks went 21-27 ATS across Nov 2-7. Re-opened under stricter rules (Nov 13); Testing -> Dropped Nov 19 (under 50% at 51 picks). Dec 11 recount: 25-26 (49%), 95% range 36-62%, p=0.73, with lesson 25-26 vs without 26-25, avg CLV +0.0 on 28, doesn't pass BH, stays Dropped."
  },
  {
   "id": "L009",
@@ -129,11 +129,11 @@
   "wins": 1,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 1,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Nov 2-8: NBA injury/spot fades went about 3-6 ATS on 1-2 pt edges, and all five POTD losses were NBA spot plays. Dec 10 recount: 1-1 (50%), 95% range 9-91%, p=0.77, with lesson 1-1 vs without 1-1, avg CLV -0.5 on 2, 2/50 picks needed. POTD ban part: the Dec 8 POTD (ATL +5.5) backed the team with the injury rather than fading it, so the ban didn't apply."
+  "evidence": "Nov 2-8: NBA injury/spot fades went about 3-6 ATS on 1-2 pt edges, and all five POTD losses were NBA spot plays. Dec 11 recount: 1-1 (50%), 95% range 9-91%, p=0.77, with lesson 1-1 vs without 1-1, avg CLV -0.5 on 2, 2/50 picks needed. POTD ban part: the Dec 10 POTD (HOU -9.5) was not an injury or spot fade."
  },
  {
   "id": "L010",
@@ -142,15 +142,15 @@
   "league": "All",
   "situation": "Big model edge",
   "status": "Testing",
-  "picks": 42,
-  "wins": 17,
-  "losses": 25,
+  "picks": 45,
+  "wins": 19,
+  "losses": 26,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
-  "without_wins": 19,
-  "without_losses": 23,
+  "last_reviewed": "2026-12-11",
+  "without_wins": 21,
+  "without_losses": 24,
   "without_pushes": 0,
-  "evidence": "Nov 2-8 board by edge size: under 1 pt 61%, 1-2 pts 59%, 2-3 pts 53%, 3+ pts 50%; bigger disagreements with the market lost more often. Dec 10 recount: 17-25 (40%), 95% range 27-56%, p=0.96, with lesson 17-25 vs without 19-23, avg CLV +0.1 on 35, 42/50 picks needed."
+  "evidence": "Nov 2-8 board by edge size: under 1 pt 61%, 1-2 pts 59%, 2-3 pts 53%, 3+ pts 50%; bigger disagreements with the market lost more often. Dec 11 recount: 19-26 (42%), 95% range 29-57%, p=0.94, with lesson 19-26 vs without 21-24, avg CLV +0.1 on 38, 45/50 picks needed. Dec 10: DET +4.5 W, PHX +3.5 L, GSW +1.5 W."
  },
  {
   "id": "L011",
@@ -163,11 +163,11 @@
   "wins": 25,
   "losses": 29,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
-  "without_wins": 28,
+  "last_reviewed": "2026-12-11",
+  "without_wins": 29,
   "without_losses": 25,
   "without_pushes": 0,
-  "evidence": "Nov 2-8 board: favorites 57-32 ATS, underdogs 29-33. Testing -> Dropped Nov 30 (under 50% at 54 picks). Dec 10 recount: 25-29 (46%), 95% range 34-59%, p=0.85, with lesson 25-29 vs without 28-25, avg CLV -0.2 on 20, doesn't pass BH, stays Dropped."
+  "evidence": "Nov 2-8 board: favorites 57-32 ATS, underdogs 29-33. Testing -> Dropped Nov 30 (under 50% at 54 picks). Dec 11 recount: 25-29 (46%), 95% range 34-59%, p=0.85, with lesson 25-29 vs without 29-25, avg CLV -0.2 on 20, doesn't pass BH, stays Dropped."
  },
  {
   "id": "L012",
@@ -180,11 +180,11 @@
   "wins": 5,
   "losses": 15,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
-  "without_wins": 11,
+  "last_reviewed": "2026-12-11",
+  "without_wins": 12,
   "without_losses": 8,
   "without_pushes": 0,
-  "evidence": "Nov 10 review: PHI +1.5 on a 2-pt edge lost by 22 after the line flipped against it with the money on Philly. Mirror of L007. Dec 10 recount: 5-15 (25%), 95% range 11-47%, p=1.00, with lesson 5-15 vs without 11-8, avg CLV +0.5 on 12, 20/50 picks needed."
+  "evidence": "Nov 10 review: PHI +1.5 on a 2-pt edge lost by 22 after the line flipped against it with the money on Philly. Mirror of L007. Dec 11 recount: 5-15 (25%), 95% range 11-47%, p=1.00, with lesson 5-15 vs without 12-8, avg CLV +0.5 on 12, 20/50 picks needed."
  },
  {
   "id": "L013",
@@ -197,11 +197,11 @@
   "wins": 0,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 1,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Added at Isaac's request: early-season records are mostly noise. Dec 10 recount: 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 1-0, avg CLV -1.0 on 1, 1/50 picks needed."
+  "evidence": "Added at Isaac's request: early-season records are mostly noise. Dec 11 recount: 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 1-0, avg CLV -1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L014",
@@ -214,11 +214,11 @@
   "wins": 0,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Added at Isaac's request: raw records against weak schedules can make teams look better than they are. Dec 10 recount: 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 0-1, avg CLV +3.0 on 1, 1/50 picks needed."
+  "evidence": "Added at Isaac's request: raw records against weak schedules can make teams look better than they are. Dec 11 recount: 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 0-1, avg CLV +3.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L016",
@@ -231,11 +231,11 @@
   "wins": 25,
   "losses": 13,
   "pushes": 1,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 25,
   "without_losses": 13,
   "without_pushes": 0,
-  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Dec 10 recount: 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed."
+  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Dec 11 recount: 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed."
  },
  {
   "id": "L017",
@@ -248,11 +248,11 @@
   "wins": 23,
   "losses": 19,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 23,
   "without_losses": 19,
   "without_pushes": 0,
-  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Dec 10 recount: 23-19 (55%), 95% range 40-69%, p=0.44, with lesson 23-19 vs without 23-19, avg CLV +0.5 on 31, 42/50 picks needed. Dec 8: 3-2 (WAG, BCU, MVSU W; OMA L, JKST L by 1.5). The raw model side was already the dog in all five, so with and without match."
+  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Dec 11 recount: 23-19 (55%), 95% range 40-69%, p=0.44, with lesson 23-19 vs without 23-19, avg CLV +0.5 on 31, 42/50 picks needed."
  },
  {
   "id": "L018",
@@ -265,11 +265,11 @@
   "wins": 6,
   "losses": 10,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 6,
   "without_losses": 10,
   "without_pushes": 0,
-  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Dec 10 recount: 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed."
+  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Dec 11 recount: 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed."
  },
  {
   "id": "L019",
@@ -282,11 +282,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (momentum). Tag only games where this flipped or decided the pick. Dec 10 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
+  "evidence": "Isaac's idea (momentum). Tag only games where this flipped or decided the pick. Dec 11 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L020",
@@ -299,11 +299,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (good teams are due). Real version is regression, not the gambler's fallacy. Dec 10 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
+  "evidence": "Isaac's idea (good teams are due). Real version is regression, not the gambler's fallacy. Dec 11 recount: 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L021",
@@ -316,11 +316,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (e.g. Miami in snowy Buffalo). Rare spot, will take a while to test. Dec 10 recount: no graded picks yet, 0/50 picks needed."
+  "evidence": "Isaac's idea (e.g. Miami in snowy Buffalo). Rare spot, will take a while to test. Dec 11 recount: no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L022",
@@ -329,14 +329,14 @@
   "league": "NBA",
   "situation": "NBA favorite, small edge",
   "status": "Testing",
-  "picks": 7,
-  "wins": 7,
+  "picks": 8,
+  "wins": 8,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2026-12-10",
+  "last_reviewed": "2026-12-11",
   "without_wins": 0,
   "without_losses": 7,
   "without_pushes": 0,
-  "evidence": "From the Dec 2 review: NBA favorites were 14-28 ATS since Nov 23 and 45% for the season. Close cousin of dropped L011 run the other way. Dec 10 recount: 7-0 (100%), 95% range 65-100%, p=0.01, with lesson 7-0 vs without 0-7, avg CLV +0.6 on 5, 7/50 picks needed. No tagged games Dec 8 or 9. Still only 7 picks, so 7-0 is not proof."
+  "evidence": "From the Dec 2 review: NBA favorites were 14-28 ATS since Nov 23 and 45% for the season. Close cousin of dropped L011 run the other way. Dec 11 recount: 8-0 (100%), 95% range 68-100%, p=0.01, with lesson 8-0 vs without 0-7, avg CLV +0.5 on 6, 8/50 picks needed. Dec 10: UTA +6.5 W. Still a small sample, so the perfect record is not proof."
  }
 ]

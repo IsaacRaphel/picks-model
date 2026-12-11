@@ -387,6 +387,16 @@
   "dk_odds": "-105",
   "fd_odds": "-106",
   "kalshi_odds": "+104",
+  "result": "W"
+ },
+ {
+  "id": "2026-12-11-potd",
+  "date": "2026-12-11",
+  "kind": "Pick of the day",
+  "pick": "TENN ML",
+  "dk_odds": "-132",
+  "fd_odds": "",
+  "kalshi_odds": "-133",
   "result": "pending"
  }
 ]
