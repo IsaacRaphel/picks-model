@@ -397,6 +397,16 @@
   "dk_odds": "-132",
   "fd_odds": "",
   "kalshi_odds": "-133",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-12-potd",
+  "date": "2026-12-12",
+  "kind": "Pick of the day",
+  "pick": "MINN ML",
+  "dk_odds": "-126",
+  "fd_odds": "-132",
+  "kalshi_odds": "-117",
   "result": "pending"
  }
 ]

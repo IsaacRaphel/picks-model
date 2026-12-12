@@ -490,5 +490,16 @@
   "went_well": "Houston -9.5 was a clean read on a healthy Rockets team against 5-17 LA: up 15 at the half and never trailed. Warriors +1.5 and Heat -1.5 won by 25 and 50, and the L001 flip to Kings +9.5 won outright, though Minnesota ended up missing six players so that one was helped by injury news.",
   "went_wrong": "Blazers +1.5 was a bad read: we backed a team missing Lillard and Holiday on a 2-point edge and they lost by 34 with 26 turnovers. Bucks +6.5 leaned on Toronto's injuries and Toronto won by 11 anyway, Iowa +1.5 was built on stale Torvik numbers, and Suns +3.5 (3.5 off the market) lost to a line that was right.",
   "improve": "Nothing new to add from one night. Portland was an L006 spot (backing a team missing two-plus starters) and Milwaukee an L009 spot (case built on the other team's injuries), but neither got tagged, so the morning run should tag and apply those whenever injuries are the main reason for the side. When fresh Torvik numbers won't load, pass on the CBB game instead of calling it a lean."
+ },
+ {
+  "id": "2026-12-11-daily",
+  "date": "2026-12-11",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 0-2 · ML 0-2 · POTD L · CLV +0.5",
+  "summary": "No official plays tonight, just two small 0.5-point leans, and both lost: Spurs -2.5 lost by 10 in the NBA Cup final and Tennessee -1.5 got run off the floor at Purdue. Neither loss was a bad beat, both were real misses.",
+  "went_well": "Not much to credit on a 0-2 night. We did get Tennessee at -1.5 before it closed -2.5, so the number was a point better than the close even though the side lost.",
+  "went_wrong": "Spurs -2.5 was a bad read: we flipped from Boston +1.5 to SA at 3pm once Wembanyama and Harper were cleared, but Boston's defense led from the first quarter and Wemby got almost no help, so the original side would have won. Tennessee -1.5 trusted Torvik's 4-point gap over a 5-6 Purdue team at Mackey, and Jack Benter went 8-of-10 from 3 as Purdue won by 27.",
+  "improve": "Nothing new to add off two half-point leans. Both were tiny edges where the market already had the same side, so they say more about noise than about the model; keep logging them but don't read the 0-2 as a pattern."
  }
 ]
