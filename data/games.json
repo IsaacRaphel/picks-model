@@ -44217,20 +44217,20 @@
   "away_name": "SA",
   "home_name": "BOS",
   "tip": "8:00 PM",
-  "dk_spread": "SA -1.5 (-115)",
-  "fd_spread": "SA -1.5 (-118)",
+  "dk_spread": "SA -2.5 (-105)",
+  "fd_spread": "SA -2.5 (-105)",
   "kalshi_spread": "SA -2.5 (48%)",
   "public_split": "SA 64% bets / 48% money",
-  "line_move": "Was SA -2.5 at DK on Dec 9, now -1.5 after the Wembanyama and Harper injury news, 12pm -1.5",
-  "model_spread": "SA -1",
-  "spread_pick": "BOS +1.5 (FD)",
-  "spread_side": "home",
+  "line_move": "Was SA -2.5 at DK on Dec 9, now -1.5 after the Wembanyama and Harper injury news, 12pm -1.5, 3pm -2.5 after the report that both are expected to play, 6:30pm -2.5",
+  "model_spread": "SA -3",
+  "spread_pick": "SA -2.5 (DK)",
+  "spread_side": "away",
   "spread_edge": 0.5,
   "spread_result": "pending",
   "dk_ml": "SA -130 / BOS +110",
-  "fd_ml": "SA -126 / BOS +108",
-  "kalshi_ml": "SA 54%",
-  "model_ml": "SA 53%",
+  "fd_ml": "SA -130 / BOS +108",
+  "kalshi_ml": "SA 53%",
+  "model_ml": "SA 60%",
   "ml_pick": "SA",
   "ml_side": "away",
   "ml_result": "pending",
@@ -44285,7 +44285,7 @@
    "adj_matchup": 0,
    "adj_other": 0.1
   },
-  "note": "NBA Cup final at Hinkle Fieldhouse. Ratings make San Antonio about 3.5 points better, but Wembanyama (knee) and Harper (ankle) are both questionable and Harper left the semifinal early, while Boston has a clean injury report, so I cut it to SA -1. That's only half a point off SA -1.5, so Celtics +1.5 as a small lean, but the Spurs still win it if Wemby goes. Wemby said Thursday he plans to play, and Keldon Johnson and Tobias Harris are both out for SA."
+  "note": "NBA Cup final at Hinkle Fieldhouse. Ratings make San Antonio about 3.5 points better. Wembanyama (knee) and Harper (ankle) are both listed questionable and Harper left the semifinal early, but Shams reported today that both are expected to play. Keldon Johnson and Tobias Harris are both out for SA, while Boston has a clean injury report. With the two stars likely in, I only shave a little off, so my number is SA -3, half a point past -2.5. Spurs to win and cover as a small lean. Changed at 3pm: Shams says Wemby and Harper are expected to play, so most of the injury cut comes off and the spread pick flips from BOS +1.5 to SA -2.5."
  },
  {
   "id": "2026-12-11-CBB-TENN-PUR",
@@ -44298,8 +44298,8 @@
   "dk_spread": "TENN -2.5 (-108)",
   "fd_spread": "",
   "kalshi_spread": "TENN -1.5 (52%)",
-  "public_split": "TENN 78% bets",
-  "line_move": "Opened TENN -1.5, 12pm -2.5",
+  "public_split": "TENN 79% bets / 86% money",
+  "line_move": "Opened TENN -1.5, 12pm -2.5, 3pm -2.5, 6:30pm -2.5 at DK (a few books at -3.5)",
   "model_spread": "TENN -2",
   "spread_pick": "TENN -1.5 (DK)",
   "spread_side": "away",
@@ -44307,7 +44307,7 @@
   "spread_result": "pending",
   "dk_ml": "TENN -149 / PUR +123",
   "fd_ml": "",
-  "kalshi_ml": "TENN 57%",
+  "kalshi_ml": "TENN 62%",
   "model_ml": "TENN 58%",
   "ml_pick": "TENN",
   "ml_side": "away",
@@ -44363,6 +44363,6 @@
    "adj_matchup": -2.5,
    "adj_other": 0.0
   },
-  "note": "Raw Torvik numbers make Tennessee about a 4-point road favorite, but both teams play slow, which shrinks that gap, so my number is TENN -2. Tennessee's defense leads the country in effective FG% allowed and 5-6 Purdue has averaged 58.6 points over its last five, so Vols to win and cover -1.5, but it's only a half-point edge."
+  "note": "Raw Torvik numbers make Tennessee about a 4-point road favorite, but both teams play slow, which shrinks that gap, so my number is TENN -2. 5-6 Purdue has averaged 58.6 points over its last five, so Vols to win and cover -1.5, but it's only a half-point edge. Tennessee is still without Ralph Scott (knee) and bench big Christian Fermin is questionable with a knee, while Purdue has nobody listed."
  }
 ]
