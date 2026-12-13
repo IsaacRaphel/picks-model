@@ -407,6 +407,16 @@
   "dk_odds": "-126",
   "fd_odds": "-132",
   "kalshi_odds": "-117",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-13-potd",
+  "date": "2026-12-13",
+  "kind": "Pick of the day",
+  "pick": "DET -8.5",
+  "dk_odds": "-123",
+  "fd_odds": "-106",
+  "kalshi_odds": "",
   "result": "pending"
  }
 ]

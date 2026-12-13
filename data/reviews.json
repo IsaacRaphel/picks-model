@@ -501,5 +501,16 @@
   "went_well": "Not much to credit on a 0-2 night. We did get Tennessee at -1.5 before it closed -2.5, so the number was a point better than the close even though the side lost.",
   "went_wrong": "Spurs -2.5 was a bad read: we flipped from Boston +1.5 to SA at 3pm once Wembanyama and Harper were cleared, but Boston's defense led from the first quarter and Wemby got almost no help, so the original side would have won. Tennessee -1.5 trusted Torvik's 4-point gap over a 5-6 Purdue team at Mackey, and Jack Benter went 8-of-10 from 3 as Purdue won by 27.",
   "improve": "Nothing new to add off two half-point leans. Both were tiny edges where the market already had the same side, so they say more about noise than about the model; keep logging them but don't read the 0-2 as a pattern."
+ },
+ {
+  "id": "2026-12-12-daily",
+  "date": "2026-12-12",
+  "kind": "Daily",
+  "period": "",
+  "record": "Official 1-4 · Spread 16-17 · ML 22-11 · POTD L · CLV +0.0",
+  "summary": "Rough day for the official plays, 1-4, with only TCU -9.5 cashing, and the full board went 16-17 ATS (CBB 13-12, NBA 3-5). Of the 17 spread losses, 2 were OT bad beats (Miami, Missouri), 5 were close losses, and about 10 were real misses.",
+  "went_well": "TCU -9.5 was the cleanest read, Clemson's slide was real and the Frogs won by 16. Notre Dame +1.5, Kentucky +2.5 and Alabama +4.5 all won outright as dogs, and Orlando +3.5 and Golden State +3.5 won outright too, with both NBA dogs beating the close by a point.",
+  "went_wrong": "Big disagreements with the market got punished again: picks with a 3+ point edge went 2-6, including Penn State +30.5, Cal State Fullerton +22.5, Tennessee Tech +24.5 and Kansas +3.5, where KenPom gaps of 3.5 to 6.5 points were just wrong and the line was right. Butler +7.5 (official) was a bad read, Providence won by 30, and the L001 flip to the Bucks +9.5 lost by 33.",
+  "improve": "No new lesson today; this is the same pattern L010 already tests (3+ edges, now 19-27 with the lesson tag). The morning run should apply L010 more strictly on CBB dogs where L004 and L017 push us onto a big underdog off a KenPom gap alone, since that combo went 0-2 today (PSU, CSF) and L004 is now just 22-22."
  }
 ]
