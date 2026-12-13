@@ -127,6 +127,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .navlinks .short{display:none}
 @media(max-width:560px){.navlinks .long{display:none}.navlinks .short{display:inline}.navlinks{gap:0!important}.navlinks a{padding:6px 5px!important;font-size:12.5px!important}.navlinks a.navbtn{margin:0 3px!important}}
 @media(max-width:380px){.navlinks a{padding:6px 4px!important;font-size:12px!important}}
+.vsgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
+.vsbox{border:1px solid var(--line);border-radius:10px;padding:14px}
+.vsbox .l{font-size:12.5px;color:var(--muted)}
+.vsrow{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;font-size:14px}
+.vsrow b{font-size:20px;letter-spacing:-.02em}
+.vsrow .pc{font-size:12px;color:var(--dim)}
+.agree{color:var(--green);font-weight:600}.disagree{color:var(--red);font-weight:600}
+@media(max-width:760px){.vsgrid{grid-template-columns:1fr}}
 </style>
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -160,6 +168,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <div class="tabs" role="tablist">
   <button data-tab="games" class="on">Forecasts</button>
+  <button data-tab="isaac">Isaac vs Model</button>
   <button data-tab="reviews">Reviews</button>
   <button data-tab="lessons">Lessons</button>
 </div>
@@ -202,6 +211,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <h2>Hypotheses the model is testing</h2>
     <p class="muted">Repeated mistakes become lessons, and each one is tracked on the picks it changed. Because many lessons are tested at once, some will look good by luck, so the bar is strict: a lesson needs at least 50 picks, has to beat the 52.4% break-even in a one-sided binomial test that survives a Benjamini-Hochberg multiple-testing correction, and can't have negative closing line value. Until then it stays "Testing," no matter how good the record looks. The 95% range shows how uncertain each record still is. <a href="method.html#stats" style="color:#1f7fb3">How the tests work →</a></p>
     <div class="tablewrap"><table id="lessons"></table></div>
+  </div>
+</section>
+
+<section id="tab-isaac" hidden>
+  <div class="card">
+    <h2>Isaac vs Model</h2>
+    <p class="muted">Starting Dec 13, Isaac posts his own pick of the day plus a few plays he likes, timestamped when he sends them. Each one is graded at the same DraftKings line the model used in its morning run, so it's a fair head-to-head on the same number. The goal isn't to crown a winner: it's to see where a human read and the model disagree, and who's right when they do. Break-even is 52.4%.</p>
+    <div class="vsgrid" id="vs-tiles"></div>
+  </div>
+  <div class="card">
+    <h2>Every pick</h2>
+    <div class="tablewrap"><table id="vs-tbl"></table></div>
+    <p class="legend">Line = DraftKings spread at the model's morning run for that game. Model's side = which team the model took on the spread in the same game. "Waiting on line" means the morning run hasn't logged the game yet.</p>
   </div>
 </section>
 
@@ -346,13 +368,63 @@ function drawReviews(){
   const d=$('daily');d.replaceChildren();
   real.filter(r=>r.kind==='Daily').sort((a,b)=>a.date<b.date?1:-1).slice(0,10).forEach(r=>d.append(revBlock(r,fmtDay(r.date))));
 }
-function drawAll(){drawTiles();drawDays();drawTop();drawTable();drawLessons();drawReviews();}
+
+let I=[];
+function findGame(p){
+  return G.find(g=>{if(g.date!==p.date)return false;const ab=g.id.split('-').slice(4,6);return ab.some(a=>p.team.includes(a))&&ab.some(a=>(p.opp||[]).includes(a));});
+}
+function gradeIsaac(p){
+  const g=findGame(p);const out={g,line:null,side:null,res:null,agree:null};
+  if(!g)return out;
+  const ab=g.id.split('-').slice(4,6);out.side=p.team.includes(ab[1])?'home':'away';
+  if(p.line!=null)out.line=+p.line;
+  else{const f=g.features||{};let mh=f.mkt_line_home;
+    if(mh==null){const m=(g.dk_spread||'').match(/^(.*?)\s*([+-]\d+(?:\.\d+)?)/);if(m){const t=m[1].trim(),v=+m[2];mh=(t===g.home_name||t===ab[1])?v:(t===g.away_name||t===ab[0])?-v:null;}}
+    if(mh!=null)out.line=out.side==='home'?mh:-mh;}
+  if(g.spread_side)out.agree=g.spread_side===out.side;
+  if(p.result){out.res=p.result;return out;}
+  const fm=(g.final||'').match(/^(\S+)\s+(\d+),\s*(\S+)\s+(\d+)/);
+  if(fm&&out.line!=null){const sc={};sc[fm[1]]=+fm[2];sc[fm[3]]=+fm[4];
+    const mine=p.team.find(t=>t in sc),opp=Object.keys(sc).find(k=>k!==mine);
+    if(mine&&opp){const d=sc[mine]-sc[opp]+out.line;out.res=d>0?'W':d<0?'L':'P';}}
+  return out;
+}
+function vsBox(title,a,aLab,b,bLab){
+  const box=el('div','vsbox');box.append(el('div','l',title));
+  [[aLab,a],[bLab,b]].forEach(([lab,r])=>{if(!r)return;const row=el('div','vsrow');row.append(el('span',null,lab));const v=el('span');v.append(el('b',null,r.s));v.append(el('span','pc',r.pct!=null?'  '+r.pct.toFixed(1)+'%':'  no results yet'));row.append(v);box.append(row);});
+  return box;
+}
+function drawIsaac(){
+  const tiles=$('vs-tiles'),t=$('vs-tbl');if(!tiles)return;tiles.replaceChildren();t.replaceChildren();
+  const rows=I.map(p=>({p,...gradeIsaac(p)})).sort((a,b)=>a.p.date<b.p.date?1:a.p.date>b.p.date?-1:(a.p.kind==='Pick of the day'?-1:1));
+  const dset=new Set(I.map(p=>p.date));
+  const iP=rec(rows.filter(r=>r.p.kind==='Pick of the day').map(r=>r.res));
+  const mP=rec(P.filter(x=>x.kind==='Pick of the day'&&dset.has(x.date)).map(x=>x.result));
+  const iA=rec(rows.map(r=>r.res));
+  const mO=rec(G.filter(g=>g.official===true&&dset.has(g.date)).map(g=>g.spread_result));
+  const ag=rec(rows.filter(r=>r.agree===true).map(r=>r.res)),dg=rec(rows.filter(r=>r.agree===false).map(r=>r.res));
+  tiles.append(vsBox('Pick of the day (same days)',iP,'Isaac',mP,'Model'));
+  tiles.append(vsBox('All plays (same days)',iA,'Isaac, all picks',mO,'Model, official plays'));
+  tiles.append(vsBox('Isaac when the model...',ag,'Agreed',dg,'Disagreed'));
+  const thead=el('thead'),hr=el('tr');['Date','Type','Isaac\'s pick','Line','Model\'s side','Result'].forEach(h=>hr.append(el('th',h==='Type'?'hide-sm':null,h)));thead.append(hr);t.append(thead);
+  const tb=el('tbody');
+  if(!rows.length){const tr=el('tr'),td=el('td','na','No picks yet.');td.colSpan=6;tr.append(td);tb.append(tr);}
+  rows.forEach(r=>{
+    const tr=el('tr');tr.append(el('td','nw',fmtDay(r.p.date)));tr.append(el('td','hide-sm nw',r.p.kind));
+    const pk=el('td','pk',r.p.pick);if(r.g)pk.append(el('span','ctx',r.g.matchup));tr.append(pk);
+    {const td=el('td','nw');if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
+    {const td=el('td','nw');if(r.agree===null)cellNA(td,'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));if(r.g&&r.g.spread_pick)td.append(el('span','ctx','Model: '+r.g.spread_pick));}tr.append(td);}
+    tr.append(resCell(r.res));tb.append(tr);
+  });
+  t.append(tb);
+}
+function drawAll(){drawTiles();drawDays();drawTop();drawTable();drawLessons();drawReviews();drawIsaac();}
 
 function setTab(tab,push){
-  if(!['games','lessons','reviews'].includes(tab))tab='games';
+  if(!['games','lessons','reviews','isaac'].includes(tab))tab='games';
   S.tab=tab;
   document.querySelectorAll('[data-tab]').forEach(x=>x.classList.toggle('on',x.dataset.tab===tab));
-  ['games','lessons','reviews'].forEach(k=>{$('tab-'+k).hidden=k!==tab;});
+  ['games','lessons','reviews','isaac'].forEach(k=>{$('tab-'+k).hidden=k!==tab;});
   if(push){try{history.replaceState(null,'',tab==='games'?location.pathname:'#'+tab);}catch(e){}}
 }
 document.querySelectorAll('[data-tab]').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab,true)));
@@ -365,8 +437,8 @@ $('q').addEventListener('input',e=>{S.q=e.target.value;$('day').disabled=!!S.q.t
 document.querySelectorAll('[data-off]').forEach(b=>b.addEventListener('click',()=>{S.off=b.dataset.off==='off';document.querySelectorAll('[data-off]').forEach(x=>x.classList.toggle('on',x===b));drawTable();}));
 
 const get=f=>fetch('data/'+f+'.json',{cache:'no-store'}).then(r=>r.ok?r.json():[]).catch(()=>[]);
-Promise.all([get('games'),get('picks'),get('reviews'),get('lessons')]).then(([g,p,r,l])=>{
-  G=g;P=p;R=r;L=l;drawAll();
+Promise.all([get('games'),get('picks'),get('reviews'),get('lessons'),get('isaac_picks')]).then(([g,p,r,l,ip])=>{
+  G=g;P=p;R=r;L=l;I=ip;drawAll();
   fetch('data/updated.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(u=>{if(u&&u.at){$('updated').textContent='Data last synced '+new Date(u.at).toLocaleString('en-US',{month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});}}).catch(()=>{});
 });
 </script>

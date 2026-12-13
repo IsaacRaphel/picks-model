@@ -1,0 +1,5 @@
+[
+  {"id": "2026-12-13-isaac-potd", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Pick of the day", "league": "NFL", "pick": "Giants spread", "team": ["NYG"], "opp": ["SEA"], "line": null, "result": null},
+  {"id": "2026-12-13-isaac-play1", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Play", "league": "NFL", "pick": "Bills spread", "team": ["BUF"], "opp": ["GB"], "line": null, "result": null},
+  {"id": "2026-12-13-isaac-play2", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Play", "league": "NFL", "pick": "Commanders spread", "team": ["WAS", "WSH"], "opp": ["HOU"], "line": null, "result": null}
+]
