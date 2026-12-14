@@ -1,5 +1,63 @@
 [
  {
+  "id": "2026-12-14-changes-week-of-dec-8",
+  "date": "2026-12-14",
+  "title": "What changed this week (Dec 8-14)",
+  "summary": "A lot changed in how the model is run and judged this week: stricter official plays, a head-to-head between me and the model, grading the model's win chances, and a clearer plan for SAC v1. The data itself goes in the weekly review. This note is just the changes.",
+  "sections": [
+   {
+    "h": "Why this note exists",
+    "p": [
+     "From now on, whenever I change how the model works, it goes in a note like this one. The weekly review covers what the data shows. These notes cover what I changed and why, so anyone can line up a change with the results that came after it."
+    ]
+   },
+   {
+    "h": "A name and one goal",
+    "p": [
+     "The project is now called SAC Model. SAC stands for Signals, Adjustments, Calibration, the three parts of the model, and it's also my nickname. The first fitted formula, built on December 31, is called SAC v1.",
+     "Everything right now is building toward SAC v1, so I put that goal at the top of the site. I also added a Q&A page about why I started this and what I've learned."
+    ]
+   },
+   {
+    "h": "Tracking what we changed and whether it helped",
+    "p": [
+     "For every game, the model now logs four things: what the market said, what the ratings said, what the model changed, and the reason for each change (injuries, rest, travel, form, matchup or other). That way SAC v1 can learn which kinds of adjustments actually help instead of guessing.",
+     "Every lesson the model tests is now also graded against the pick it replaced. A lesson that wins but doesn't beat the pick it replaced isn't really adding anything.",
+     "The model and every simple comparison rule are now graded against the same market line from when the forecast was made, so the comparison is fair. Closing line value only counts games where we actually have the real closing line."
+    ]
+   },
+   {
+    "h": "Stricter official plays",
+    "p": [
+     "Official plays were too loose. Too many were picked only because a rating system disagreed with the line, and those have lost. Now an official play needs a named reason the market might be off: injury news, a rest spot, a line move or a matchup. A ratings gap alone doesn't count anymore.",
+     "There are now at most 5 official plays a day, and a day with none is fine. The model still makes official plays so we can learn what works, and the reason behind each one is saved so the record can be checked by reason."
+    ]
+   },
+   {
+    "h": "Isaac vs Model",
+    "p": [
+     "I started posting my own pick of the day and a few plays, and they're graded at the same line the model used. There's a new Isaac vs Model tab on the Live Model page.",
+     "Any game I pick is added to the model's slate so we can compare, but the model never sees which side I took, so its forecast stays independent. On days with very little college basketball or football, the model now also adds notable college games beyond the usual power-conference matchups."
+    ]
+   },
+   {
+    "h": "Grading the win chances, not just the picks",
+    "p": [
+     "The model gives a win chance for every game, but we were only grading whether the pick won. Starting tonight, every game also gets a Brier score, which measures how close the win chance was to what happened. The market's win chance gets scored the same way so the two can be compared.",
+     "Every Monday the review now adds a forecast check. It shows whether the model is overconfident, whether underdogs in these games win less often than their prices say (the favorite-longshot bias), and how many picks it would take to prove the current win rate is real."
+    ]
+   },
+   {
+    "h": "The plan for SAC v1 (still a draft)",
+    "p": [
+     "The current idea is that SAC v1 gives every game a SAC Score from 0 to 5 for how much it disagrees with Vegas. 0 means it agrees and 5 means a rare, big disagreement. Only games above a cutoff would become official plays, and anything at 2.5 or higher gets double-checked first, because Vegas is usually right. None of this is final, and the data will decide the details.",
+     "SAC v1 will use every input we track, with each one counting only as much as the data supports, and with separate versions for the NFL, NBA, college football and college basketball.",
+     "Before SAC v1 is checked on the Dec 24-30 games, the build will write down what success looks like: the win rate we hope for, how many picks it would take to prove it, and a closing line value target. It also has to count every version it tries. A 55% win rate takes roughly 2,000 picks to prove, which is why closing line value is the early scorecard."
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-01-month-one",
   "date": "2026-12-01",
   "title": "Month one: below break-even, and what I'm taking into Formula v1",
