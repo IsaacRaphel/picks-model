@@ -1,5 +1,142 @@
 [
-  {"id": "2026-12-13-isaac-potd", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Pick of the day", "league": "NFL", "pick": "Giants spread", "team": ["NYG"], "opp": ["SEA"], "line": null, "result": null},
-  {"id": "2026-12-13-isaac-play1", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Play", "league": "NFL", "pick": "Bills spread", "team": ["BUF"], "opp": ["GB"], "line": null, "result": null},
-  {"id": "2026-12-13-isaac-play2", "date": "2026-12-13", "sent_at": "2026-12-13T02:53:00-05:00", "kind": "Play", "league": "NFL", "pick": "Commanders spread", "team": ["WAS", "WSH"], "opp": ["HOU"], "line": null, "result": null}
+ {
+  "id": "2026-12-13-isaac-potd",
+  "date": "2026-12-13",
+  "sent_at": "2026-12-13T02:53:00-05:00",
+  "kind": "Pick of the day",
+  "league": "NFL",
+  "pick": "Giants spread",
+  "team": [
+   "NYG"
+  ],
+  "opp": [
+   "SEA"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-13-isaac-play1",
+  "date": "2026-12-13",
+  "sent_at": "2026-12-13T02:53:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Bills spread",
+  "team": [
+   "BUF"
+  ],
+  "opp": [
+   "GB"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-13-isaac-play2",
+  "date": "2026-12-13",
+  "sent_at": "2026-12-13T02:53:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Commanders spread",
+  "team": [
+   "WAS",
+   "WSH"
+  ],
+  "opp": [
+   "HOU"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-14-isaac-play1",
+  "date": "2026-12-14",
+  "sent_at": "2026-12-14T01:28:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Steelers spread",
+  "bet": "spread",
+  "team": [
+   "PIT"
+  ],
+  "opp": [
+   "JAX",
+   "JAC"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-14-isaac-play2",
+  "date": "2026-12-14",
+  "sent_at": "2026-12-14T01:28:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Nets spread",
+  "bet": "spread",
+  "team": [
+   "BKN"
+  ],
+  "opp": [
+   "DET"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-14-isaac-play3",
+  "date": "2026-12-14",
+  "sent_at": "2026-12-14T01:28:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Knicks spread",
+  "bet": "spread",
+  "team": [
+   "NYK",
+   "NY"
+  ],
+  "opp": [
+   "HOU"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-14-isaac-play4",
+  "date": "2026-12-14",
+  "sent_at": "2026-12-14T01:28:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Lakers spread",
+  "bet": "spread",
+  "team": [
+   "LAL"
+  ],
+  "opp": [
+   "NO",
+   "NOP"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-14-isaac-play5",
+  "date": "2026-12-14",
+  "sent_at": "2026-12-14T01:28:00-05:00",
+  "kind": "Play",
+  "league": "CBB",
+  "pick": "Arizona State ML",
+  "bet": "ml",
+  "team": [
+   "ASU",
+   "AZST"
+  ],
+  "opp": [
+   "ORST",
+   "OREST",
+   "OSU"
+  ],
+  "line": null,
+  "result": null
+ }
 ]

@@ -381,6 +381,10 @@ function gradeIsaac(p){
   else{const f=g.features||{};let mh=f.mkt_line_home;
     if(mh==null){const m=(g.dk_spread||'').match(/^(.*?)\s*([+-]\d+(?:\.\d+)?)/);if(m){const t=m[1].trim(),v=+m[2];mh=(t===g.home_name||t===ab[1])?v:(t===g.away_name||t===ab[0])?-v:null;}}
     if(mh!=null)out.line=out.side==='home'?mh:-mh;}
+  if(p.bet==='ml'){if(g.ml_side)out.agree=g.ml_side===out.side;
+    const fm=(g.final||'').match(/^(\S+)\s+(\d+),\s*(\S+)\s+(\d+)/);
+    if(p.result)out.res=p.result;else if(fm){const sc={};sc[fm[1]]=+fm[2];sc[fm[3]]=+fm[4];const mine=p.team.find(t=>t in sc),opp=Object.keys(sc).find(k=>k!==mine);if(mine&&opp)out.res=sc[mine]>sc[opp]?'W':'L';}
+    return out;}
   if(g.spread_side)out.agree=g.spread_side===out.side;
   if(p.result){out.res=p.result;return out;}
   const fm=(g.final||'').match(/^(\S+)\s+(\d+),\s*(\S+)\s+(\d+)/);
@@ -412,8 +416,8 @@ function drawIsaac(){
   rows.forEach(r=>{
     const tr=el('tr');tr.append(el('td','nw',fmtDay(r.p.date)));tr.append(el('td','hide-sm nw',r.p.kind));
     const pk=el('td','pk',r.p.pick);if(r.g)pk.append(el('span','ctx',r.g.matchup));tr.append(pk);
-    {const td=el('td','nw');if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
-    {const td=el('td','nw');if(r.agree===null)cellNA(td,'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));if(r.g&&r.g.spread_pick)td.append(el('span','ctx','Model: '+r.g.spread_pick));}tr.append(td);}
+    {const td=el('td','nw');if(r.p.bet==='ml')td.textContent='Moneyline';else if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
+    {const td=el('td','nw');if(r.agree===null)cellNA(td,r.p.date<new Date().toISOString().slice(0,10)&&!r.g?'Not on the model\'s slate':'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));const mp=r.p.bet==='ml'?(r.g.ml_pick?r.g.ml_pick+' ML':''):r.g.spread_pick;if(mp)td.append(el('span','ctx','Model: '+mp));}tr.append(td);}
     tr.append(resCell(r.res));tb.append(tr);
   });
   t.append(tb);
