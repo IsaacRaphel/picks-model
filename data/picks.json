@@ -417,6 +417,16 @@
   "dk_odds": "-123",
   "fd_odds": "-106",
   "kalshi_odds": "",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-14-potd",
+  "date": "2026-12-14",
+  "kind": "Pick of the day",
+  "pick": "Oregon State ML",
+  "dk_odds": "-119",
+  "fd_odds": "-110",
+  "kalshi_odds": "",
   "result": "pending"
  }
 ]
