@@ -67,23 +67,6 @@
   "result": null
  },
  {
-  "id": "2026-12-14-isaac-play2",
-  "date": "2026-12-14",
-  "sent_at": "2026-12-14T01:28:00-05:00",
-  "kind": "Play",
-  "league": "NBA",
-  "pick": "Nets spread",
-  "bet": "spread",
-  "team": [
-   "BKN"
-  ],
-  "opp": [
-   "DET"
-  ],
-  "line": null,
-  "result": null
- },
- {
   "id": "2026-12-14-isaac-play3",
   "date": "2026-12-14",
   "sent_at": "2026-12-14T01:28:00-05:00",
