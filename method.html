@@ -148,7 +148,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <ul>
     <li><b>Against the spread:</b> the main record. Break-even is 52.4% because a standard bet risks 110 to win 100 (110 / 210 = 52.4%).</li>
     <li><b>Closing line value:</b> how many points better the model's number was than the final market number. It's a faster signal of skill than wins and losses.</li>
-    <li><b>Calibration:</b> whether teams the model gives a 70% chance actually win about 70% of the time.</li>
+    <li><b>Calibration and Brier score:</b> whether teams the model gives a 70% chance actually win about 70% of the time, and whether its win chances are more accurate than the market's (the Brier skill score, scored every night from Dec 14).</li>
+    <li><b>Favorites vs longshots:</b> whether underdogs in these games win less often than their prices say, a well-known pattern in betting markets, checked every week on the logged moneylines.</li>
     <li><b>Control groups:</b> the same games picked by simple rules (always the favorite, always the underdog, always home, ratings only). The model has to beat these to be worth anything.</li>
   </ul>
 
@@ -162,7 +163,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <li>and an average <b>closing line value of zero or better</b>, so a lesson that wins while getting worse numbers than the market doesn't count.</li>
   </ul>
   <p>A lesson is dropped once it has 50+ picks and is below 50%, or 100+ picks without passing. Dropped lessons stay on file so the same idea isn't relearned. Early on, almost nothing should pass; that's the expected result, not a failure.</p>
-  <p><b>Out-of-sample testing.</b> SAC v1 is built from the first phase of data and then run on new games without changes, so it can't be tuned to fit the results it's judged on.</p>
+  <p><b>Out-of-sample testing.</b> SAC v1 is built from the first phase of data and then run on new games without changes, so it can't be tuned to fit the results it's judged on. The Dec 24-30 check week is only used to pick a few settings, and every version tried gets counted, since the best of many tries always looks better than it is.</p>
+  <p><b>Success is written down first.</b> Before SAC v1 is checked, the build writes down the win rate it hopes for and how many picks it would take to prove it. A small edge takes a lot of proof: a 55% win rate needs roughly 2,000 picks to rule out luck. That's why closing line value is the early scorecard, and wins and losses are the slow one.</p>
 
   <h2 id="card">Model card</h2>
   <p>A model card is a one-page summary of what a model is, what it's for and where it falls short. This one covers the current daily process, before SAC v1.</p>
