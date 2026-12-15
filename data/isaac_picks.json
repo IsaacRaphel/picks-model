@@ -122,5 +122,59 @@
   ],
   "line": null,
   "result": null
+ },
+ {
+  "id": "2026-12-15-isaac-play1",
+  "date": "2026-12-15",
+  "sent_at": "2026-12-15T11:32:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Cavaliers spread",
+  "bet": "spread",
+  "team": [
+   "CLE"
+  ],
+  "opp": [
+   "SA",
+   "SAS"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-15-isaac-play2",
+  "date": "2026-12-15",
+  "sent_at": "2026-12-15T11:32:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Nuggets spread",
+  "bet": "spread",
+  "team": [
+   "DEN"
+  ],
+  "opp": [],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-15-isaac-play3",
+  "date": "2026-12-15",
+  "sent_at": "2026-12-15T11:32:00-05:00",
+  "kind": "Play",
+  "league": "CBB",
+  "pick": "South Carolina spread",
+  "bet": "spread",
+  "team": [
+   "SC",
+   "SCAR",
+   "SOCAR",
+   "USC"
+  ],
+  "opp": [
+   "CLEM",
+   "CLEMSON"
+  ],
+  "line": null,
+  "result": null
  }
 ]

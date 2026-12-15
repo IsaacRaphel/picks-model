@@ -371,7 +371,7 @@ function drawReviews(){
 
 let I=[];
 function findGame(p){
-  return G.find(g=>{if(g.date!==p.date)return false;const ab=g.id.split('-').slice(4,6);return ab.some(a=>p.team.includes(a))&&ab.some(a=>(p.opp||[]).includes(a));});
+  return G.find(g=>{if(g.date!==p.date)return false;const ab=g.id.split('-').slice(4,6);return ab.some(a=>p.team.includes(a))&&(!(p.opp||[]).length||ab.some(a=>p.opp.includes(a)));});
 }
 function gradeIsaac(p){
   const g=findGame(p);const out={g,line:null,side:null,res:null,agree:null};
