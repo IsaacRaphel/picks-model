@@ -417,7 +417,7 @@ function drawIsaac(){
     const tr=el('tr');tr.append(el('td','nw',fmtDay(r.p.date)));tr.append(el('td','hide-sm nw',r.p.kind));
     const pk=el('td','pk',r.p.pick);if(r.g)pk.append(el('span','ctx',r.g.matchup));tr.append(pk);
     {const td=el('td','nw');if(r.p.bet==='ml')td.textContent='Moneyline';else if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
-    {const td=el('td','nw');if(r.agree===null)cellNA(td,r.p.date<new Date().toISOString().slice(0,10)&&!r.g?'Not on the model\'s slate':'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));const mp=r.p.bet==='ml'?(r.g.ml_pick?r.g.ml_pick+' ML':''):r.g.spread_pick;if(mp)td.append(el('span','ctx','Model: '+mp));}tr.append(td);}
+    {const td=el('td','nw');if(r.p.no_model)cellNA(td,'No model run (out of credits)');else if(r.agree===null)cellNA(td,r.p.date<new Date().toISOString().slice(0,10)&&!r.g?'Not on the model\'s slate':'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));const mp=r.p.bet==='ml'?(r.g.ml_pick?r.g.ml_pick+' ML':''):r.g.spread_pick;if(mp)td.append(el('span','ctx','Model: '+mp));}tr.append(td);}
     tr.append(resCell(r.res));tb.append(tr);
   });
   t.append(tb);

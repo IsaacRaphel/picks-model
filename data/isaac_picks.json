@@ -139,7 +139,8 @@
    "SAS"
   ],
   "line": null,
-  "result": null
+  "result": null,
+  "no_model": "No model run Dec 15 (ran out of credits)"
  },
  {
   "id": "2026-12-15-isaac-play2",
@@ -154,7 +155,8 @@
   ],
   "opp": [],
   "line": null,
-  "result": null
+  "result": null,
+  "no_model": "No model run Dec 15 (ran out of credits)"
  },
  {
   "id": "2026-12-15-isaac-play3",
@@ -175,6 +177,7 @@
    "CLEMSON"
   ],
   "line": null,
-  "result": null
+  "result": null,
+  "no_model": "No model run Dec 15 (ran out of credits)"
  }
 ]
