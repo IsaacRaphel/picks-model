@@ -179,5 +179,35 @@
   "line": null,
   "result": null,
   "no_model": "No model run Dec 15 (ran out of credits)"
+ },
+ {
+  "id": "2026-12-17-isaac-play1",
+  "date": "2026-12-17",
+  "sent_at": "2026-12-17T12:00:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Trail Blazers spread",
+  "bet": "spread",
+  "team": [
+   "POR"
+  ],
+  "opp": [],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-17-isaac-play2",
+  "date": "2026-12-17",
+  "sent_at": "2026-12-17T12:00:00-05:00",
+  "kind": "Play",
+  "league": "NBA",
+  "pick": "Hawks spread",
+  "bet": "spread",
+  "team": [
+   "ATL"
+  ],
+  "opp": [],
+  "line": null,
+  "result": null
  }
 ]
