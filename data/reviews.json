@@ -549,5 +549,16 @@
   "went_well": "Magic +2.5 and Grizzlies +1.5 were the best reads: we had both teams favored while the market had them as dogs, the lines moved our way, and they won by 32 and 6. Northern Colorado +21.5 covered easily on the KenPom gap, and Nets +8.5 and Knicks +4.5 won outright against short-handed favorites. Oregon State -1.5, Lakers -6.5 and Jazz +4.5 were closer than the record makes them look, so don't read too much into those.",
   "went_wrong": "Two short-handed road teams got blown out: Raptors +1.5 (no Barrett or Leonard, second night of a back-to-back) lost by 11 and Hawks +2.5 (no Jalen Johnson) lost by 18. Flipping off the Celtics and Mavericks cost us too, since Boston won by 31 even with Tatum resting and Dallas won by 15. Steelers +6.5 never got going in the rain and lost by 18, and Bearcats -30.5 won by only 25 when our own number was 26.",
   "improve": "1) L010 hit 52 picks at 22-30 (42%) and is now Dropped, so stop using it to shrink or flip big edges; L022 (13-3, still only 16 picks) keeps going on its own rule, edges under 2 points. 2) Tag L006 whenever we back a team missing two or more key players: the Raptors, Hawks and Grizzlies all fit and went 1-2 untagged, and when the 3pm check changes our number for an injury, log it in the injury adjustment too (the Raptors still show 0). No new lesson today."
+ },
+ {
+  "id": "2026-12-16-daily",
+  "date": "2026-12-16",
+  "kind": "Daily",
+  "period": "",
+  "record": "Official 1-0 · Spread 17-15 · ML 27-5 · POTD L · CLV +0.3 · Brier 0.143 vs mkt 0.143",
+  "summary": "The one official play hit, Portland +10.5, and the full board went 17-15 ATS (NBA 7-6, CBB 10-9) and 27-5 straight up. None of the 15 spread losses were true bad beats: Nets +3.5 was a close loss, Rutgers -22.5 gave back the cover in garbage time, and the other 13 were real misses.",
+  "went_well": "Portland +10.5 was a solid ratings read, the Pilots fell behind by 21 but were within 4 in the last minute. Grizzlies +2.5 won outright like our ratings said they could, and the flips to the dog on Cavs +3.5 (L006/L022) and Lakers +3.5 (L022) both won outright. Kings +14.5 and Bucks +14.5 only got there because the Thunder and Rockets sat on huge leads in the fourth, so those two were lucky.",
+  "went_wrong": "The L004 flips to big favorites went 1-3: West Virginia -28.5, Georgia -29.5 and Minnesota -30.5 all missed by 10 or more, and our own number had the dog in all three. Jazz +2.5 and Clippers +3.5 leaned on a ratings gap and lost by 35 and 23, Warriors +7.5 without Curry lost by 23, and the market was right on Alcorn State, Morehead State, USC Upstate and South Florida.",
+  "improve": "1) L004 hit 50 picks at 24-26 (48%) and is now Dropped, so stop flipping 25+ point CBB games to the favorite because of it; stay with our own number's side or call it a pass, and L017 should stop leaning on L004's bar too. 2) Apply and tag L006 at the 6:30pm check as well: Warriors +7.5 was half a point of edge on a team without Curry and Melton, and the 4-point injury change to our number never got logged in the injury adjustment. No new lesson today."
  }
 ]

@@ -437,6 +437,16 @@
   "dk_odds": "-104",
   "fd_odds": "-112",
   "kalshi_odds": "-113",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-17-potd",
+  "date": "2026-12-17",
+  "kind": "Pick of the day",
+  "pick": "MURR ML",
+  "dk_odds": "-436",
+  "fd_odds": "-410",
+  "kalshi_odds": "-400",
   "result": "pending"
  }
 ]
