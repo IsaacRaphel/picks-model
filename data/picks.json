@@ -447,6 +447,16 @@
   "dk_odds": "-436",
   "fd_odds": "-410",
   "kalshi_odds": "-400",
+  "result": "W"
+ },
+ {
+  "id": "2026-12-18-potd",
+  "date": "2026-12-18",
+  "kind": "Pick of the day",
+  "pick": "LSU -7.5",
+  "dk_odds": "-112",
+  "fd_odds": "-110",
+  "kalshi_odds": "-113",
   "result": "pending"
  }
 ]
