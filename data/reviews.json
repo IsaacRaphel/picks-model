@@ -571,5 +571,16 @@
   "went_well": "Murray State -8.5 and Nebraska -33.5 were clean reads where KenPom and our number agreed, and they won by 26 and 58. Hawks +4.5 won outright with Denver missing its new trade pickups, and Bethune-Cookman +27.5 and Holy Cross +41.5 covered easily, while Chargers +10.5 only got there on two touchdowns in the last two minutes, so that one was lucky.",
   "went_wrong": "Sixers -8.5 was the worst call: we flipped off Mavs +7.5 at 3pm after the line had already moved three points for Kyrie sitting, and short-handed Dallas lost by only 3. Pacers +2.5 without Haliburton never led, and the market was right on Jackson State +27.5 and Cleveland State +22.5, which lost by 42 and 31.",
   "improve": "1) Apply and tag L009 and L005 at the 3pm and 6:30pm checks too: the PHI -8.5 flip laid a big number against a tired, short-handed Dallas on a 0.5-pt edge, which both rules say should be a pass, and it lost. 2) Grambling +34.5 was a bad beat on a good read, so no change there. No new lesson and no status changes today."
+ },
+ {
+  "id": "2026-12-18-daily",
+  "date": "2026-12-18",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 15-7 · ML 15-7 · POTD W · CLV +0.1 · Brier 0.190 vs mkt 0.184",
+  "summary": "No official plays Friday; the full board went 15-7 ATS (NBA 6-6, CBB 7-1, CFB 2-0) and 15-7 straight up.",
+  "went_well": "Bulls +13.5 and Kings +8.5 both won outright: the Spurs without Fox and a Pelicans team that's 4-11 at home were priced too high. Hornets +4.5 was right that OKC missing four rotation guys mattered, and LSU -7.5 held up once Skyy Clark was cleared; Little Rock +13.5 only got there late, so that one was lucky.",
+  "went_wrong": "Wolves -2.5 was the worst read: we leaned on Doncic's calf and the ratings, he played and dropped 42 again, and Minnesota lost by 15. Grizzlies +4.5 backed a team missing three starters and lost by 27, and the market was right on Pistons -1.5, Heat -10.5 (both L022 flips we faded) and Indiana -9.5.",
+  "improve": "1) Tag L006 on plays like Grizzlies +4.5 (backing a team missing three starters): it cleared the 2-pt bar but wasn't tagged, so L006 isn't getting tested where it applies. 2) L022 flips went 2-3 today (18-7 vs 7-17 without overall), so keep tagging every flip and keep it Testing; no new lesson and no status changes today."
  }
 ]

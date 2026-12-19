@@ -457,6 +457,16 @@
   "dk_odds": "-112",
   "fd_odds": "-110",
   "kalshi_odds": "-113",
+  "result": "W"
+ },
+ {
+  "id": "2026-12-19-potd",
+  "date": "2026-12-19",
+  "kind": "Pick of the day",
+  "pick": "CREI -4.5",
+  "dk_odds": "-111",
+  "fd_odds": "",
+  "kalshi_odds": "-122",
   "result": "pending"
  }
 ]
