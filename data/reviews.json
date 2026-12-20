@@ -582,5 +582,16 @@
   "went_well": "Bulls +13.5 and Kings +8.5 both won outright: the Spurs without Fox and a Pelicans team that's 4-11 at home were priced too high. Hornets +4.5 was right that OKC missing four rotation guys mattered, and LSU -7.5 held up once Skyy Clark was cleared; Little Rock +13.5 only got there late, so that one was lucky.",
   "went_wrong": "Wolves -2.5 was the worst read: we leaned on Doncic's calf and the ratings, he played and dropped 42 again, and Minnesota lost by 15. Grizzlies +4.5 backed a team missing three starters and lost by 27, and the market was right on Pistons -1.5, Heat -10.5 (both L022 flips we faded) and Indiana -9.5.",
   "improve": "1) Tag L006 on plays like Grizzlies +4.5 (backing a team missing three starters): it cleared the 2-pt bar but wasn't tagged, so L006 isn't getting tested where it applies. 2) L022 flips went 2-3 today (18-7 vs 7-17 without overall), so keep tagging every flip and keep it Testing; no new lesson and no status changes today."
+ },
+ {
+  "id": "2026-12-19-daily",
+  "date": "2026-12-19",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 13-18 · ML 24-7 · POTD W · CLV +0.0 · Brier 0.162 vs mkt 0.166",
+  "summary": "No official plays Saturday; the full board went 13-18 ATS (CBB 10-12, NBA 1-3, NFL 1-1, CFB 1-2) but 24-7 straight up. Of the 18 spread losses 1 was a bad beat (Hornets +4.5, up 12 in the second half and lost in OT), 3 lost by the hook (Butler -8.5, Arkansas +8.5, Washington +8.5) and the other 14 were real misses.",
+  "went_well": "The Big East and neutral-site dogs were right: Seton Hall +2.5, Syracuse +3.5 and South Carolina +5.5 all won outright, and Marquette -6.5, Ole Miss -4.5, Creighton -4.5 and Cincinnati -8.5 covered with room. Iowa +4 and San Diego State +4.5 also won outright, but Iowa's go-ahead TD was a fumble it fell on in the end zone and SDSU won by 1, so don't read too much into those two.",
+  "went_wrong": "Nuggets -6.5 was the worst read: the Lakers had no Doncic and still won by 8, and Auburn -6.5 lost by 14 to Wisconsin. The market was right on Seahawks -11.5 (won by 8), Kentucky over UNC (by 31), West Virginia over Wake and the big CBB dogs Quinnipiac +33.5 and Jacksonville +27.5, which lost by 68 and 45.",
+  "improve": "1) L012 lost again (Ohio State +6.5) and is now 8-18 with the lesson vs 15-10 without, so keep tagging every reverse-line-move flip so it reaches 50 and gets settled; no status change yet. 2) The 10+ point group went 1-5 today, but L003 is Dropped at 172-160 over 332 games, so one bad day isn't a reason to bring it back. No new lesson and no status changes today."
  }
 ]

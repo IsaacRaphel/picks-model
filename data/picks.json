@@ -467,6 +467,16 @@
   "dk_odds": "-111",
   "fd_odds": "",
   "kalshi_odds": "-122",
+  "result": "W"
+ },
+ {
+  "id": "2026-12-20-potd",
+  "date": "2026-12-20",
+  "kind": "Pick of the day",
+  "pick": "Celtics -6.5",
+  "dk_odds": "-116",
+  "fd_odds": "",
+  "kalshi_odds": "-117",
   "result": "pending"
  }
 ]
