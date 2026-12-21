@@ -161,8 +161,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <section class="tiles">
   <div class="tile"><div class="l">Against the spread (all games)</div><div class="n" id="t-ats">—</div><div class="s" id="t-ats-s">&nbsp;</div><div class="x" id="t-ats-x">Every game, forecast as data. Most are close calls.</div></div>
-  <div class="tile"><div class="l">Official plays</div><div class="n" id="t-ml">—</div><div class="s" id="t-ml-s">Tracked from Nov 13</div><div class="x">The 2 to 8 games a day where the model thinks it has a real edge. This record is the one that judges the model.</div></div>
-  <div class="tile"><div class="l">Top pick of the day</div><div class="n" id="t-top">—</div><div class="s">One best play per day</div><div class="x">The single most confident official play each day.</div></div>
+  <div class="tile"><div class="l">Official plays</div><div class="n" id="t-ml">—</div><div class="s" id="t-ml-s">Tracked from Nov 13</div><div class="x">The few games a day (at most 5, often none) where the model thinks it has a real edge. This record is the one that judges the model.</div></div>
+  <div class="tile"><div class="l">Top pick of the day</div><div class="n" id="t-top">—</div><div class="s">One best play per day</div><div class="x">The single most confident play each day, taken from the official plays when there are any.</div></div>
   <div class="tile"><div class="l">Moneyline (picked the winner)</div><div class="n" id="t-n">—</div><div class="s" id="t-days">&nbsp;</div><div class="x">Just picking who wins. Most picks are favorites, so a high % is expected. <a href="analysis.html" style="color:#1f7fb3">See if the win chances were accurate →</a></div></div>
 </section>
 
@@ -202,7 +202,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="card">
     <p class="muted" id="searchnote"></p>
     <div class="tablewrap"><table id="tbl"></table></div>
-    <p class="legend">Official play = one of the model's real plays for the day (edge of 1.5+ points and no red flags); every other game is still forecast and tracked as data. Model = the model's raw line or win chance before any lessons. A gray "Lesson test" tag means a lesson the model is testing changed the pick from what the raw number says, so the pick and the model line can point different ways on those games. Edge = how far the model's number is from the market on the picked side (0 when a lesson made the pick). "Not posted" means that book had no line when the data was collected.</p>
+    <p class="legend">Official play = one of the model's real plays for the day (a named reason the market may be off, an edge of 1.5+ points and no red flags; at most 5 a day); every other game is still forecast and tracked as data. Model = the model's raw line or win chance before any lessons. A gray "Lesson test" tag means a lesson the model is testing changed the pick from what the raw number says, so the pick and the model line can point different ways on those games. Edge = how far the model's number is from the market on the picked side (0 when a lesson made the pick). "Not posted" means that book had no line when the data was collected.</p>
   </div>
 </section>
 
@@ -223,7 +223,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="card">
     <h2>Every pick</h2>
     <div class="tablewrap"><table id="vs-tbl"></table></div>
-    <p class="legend">Line = DraftKings spread at the model's morning run for that game. Model's side = which team the model took on the spread in the same game. "Waiting on line" means the morning run hasn't logged the game yet.</p>
+    <p class="legend">Line = DraftKings spread at the model's morning run for that game. Model's side = which team the model took on the spread in the same game. "Waiting on line" means the morning run hasn't logged the game yet. Picks from Dec 15 aren't graded because the model didn't run that day (out of credits).</p>
   </div>
 </section>
 
@@ -373,6 +373,11 @@ let I=[];
 function findGame(p){
   return G.find(g=>{if(g.date!==p.date)return false;const ab=g.id.split('-').slice(4,6);return ab.some(a=>p.team.includes(a))&&(!(p.opp||[]).length||ab.some(a=>p.opp.includes(a)));});
 }
+function finalPts(g){
+  const parts=(g.final||'').split(',');if(parts.length!==2)return null;
+  const n=parts.map(t=>{const m=t.trim().match(/(\d+)\s*$/);return m?+m[1]:null;});
+  return n[0]==null||n[1]==null?null:{away:n[0],home:n[1]};
+}
 function gradeIsaac(p){
   const g=findGame(p);const out={g,line:null,side:null,res:null,agree:null};
   if(!g)return out;
@@ -381,21 +386,19 @@ function gradeIsaac(p){
   else{const f=g.features||{};let mh=f.mkt_line_home;
     if(mh==null){const m=(g.dk_spread||'').match(/^(.*?)\s*([+-]\d+(?:\.\d+)?)/);if(m){const t=m[1].trim(),v=+m[2];mh=(t===g.home_name||t===ab[1])?v:(t===g.away_name||t===ab[0])?-v:null;}}
     if(mh!=null)out.line=out.side==='home'?mh:-mh;}
+  const sc=finalPts(g);
+  const mine=sc?(out.side==='home'?sc.home:sc.away):null,theirs=sc?(out.side==='home'?sc.away:sc.home):null;
   if(p.bet==='ml'){if(g.ml_side)out.agree=g.ml_side===out.side;
-    const fm=(g.final||'').match(/^(\S+)\s+(\d+),\s*(\S+)\s+(\d+)/);
-    if(p.result)out.res=p.result;else if(fm){const sc={};sc[fm[1]]=+fm[2];sc[fm[3]]=+fm[4];const mine=p.team.find(t=>t in sc),opp=Object.keys(sc).find(k=>k!==mine);if(mine&&opp)out.res=sc[mine]>sc[opp]?'W':'L';}
+    if(p.result)out.res=p.result;else if(sc)out.res=mine>theirs?'W':mine<theirs?'L':'P';
     return out;}
   if(g.spread_side)out.agree=g.spread_side===out.side;
   if(p.result){out.res=p.result;return out;}
-  const fm=(g.final||'').match(/^(\S+)\s+(\d+),\s*(\S+)\s+(\d+)/);
-  if(fm&&out.line!=null){const sc={};sc[fm[1]]=+fm[2];sc[fm[3]]=+fm[4];
-    const mine=p.team.find(t=>t in sc),opp=Object.keys(sc).find(k=>k!==mine);
-    if(mine&&opp){const d=sc[mine]-sc[opp]+out.line;out.res=d>0?'W':d<0?'L':'P';}}
+  if(sc&&out.line!=null){const d=mine-theirs+out.line;out.res=d>0?'W':d<0?'L':'P';}
   return out;
 }
 function vsBox(title,a,aLab,b,bLab){
   const box=el('div','vsbox');box.append(el('div','l',title));
-  [[aLab,a],[bLab,b]].forEach(([lab,r])=>{if(!r)return;const row=el('div','vsrow');row.append(el('span',null,lab));const v=el('span');v.append(el('b',null,r.s));v.append(el('span','pc',r.pct!=null?'  '+r.pct.toFixed(1)+'%':'  no results yet'));row.append(v);box.append(row);});
+  [[aLab,a],[bLab,b]].forEach(([lab,r])=>{if(!r)return;const row=el('div','vsrow');row.append(el('span',null,lab));const v=el('span');v.append(el('b',null,r.s));v.append(el('span','pc',r.pct!=null?'  '+r.pct.toFixed(1)+'%':'  none on these days'));row.append(v);box.append(row);});
   return box;
 }
 function drawIsaac(){
@@ -416,9 +419,9 @@ function drawIsaac(){
   rows.forEach(r=>{
     const tr=el('tr');tr.append(el('td','nw',fmtDay(r.p.date)));tr.append(el('td','hide-sm nw',r.p.kind));
     const pk=el('td','pk',r.p.pick);if(r.g)pk.append(el('span','ctx',r.g.matchup));tr.append(pk);
-    {const td=el('td','nw');if(r.p.bet==='ml')td.textContent='Moneyline';else if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
+    {const td=el('td','nw');if(r.p.no_model)cellNA(td,'None');else if(r.p.bet==='ml')td.textContent='Moneyline';else if(r.line!=null)td.textContent=(r.line>0?'+':'')+r.line;else cellNA(td,'Waiting on line');tr.append(td);}
     {const td=el('td','nw');if(r.p.no_model)cellNA(td,'No model run (out of credits)');else if(r.agree===null)cellNA(td,r.p.date<new Date().toISOString().slice(0,10)&&!r.g?'Not on the model\'s slate':'Not logged yet');else{td.append(el('span',r.agree?'agree':'disagree',r.agree?'Agrees':'Disagrees'));const mp=r.p.bet==='ml'?(r.g.ml_pick?r.g.ml_pick+' ML':''):r.g.spread_pick;if(mp)td.append(el('span','ctx','Model: '+mp));}tr.append(td);}
-    tr.append(resCell(r.res));tb.append(tr);
+    if(r.p.no_model&&!r.res){const td=el('td');cellNA(td,'Not graded');tr.append(td);}else if(!r.res&&r.g&&r.g.spread_result&&r.g.spread_result!=='pending'){const td=el('td');cellNA(td,'Can\'t grade');tr.append(td);}else tr.append(resCell(r.res));tb.append(tr);
   });
   t.append(tb);
 }
