@@ -223,7 +223,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="card">
     <h2>Every pick</h2>
     <div class="tablewrap"><table id="vs-tbl"></table></div>
-    <p class="legend">Line = DraftKings spread at the model's morning run for that game. Model's side = which team the model took on the spread in the same game. "Waiting on line" means the morning run hasn't logged the game yet. Picks from Dec 15 aren't graded because the model didn't run that day (out of credits).</p>
+    <p class="legend">Line = DraftKings spread at the model's morning run for that game. Model's side = which team the model took on the spread in the same game. "Waiting on line" means the morning run hasn't logged the game yet.</p>
   </div>
 </section>
 
@@ -403,8 +403,8 @@ function vsBox(title,a,aLab,b,bLab){
 }
 function drawIsaac(){
   const tiles=$('vs-tiles'),t=$('vs-tbl');if(!tiles)return;tiles.replaceChildren();t.replaceChildren();
-  const rows=I.map(p=>({p,...gradeIsaac(p)})).sort((a,b)=>a.p.date<b.p.date?1:a.p.date>b.p.date?-1:(a.p.kind==='Pick of the day'?-1:1));
-  const dset=new Set(I.map(p=>p.date));
+  const rows=I.filter(p=>!p.no_model).map(p=>({p,...gradeIsaac(p)})).filter(r=>r.g||r.p.date>=new Date().toISOString().slice(0,10)).sort((a,b)=>a.p.date<b.p.date?1:a.p.date>b.p.date?-1:(a.p.kind==='Pick of the day'?-1:1));
+  const dset=new Set(I.filter(p=>!p.no_model).map(p=>p.date));
   const iP=rec(rows.filter(r=>r.p.kind==='Pick of the day').map(r=>r.res));
   const mP=rec(P.filter(x=>x.kind==='Pick of the day'&&dset.has(x.date)).map(x=>x.result));
   const iA=rec(rows.map(r=>r.res));
