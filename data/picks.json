@@ -477,6 +477,16 @@
   "dk_odds": "-116",
   "fd_odds": "",
   "kalshi_odds": "-117",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-21-potd",
+  "date": "2026-12-21",
+  "kind": "Pick of the day",
+  "pick": "Utah State -8.5",
+  "dk_odds": "-107",
+  "fd_odds": "-120",
+  "kalshi_odds": "-117",
   "result": "pending"
  }
 ]
