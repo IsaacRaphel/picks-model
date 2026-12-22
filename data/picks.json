@@ -487,6 +487,16 @@
   "dk_odds": "-107",
   "fd_odds": "-120",
   "kalshi_odds": "-117",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-22-potd",
+  "date": "2026-12-22",
+  "kind": "Pick of the day",
+  "pick": "Penn State +1.5",
+  "dk_odds": "-122",
+  "fd_odds": "",
+  "kalshi_odds": "-117",
   "result": "pending"
  }
 ]
