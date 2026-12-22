@@ -3,7 +3,7 @@
   "id": "2026-12-21-changes-week-of-dec-21",
   "date": "2026-12-21",
   "title": "What changed this week (Dec 21-27)",
-  "summary": "Lessons that clearly fail now get dropped sooner and turned into new lessons, and official plays are a little less strict. The data is in the weekly review; this note is just the changes.",
+  "summary": "Lessons that clearly fail now get dropped sooner and turned into new lessons, official plays are a little less strict, and the model now digs through all its data every week and adjusts itself. The data is in the weekly review; this note is just the changes.",
   "sections": [
    {
     "h": "Dropping bad lessons sooner",
@@ -29,6 +29,15 @@
     "h": "Win chances",
     "p": [
      "The weekly forecast check showed the model is overconfident when it gives a team a 60-80% chance. The morning run now keeps those win chances closer to the market's unless it has a specific reason."
+    ]
+   },
+   {
+    "h": "A weekly data dive",
+    "p": [
+     "I asked the model to go back through all 993 graded games and look for anything useful. Most single factors didn't predict much better than the market, which says the market is very good. A few things stood out, though.",
+     "Injury adjustments were the biggest changes the model made, about 1.7 points on average, but they moved the line the right way only 48% of the time. Teams on hot streaks covered only 44% of the time. Home favorites of 3.5 points or less, and NBA home favorites of 8 or more, both covered under 45%.",
+     "So the model now caps injury adjustments at about a point unless it's a star or a starting QB, stops adding points for hot streaks, and starts testing six new lessons built from these findings, each at 0-0. These came from searching past games, so they have to prove themselves on new ones.",
+     "Every Monday, the review now does this dive again on all the data. It can add up to three new lessons, says which adjustments should count more or less, and gives the morning run one line of guidance to follow that week."
     ]
    },
    {
