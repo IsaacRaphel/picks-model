@@ -1,5 +1,45 @@
 [
  {
+  "id": "2026-12-21-changes-week-of-dec-21",
+  "date": "2026-12-21",
+  "title": "What changed this week (Dec 21-27)",
+  "summary": "Lessons that clearly fail now get dropped sooner and turned into new lessons, and official plays are a little less strict. The data is in the weekly review; this note is just the changes.",
+  "sections": [
+   {
+    "h": "Dropping bad lessons sooner",
+    "p": [
+     "Before, a lesson had to reach 50 picks before it could be dropped. That meant a lesson that was clearly hurting us kept getting used. One reverse-line-move lesson went 8-19 while the picks it replaced went 16-10.",
+     "Now a lesson is dropped after 20 picks if it's clearly losing: either its best realistic win rate is under 50%, or it's losing to the picks it replaced by 5 or more. Lessons that are doing well still need 50 picks to be kept, so the bar to keep one is still high."
+    ]
+   },
+   {
+    "h": "New lessons from failed ones",
+    "p": [
+     "When a lesson fails, the nightly run now looks at why, using the games it changed, and writes one new lesson the data points to. That could be the opposite rule, a narrower version, or a condition that explains the miss.",
+     "Every new lesson starts at 0-0 and only counts games from that day on. It never borrows the old lesson's record. If a failure was just noise, or the new rule would just be what the model already does, it doesn't add a fake lesson."
+    ]
+   },
+   {
+    "h": "Official plays a little less strict",
+    "p": [
+     "After the stricter rules on Dec 13, the model made one official play in eight days, so there was almost nothing to learn from. The minimum edge dropped from 1.5 to 1 point, since 1-2 point edges have been the best group. A lesson that's clearly beating the picks it replaced can now count as a reason. It's still at most 5 a day, and a ratings gap alone still doesn't count."
+    ]
+   },
+   {
+    "h": "Win chances",
+    "p": [
+     "The weekly forecast check showed the model is overconfident when it gives a team a 60-80% chance. The morning run now keeps those win chances closer to the market's unless it has a specific reason."
+    ]
+   },
+   {
+    "h": "For SAC v1",
+    "p": [
+     "Lessons with 15 or more picks that are beating the picks they replaced can now go into SAC v1 as inputs, and the fitting decides how much each one counts. Dropped lessons, and why they failed, go in the SAC v1 write-up. New follow-up lessons won't have enough games by Dec 23, so they're being tested for v2."
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-14-changes-week-of-dec-8",
   "date": "2026-12-14",
   "title": "What changed this week (Dec 8-14)",
