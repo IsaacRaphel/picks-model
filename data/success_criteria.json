@@ -1,0 +1,47 @@
+{
+ "name": "SAC v1 success criteria (pre-registered)",
+ "registered_at": "2026-12-23T01:50:00-05:00",
+ "registered_before": "the first game of the test week (Dec 24, 2026); no test-week game had been played",
+ "by": "Isaac Raphel",
+ "design": {
+  "train_through": "2026-12-23",
+  "test_week": "2026-12-24 to 2026-12-30",
+  "build": "2026-12-31",
+  "rule": "The test week is used once, only to pick a few pre-declared settings (shrinkage strengths, the SAC Score cutoff, the win-chance blend). Inputs and design are not changed after seeing it. Every version tried is counted and reported."
+ },
+ "criteria": [
+  {
+   "id": "accuracy",
+   "test": "On the test week, v1's average miss on the final margin is no worse than the Vegas line's on the same games.",
+   "when": "test week"
+  },
+  {
+   "id": "win_chances",
+   "test": "On the test week, v1's win chances score at least as well as the market's (Brier skill score vs the market of 0 or higher).",
+   "when": "test week"
+  },
+  {
+   "id": "sac_score",
+   "test": "Games with a higher SAC Score cover more often than games with a lower one. If they don't on the test week, there are no official plays until the score proves itself on new games.",
+   "when": "test week, then ongoing"
+  },
+  {
+   "id": "clv",
+   "test": "Over v1's first 100 official plays, the average closing-line value on real closing lines is above 0.",
+   "when": "after launch"
+  },
+  {
+   "id": "win_rate",
+   "test": "Long run, official plays beat the 52.4% break-even. Hoped-for rate: 55%. Proving 55% at 99% one-sided confidence takes about 2,008 official plays, n = (2.33 x 0.5 / (0.55 - 0.524))^2, so this is judged over a long time, and closing-line value is the early scorecard.",
+   "when": "long run",
+   "expected_win_rate": 0.55,
+   "plays_needed": 2008
+  }
+ ],
+ "fallback": "If v1's line misses by more than the Vegas line on the test week, v1 launches as the Vegas line plus only the rules with real evidence, and the site says so.",
+ "honest_notes": [
+  "The test week is the holiday week and will likely be about 100-150 games, so one week can't prove a win rate; it mainly checks forecast quality.",
+  "A practice run on Dec 14-21 (54 versions tried, all inside the training window) informed the design.",
+  "Phase 1 (Nov 2 - Dec 30) was a testing phase: every game got a pick and rules were changed on purpose, so its record measures experiments, not v1."
+ ]
+}

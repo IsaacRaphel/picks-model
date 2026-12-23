@@ -163,6 +163,8 @@ table.vs{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px;backg
 .grade b{font-family:var(--serif);font-size:21px;color:#16324a}.grade b.bad{color:#b0503f}.grade b.good{color:#2f7d3c}
 .grade small{font-size:12.5px;color:#5f666e;line-height:1.4}
 @media(max-width:560px){.step{grid-template-columns:28px 1fr;gap:10px}.step .sn{width:26px;height:26px;font-size:13px}.vs td,.vs th{padding:6px 5px;font-size:13px}}
+.locked{margin-top:12px;padding:10px 14px;background:#fff;border:1.5px solid #16324a;font-size:14.5px;color:#1e3246}
+.locked a{color:#1f7fb3}
 .calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin-top:14px}
 @media(max-width:560px){.calc{grid-template-columns:1fr}}
 .calc label{display:flex;flex-direction:column;font-size:13px;color:#3f4f63;gap:4px}
@@ -459,10 +461,11 @@ ul.qs li:before{content:"?";position:absolute;left:13px;top:8px;color:#b0503f;fo
 <section class="sheet wrap narrow" id="s11">
   <div class="tag">11 · THE TEST</div>
   <h2>How I'll judge it</h2>
-  <p>The Nov 2 to Dec 30 record was a testing phase. Every game got a pick, and rules changed on purpose to see what fails. v1 is different: it gets written down once, then judged on games it has never seen. Before the test week, I'm writing down what success means:</p>
+  <p>The Nov 2 to Dec 30 record was a testing phase. Every game got a pick, and rules changed on purpose to see what fails. v1 is different: it gets written down once, then judged on games it has never seen.</p><div class="locked"><b>Locked in Dec 23, 1:50am ET</b>, before the first test-week game. These are the only things that count, and they can't be changed after the fact. <a href="https://github.com/IsaacRaphel/picks-model/blob/main/data/success_criteria.json">See the dated file &rarr;</a></div>
   <ul class="checks">
     <li>Its line misses final scores by no more than Vegas's line does.</li>
     <li>Its win chances score at least as well as the market's (Brier score).</li>
+    <li>Higher SAC Scores cover more often than lower ones. If not, no official plays until the score proves itself.</li>
     <li>Over its first 100 official plays, the line moves its way on average (positive closing-line value). That's the fastest honest scorecard.</li>
     <li>Long run, beating 52.4%. Proving even 55% would take about 2,000 official plays, so the record gets reported honestly the whole way.</li>
   </ul>
