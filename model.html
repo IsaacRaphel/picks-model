@@ -93,7 +93,7 @@ tbody tr.main:hover td,tbody tr.main:hover + tr.sub td{background:rgba(34,79,106
 .rev p{font-size:14px;color:#1e3246;margin-top:5px;line-height:1.55}
 .rev p b{color:#224f6a;font-weight:600}
 .st{font-size:11.5px;font-weight:700;padding:2px 8px;border-radius:999px;white-space:nowrap}
-.st-Keep{color:#3a9a4a;background:rgba(95,189,100,.12)}.st-Testing{color:var(--blue);background:rgba(84,183,232,.12)}.st-Dropped{color:#4f5b68;background:rgba(118,118,118,.12)}
+.st-Keep{color:#3a9a4a;background:rgba(95,189,100,.12)}.st-Testing{color:var(--blue);background:rgba(84,183,232,.12)}.st-Dropped{color:#4f5b68;background:rgba(118,118,118,.12)}.st-Guardrail{color:#224f6a;background:rgba(34,79,106,.08)}
 .legend{font-size:12.5px;color:var(--dim);margin-top:10px}
 footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--dim);font-size:13.5px;margin-top:40px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
@@ -209,7 +209,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="tab-lessons" hidden>
   <div class="card">
     <h2>Hypotheses the model is testing</h2>
-    <p class="muted">Repeated mistakes become lessons, and each one is tracked on the picks it changed. Because many lessons are tested at once, some will look good by luck, so the bar is strict: a lesson needs at least 50 picks, has to beat the 52.4% break-even in a one-sided binomial test that survives a Benjamini-Hochberg multiple-testing correction, and can't have negative closing line value. Until then it stays "Testing," no matter how good the record looks. The 95% range shows how uncertain each record still is. <a href="method.html#stats" style="color:#1f7fb3">How the tests work →</a></p>
+    <p class="muted">Repeated mistakes become lessons, and each one is tracked on the picks it changed. Because many lessons are tested at once, some will look good by luck, so the bar is strict: a lesson needs at least 50 picks, has to beat the 52.4% break-even in a one-sided binomial test that survives a Benjamini-Hochberg multiple-testing correction, and can't have negative closing line value. Until then it stays "Testing," no matter how good the record looks. The 95% range shows how uncertain each record still is. <a href="method.html#stats" style="color:#1f7fb3">How the tests work →</a> <b>Guardrail</b> marks a "don't do X" rule that has never actually changed a pick, so there's nothing to test; it stays on file and goes back to Testing if it ever changes one.</p>
     <div class="tablewrap"><table id="lessons"></table></div>
   </div>
 </section>
@@ -339,7 +339,7 @@ function drawTable(){
 function drawLessons(){
   const t=$('lessons');t.replaceChildren();
   const rows=L.filter(x=>x.status&&x.status!=='Setup');
-  const order={Keep:0,Testing:1,Dropped:2};
+  const order={Keep:0,Testing:1,Guardrail:2,Dropped:3};
   rows.sort((a,b)=>(order[a.status]??3)-(order[b.status]??3)||(a.id<b.id?-1:1));
   const thead=el('thead'),hr=el('tr');['ID','Hypothesis','Applies to','Status','Record','Win % (95% range)','Progress'].forEach(h=>hr.append(el('th',h==='Applies to'?'hide-sm':null,h)));thead.append(hr);t.append(thead);
   const tb=el('tbody');

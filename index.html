@@ -373,7 +373,7 @@ Promise.all([
   const w=graded.filter(g=>g.spread_result==='W').length, l=graded.filter(g=>g.spread_result==='L').length;
   document.getElementById('st-games').textContent=graded.length.toLocaleString();
   if(w+l){document.getElementById('st-ats').textContent=(100*w/(w+l)).toFixed(1)+'%';const ci=wilson(w,w+l);document.getElementById('st-ci').textContent='95% range '+Math.round(100*ci[0])+'–'+Math.round(100*ci[1])+'% · break-even 52.4%';}
-  document.getElementById('st-lessons').textContent=lessons.filter(x=>x.status&&x.status!=='Setup').length;
+  document.getElementById('st-lessons').textContent=lessons.filter(x=>x.status&&x.status!=='Setup'&&x.status!=='Guardrail').length;
   const last=graded.map(g=>g.date).sort().pop();
   if(last){const d=new Date(last+'T12:00:00');document.getElementById('dl-upd').textContent='Data through '+d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'});
     document.getElementById('st-asof').textContent='Through '+d.toLocaleDateString('en-US',{month:'short',day:'numeric',year:'numeric'})+'.'+' Record is '+w+'-'+l+'. The 95% range shows how much this could move by luck alone: until it sits fully above 52.4%, there is no evidence of an edge yet.';}
