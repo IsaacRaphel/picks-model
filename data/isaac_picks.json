@@ -226,5 +226,281 @@
   ],
   "line": null,
   "result": null
+ },
+ {
+  "id": "2026-12-24-isaac-nfl-phi",
+  "date": "2026-12-24",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Eagles spread",
+  "bet": "spread",
+  "team": [
+   "PHI"
+  ],
+  "opp": [
+   "HOU"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-25-isaac-nfl-gb",
+  "date": "2026-12-25",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Packers spread",
+  "bet": "spread",
+  "team": [
+   "GB"
+  ],
+  "opp": [
+   "CHI"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-25-isaac-nfl-den",
+  "date": "2026-12-25",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Broncos spread",
+  "bet": "spread",
+  "team": [
+   "DEN"
+  ],
+  "opp": [
+   "BUF"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-25-isaac-nfl-sea",
+  "date": "2026-12-25",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Seahawks spread",
+  "bet": "spread",
+  "team": [
+   "SEA"
+  ],
+  "opp": [
+   "LAR",
+   "LA"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-tb",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Buccaneers spread",
+  "bet": "spread",
+  "team": [
+   "TB"
+  ],
+  "opp": [
+   "ATL"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-cin",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Bengals spread",
+  "bet": "spread",
+  "team": [
+   "CIN"
+  ],
+  "opp": [
+   "IND"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-mia",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Dolphins spread",
+  "bet": "spread",
+  "team": [
+   "MIA"
+  ],
+  "opp": [
+   "LAC"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-min",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Vikings spread",
+  "bet": "spread",
+  "team": [
+   "MIN"
+  ],
+  "opp": [
+   "WAS",
+   "WSH"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-no",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Saints spread",
+  "bet": "spread",
+  "team": [
+   "NO"
+  ],
+  "opp": [
+   "ARI"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-nyj",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Jets spread",
+  "bet": "spread",
+  "team": [
+   "NYJ"
+  ],
+  "opp": [
+   "NE"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-pit",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Steelers spread",
+  "bet": "spread",
+  "team": [
+   "PIT"
+  ],
+  "opp": [
+   "CAR"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-cle",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Browns spread",
+  "bet": "spread",
+  "team": [
+   "CLE"
+  ],
+  "opp": [
+   "BAL"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-ten",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Titans spread",
+  "bet": "spread",
+  "team": [
+   "TEN"
+  ],
+  "opp": [
+   "LV",
+   "LVR"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-kc",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Chiefs spread",
+  "bet": "spread",
+  "team": [
+   "KC"
+  ],
+  "opp": [
+   "SF"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-27-isaac-nfl-jax",
+  "date": "2026-12-27",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Jaguars spread",
+  "bet": "spread",
+  "team": [
+   "JAX",
+   "JAC"
+  ],
+  "opp": [
+   "DAL"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-28-isaac-nfl-det",
+  "date": "2026-12-28",
+  "sent_at": "2026-12-23T01:03:00-05:00",
+  "kind": "Play",
+  "league": "NFL",
+  "pick": "Lions spread",
+  "bet": "spread",
+  "team": [
+   "DET"
+  ],
+  "opp": [
+   "NYG"
+  ],
+  "line": null,
+  "result": null
  }
 ]
