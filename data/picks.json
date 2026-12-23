@@ -497,6 +497,16 @@
   "dk_odds": "-122",
   "fd_odds": "",
   "kalshi_odds": "-117",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-23-potd",
+  "date": "2026-12-23",
+  "kind": "Pick of the day",
+  "pick": "HOU -6.5",
+  "dk_odds": "-112",
+  "fd_odds": "-108",
+  "kalshi_odds": "+113",
   "result": "pending"
  }
 ]

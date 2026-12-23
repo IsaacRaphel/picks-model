@@ -631,5 +631,16 @@
   "went_well": "Bucks +15.5, Pacers +10.5 and Suns +9.5 all covered and beat the closing number (the Spurs line fell 4 points once Wembanyama and Vassell were ruled out). Hornets +2.5 and Iowa +2.5 won outright, and the CBB dogs getting 26.5 to 36.5 (Le Moyne, VMI, Northern Arizona, Detroit Mercy) all covered, though those lean more on the number than on a sharp read.",
   "went_wrong": "Utah State -8.5 was a bad read: the strength-of-schedule case against George Washington fell apart in a 20-1 GW run, and Chiefs -10.5 lost outright to a backup QB on a windy night. The market was right that short-handed Memphis and Orlando were still much better (Pelicans +3.5 and Kings +10.5 both lost big), and the late-night CBB dogs (Florida A&M, Prairie View, Cleveland State, The Citadel, Lindenwood, Northern Illinois) all got run over.",
   "improve": "1) Lean on the new L025 Injury cap: we backed teams against short-handed Memphis and Orlando and both still won by double digits, so don't give a team more than about a point for the other side's injuries unless it's a top player. No other status changes today besides L012."
+ },
+ {
+  "id": "2026-12-22-daily",
+  "date": "2026-12-22",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 9-11 · ML 18-2 · POTD L · CLV +0.2 · Brier 0.082 vs mkt 0.086",
+  "summary": "No official plays Tuesday; the full board went 9-11 ATS (NBA 2-1, CBB 7-9, CFB 0-1) and 18-2 straight up, with an average CLV of +0.2 on 13 real closes. None of the 11 spread losses were bad beats: 6 were blowouts past big numbers, 2 were close losses (Raptors by 7, Creighton by 6), 2 were the market being right and 1 was a bad read. No lesson was dropped or added today.",
+  "went_well": "Pistons +2.5 was the right read on a game where both teams were short-handed: Detroit won outright by 10 and beat the closing number by a point, which was also a win for the L022 flip off the Thunder. Mavericks -1.5 covered easily once Golden State sat Curry, Draymond and Horford, and the big CBB dogs Sacred Heart, Indiana State, Louisiana, FDU, Marist, Houston Christian and Western Michigan all covered, though those lean more on the number than on a sharp read.",
+  "went_wrong": "Penn State +1.5 was a bad read: the model had this neutral-site game as a coin flip, but Penn State went cold and didn't score over the last 4:17 while BJ Ranson hit seven threes. The market was right on Villanova and SMU, the two road-dog flips from the new L026 rule (Providence +1.5 lost by 9, Oklahoma +2.5 lost by 22), and the CBB dogs getting 26.5 to 29.5 against UCLA, Ole Miss, Syracuse, Michigan State and Arkansas all got blown out.",
+  "improve": "1) Keep testing L026 as written: it's 0-2 after one night while the home favorites it passed on went 2-0, which is way too small to judge, and the drop rules will catch it if it stays behind its without record."
  }
 ]
