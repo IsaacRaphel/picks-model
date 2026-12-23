@@ -226,7 +226,7 @@
   "lesson": "In CBB, don't use L011 to flip a model underdog lean onto the favorite; keep the model's dog side when its edge is under 2 points, or pass, and save the L011 flip for the NBA/NFL.",
   "league": "CBB",
   "situation": "CBB dog-to-favorite flip",
-  "status": "Testing",
+  "status": "Guardrail",
   "picks": 39,
   "wins": 25,
   "losses": 13,
@@ -235,7 +235,7 @@
   "without_wins": 25,
   "without_losses": 13,
   "without_pushes": 0,
-  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Dec 23 recount: 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed."
+  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Dec 23 recount: 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its wins and losses have always matched the picks it replaced, so it has never changed a pick (the one push is a game the without count skipped), and the L011 flip it guards against was dropped Nov 30."
  },
  {
   "id": "L017",
@@ -243,7 +243,7 @@
   "lesson": "In CBB games with a spread of 20+, when the rating line (Torvik/KenPom) is 5+ points short of the favorite's number, don't let L010 shrink the edge into laying the full chalk; take the dog only if L004's bar and a specific reason are met, otherwise pass.",
   "league": "CBB",
   "situation": "Big CBB chalk vs ratings",
-  "status": "Testing",
+  "status": "Guardrail",
   "picks": 49,
   "wins": 26,
   "losses": 23,
@@ -252,7 +252,7 @@
   "without_wins": 26,
   "without_losses": 23,
   "without_pushes": 0,
-  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Dec 23 recount: 26-23 (53%), 95% range 39-66%, p=0.52, with lesson 26-23 vs without 26-23, avg CLV +0.5 on 35, 49/50 picks needed."
+  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Dec 23 recount: 26-23 (53%), 95% range 39-66%, p=0.52, with lesson 26-23 vs without 26-23, avg CLV +0.5 on 35, 49/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick, and the L010 and L004 rules it refers to have both been dropped."
  },
  {
   "id": "L018",
@@ -260,7 +260,7 @@
   "lesson": "When our spread side is the opposite of the side the ratings line (features.rating_line vs the market number) favors, require a specific, stated reason the ratings are wrong, or pass.",
   "league": "All",
   "situation": "Pick against ratings side",
-  "status": "Testing",
+  "status": "Guardrail",
   "picks": 16,
   "wins": 6,
   "losses": 10,
@@ -269,7 +269,7 @@
   "without_wins": 6,
   "without_losses": 10,
   "without_pushes": 0,
-  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Dec 23 recount: 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed."
+  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Dec 23 recount: 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick; it works as a 'state your reason' check, not a tested edge."
  },
  {
   "id": "L019",
