@@ -9,6 +9,7 @@
     "h": "The record",
     "p": [
      "SAC has now forecast and graded 1,023 games across the NFL, NBA, college football and college basketball since November 2. Against the spread it's 509-513-1 (49.8%). That's below the 52.4% a bettor needs to break even, and well inside the range pure luck could produce. After a strong first week (57%), it has hovered near .500 every week since.",
+     "It helps to know what this phase was for. SAC made a pick on every game, not just the ones it liked, and rules were changed on purpose to test ideas, including ones that were expected to fail. The goal was to learn what works, not to post the best record, and the failures taught as much as the wins.",
      "That isn't a failure. It's the first real lesson: the betting market is extremely good, and a model built from ratings plus hand-picked adjustments doesn't beat it."
     ]
    },
@@ -92,6 +93,13 @@
      "Injury adjustments were the biggest changes the model made, about 1.7 points on average, but they moved the line the right way only 48% of the time. Teams on hot streaks covered only 44% of the time. Home favorites of 3.5 points or less, and NBA home favorites of 8 or more, both covered under 45%.",
      "So the model now caps injury adjustments at about a point unless it's a star or a starting QB, stops adding points for hot streaks, and starts testing six new lessons built from these findings, each at 0-0. These came from searching past games, so they have to prove themselves on new ones.",
      "Every Monday, the review now does this dive again on all the data. It can add up to three new lessons, says which adjustments should count more or less, and gives the morning run one line of guidance to follow that week."
+    ]
+   },
+   {
+    "h": "A practice run and more data (Dec 23)",
+    "p": [
+     "I filled in rest days, recent form and schedule data for 222 older NBA and NFL games from full-league results. Every score matched what I had logged. With that data, the hot-streak pattern got weaker overall, though it still shows up in the NBA.",
+     "I also ran the whole SAC v1 process once as a practice, training on games through Dec 13 and testing on Dec 14-21. The real test week was not touched. What it showed (keep the moves from the Vegas line small, and use the market's win chances) went into the Dec 31 build."
     ]
    },
    {

@@ -210,7 +210,7 @@ header.hero{padding:44px 0 56px!important}
 <header class="hero"><div class="wrap">
   <div class="dateline"><span>Research project</span><span>Phase 1: data collection for SAC v1</span><span id="dl-upd">Updated daily</span><span class="beta">Beta</span></div>
   <div class="sacname sactop">SAC Model<span>Signals · Adjustments · Calibration</span></div>
-  <div class="v1goal" role="note"><div class="v1top"><b>Current goal: SAC v1</b><span>Build date: Dec 31, 2026</span><span class="v1cd" data-v1cd></span></div><p>Everything on this site right now is building toward one thing: SAC v1. Since November, every game has been logged with the same inputs, compared with the market and graded. On December 31 that data gets fit into one written formula, with its own version for each sport. Then v1 runs on new games without any changes, which is the real test. Until then, the picks and records here are the data-collection phase, not the finished model. <a href="#plan">How v1 will be built →</a></p></div>
+  <div class="v1goal" role="note"><div class="v1top"><b>Current goal: SAC v1</b><span>Build date: Dec 31, 2026</span><span class="v1cd" data-v1cd></span></div><p>Everything on this site right now is building toward one thing: SAC v1. Since November, every game has been logged with the same inputs, compared with the market and graded. On December 31 that data gets fit into one written formula, with its own version for each sport. Then v1 runs on new games without any changes, which is the real test. Until then, the picks and records here are a testing phase, not the finished model. <a href="#plan">How v1 will be built →</a></p><div class="v1fx"><div class="fxlab">The SAC v1 formula <span data-fxstate>· launching Dec 31</span></div><div class="fx" role="img" aria-label="v1 line equals the market line plus the sum of each weight times its signal"><span class="g">v1 line <span class="op">=</span> market line</span><span class="op">+</span><span class="g"><span class="sig">&Sigma;</span> (weight &times; signal)</span></div><p class="fxnote">Start from the Vegas line. Each signal, like road team, rest or schedule crunch, nudges it only by what it earned on past games, and most nudges are tiny. The SAC Score is how far the final number lands from Vegas, on a 0&ndash;5 scale.</p><div class="fxw" data-fxw hidden></div></div></div>
   <div class="herogrid">
     <div class="herotext">
       <h1>Can a disciplined model find where markets misprice outcomes?</h1>
@@ -234,7 +234,7 @@ header.hero{padding:44px 0 56px!important}
     <div class="stat"><div class="n" id="st-lessons">—</div><div class="l">Hypotheses being tested</div></div>
     <div class="stat"><div class="n">3</div><div class="l">Sportsbooks compared</div></div>
   </div>
-  <div class="phaselab">Data-collection phase (Nov 2 – Dec 30): these numbers are the baseline forecasts, not SAC v1.</div>
+  <div class="phaselab">Testing phase (Nov 2 – Dec 30): every game got a pick, not just the ones the model liked, and rules were changed on purpose to see what works and what fails. These numbers measure those experiments, not SAC v1, and the failures were part of the point.</div>
   <div class="asof" id="st-asof"></div>
 </div></header>
 
@@ -382,5 +382,6 @@ Promise.all([
 
 </script>
 <script>(function(){var t=Date.UTC(2026,11,31,13,30),d=Math.ceil((t-Date.now())/864e5);document.querySelectorAll('[data-v1cd]').forEach(function(e){e.textContent=d>1?d+' days to go':d===1?'1 day to go':'Built - now testing on new games';});})();</script>
+<script>(function(){fetch('data/formula_v1.json').then(function(r){return r.ok?r.json():null}).then(function(f){if(!f||!f.inputs)return;document.querySelectorAll('[data-fxstate]').forEach(function(e){e.textContent='\u00b7 built '+(f.built||'');});var ins=f.inputs.filter(function(x){return x&&x.name&&(typeof x.share==='number'||typeof x.coefficient==='number');}).map(function(x){var s=typeof x.share==='number'?(x.share>1?x.share:x.share*100):null;return {n:x.name,s:s,c:x.coefficient};}).sort(function(a,b){return (b.s!=null?b.s:Math.abs(b.c))-(a.s!=null?a.s:Math.abs(a.c));}).slice(0,8);if(!ins.length)return;document.querySelectorAll('[data-fxw]').forEach(function(b){b.innerHTML=ins.map(function(x){var v=x.s!=null?Math.round(x.s)+'% of influence':(x.c>0?'+':'')+x.c.toFixed(2);var d=document.createElement('div');var n=document.createElement('span');n.textContent=x.n;var bb=document.createElement('b');bb.textContent=v;d.appendChild(n);d.appendChild(bb);return d.outerHTML;}).join('');b.hidden=false;});}).catch(function(){});})();</script>
 </body>
 </html>
