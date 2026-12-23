@@ -1,0 +1,99 @@
+{
+ "note": "v1 dry run, Dec 23 2026. Trained on games through Dec 13, tested once on Dec 14-21 (practice week; the real validation week Dec 24-30 was not touched). Model: market line + ridge-shrunk adjustments; shrinkage picked by 3-fold time-series CV inside training. Variants tried: 27 per run x 2 runs (before and after backfill) = 54.",
+ "before_backfill": {
+  "variants": 18,
+  "best": {
+   "pool": false,
+   "lam": 3.0,
+   "lamL": null
+  },
+  "weights": {
+   "hot": -0.01939653635527596,
+   "crunch": -0.10264420858979444,
+   "rest": 0.006033791956753376,
+   "keyout": -0.049758158391711195,
+   "rgap": -0.012066694540588079,
+   "mgap": -0.012946961380970826,
+   "homefav": -0.05550327922189539,
+   "home": -0.3698672973240094,
+   "smallhf": -0.5398186323345955,
+   "nbabig": 0.03136906975864146,
+   "pub": 0.012541880046109634,
+   "move": -0.0028450299449669612
+  },
+  "test": {
+   "n": 175,
+   "mae_mkt": 10.389,
+   "mae_v1": 10.369,
+   "w": 89,
+   "l": 86,
+   "pct": 50.9
+  },
+  "test1": {
+   "n": 175,
+   "mae_mkt": 10.389,
+   "mae_v1": 10.369,
+   "w": 4,
+   "l": 8,
+   "pct": 33.3
+  },
+  "brier": {
+   "mkt": 0.1548608375,
+   "sac": 0.156795,
+   "v1": 0.1557399961740008,
+   "n": 160
+  },
+  "wc": [
+   0.0,
+   0.15
+  ]
+ },
+ "after_backfill": {
+  "variants": 27,
+  "best": {
+   "pool": false,
+   "lam": 3.0,
+   "lamL": null
+  },
+  "weights": {
+   "hot": -0.014054236300215243,
+   "crunch": -0.11966364812952224,
+   "rest": 0.06119283726929561,
+   "keyout": -0.047912996362501924,
+   "rgap": -0.010915689910970501,
+   "mgap": -0.011787988614938424,
+   "homefav": -0.05426280036800203,
+   "home": -0.38276772729019454,
+   "smallhf": -0.5304772453111922,
+   "nbabig": 0.040883000554799105,
+   "pub": 0.014047175053075367,
+   "move": -0.004314119698004508
+  },
+  "test": {
+   "n": 175,
+   "mae_mkt": 10.389,
+   "mae_v1": 10.364,
+   "w": 92,
+   "l": 83,
+   "pct": 52.6
+  },
+  "test1": {
+   "n": 175,
+   "mae_mkt": 10.389,
+   "mae_v1": 10.364,
+   "w": 7,
+   "l": 7,
+   "pct": 50.0
+  },
+  "brier": {
+   "mkt": 0.1548608375,
+   "sac": 0.156795,
+   "v1": 0.15567090604487432,
+   "n": 160
+  },
+  "wc": [
+   0.0,
+   0.15
+  ]
+ }
+}
