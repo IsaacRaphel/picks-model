@@ -81,10 +81,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .bp{padding-bottom:10px}
 .bphead{position:relative;padding:40px 20px 6px}
 .sheetno,.tag{font-family:var(--monof);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#1f7fb3}
-.bphead h1{margin-top:8px;font-size:clamp(30px,4.6vw,44px)}
-.stamp{position:absolute;right:20px;top:34px;transform:rotate(8deg);border:2px solid #b0503f;color:#b0503f;font-family:var(--monof);font-weight:600;font-size:18px;letter-spacing:.18em;text-align:center;padding:6px 12px;line-height:1.1}
-.stamp small{font-size:10px;letter-spacing:.14em}
-@media(max-width:560px){.stamp{position:static;display:inline-block;margin-bottom:10px;transform:rotate(-3deg)}}
+.tblock{float:right;width:244px;margin:4px 0 14px 24px;border:1.5px solid #16324a;background:#fff;display:grid;grid-template-columns:1fr 1fr}
+.tblock div{padding:6px 9px;border-right:1px solid #c9d6e2;border-bottom:1px solid #c9d6e2;display:flex;flex-direction:column;gap:1px}
+.tblock div:nth-child(2n){border-right:0}.tblock div:nth-last-child(-n+2){border-bottom:0}
+.tblock span{font-family:var(--monof);font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:#5f666e}
+.tblock b{font-size:13px;font-weight:600;color:#16324a}
+.tblock .st b{color:#1f7fb3}
+@media(max-width:700px){.tblock{float:none;width:100%;max-width:340px;margin:4px 0 14px}}
+.toc2{clear:both}
+.bphead h1{margin-top:8px;font-size:clamp(30px,4.6vw,44px);line-height:1.12}
 .sheet{position:relative;background-color:#fff;background-image:linear-gradient(rgba(31,127,179,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,127,179,.07) 1px,transparent 1px);background-size:22px 22px;border:1px solid #c9d6e2;padding:24px 28px 26px;margin-top:22px;max-width:780px}
 .sheet:before,.sheet:after{content:"";position:absolute;width:14px;height:14px;border:2px solid #1f7fb3}
 .sheet:before{left:-1px;top:-1px;border-right:0;border-bottom:0}.sheet:after{right:-1px;bottom:-1px;border-left:0;border-top:0}
@@ -139,6 +144,25 @@ table.ledger{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5p
 @media(max-width:640px){.two{grid-template-columns:1fr}}
 .gauge svg{width:100%;height:auto;background:#fff}
 .gauge .gl{font-family:var(--monof);font-size:12px;fill:#3f4f63}.gauge .gv{font-family:var(--serif);font-size:26px;font-weight:600;fill:#16324a}.gauge .gn{font-family:var(--monof);font-size:10.5px;fill:#5f666e}
+.step{display:grid;grid-template-columns:34px 1fr;gap:12px;margin-top:16px}
+.step .sn{width:30px;height:30px;border:1.5px solid #1f7fb3;color:#1f7fb3;font-family:var(--monof);font-weight:600;display:flex;align-items:center;justify-content:center;background:#fff}
+.step.final .sn{background:#1f7fb3;color:#fff}
+.step h3{font-size:16.5px;margin:3px 0 2px;color:#16324a}
+.step .sb>p:first-of-type{margin-top:4px}
+table.vs{width:100%;border-collapse:collapse;margin-top:8px;font-size:14px;background:#fff}
+.vs th{font-family:var(--monof);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#5f666e;text-align:left;padding:6px 8px;border-bottom:1.5px solid #16324a;font-weight:500}
+.vs td{padding:7px 8px;border-bottom:1px solid #e3e8ee;color:#1e3246}
+.vs td:first-child{color:#3f4f63}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{background:#fff;border:1px solid #d5dbe3;padding:5px 9px;font-size:13px;color:#3f4f63}
+.chips b{font-family:var(--monof);font-weight:500;color:#16324a;margin-left:4px}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:#c9d6e2;border:1px solid #c9d6e2;margin-top:12px}
+@media(max-width:600px){.grade{grid-template-columns:1fr}}
+.grade div{background:#fff;padding:10px 12px;display:flex;flex-direction:column;gap:2px}
+.grade span{font-family:var(--monof);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#5f666e}
+.grade b{font-family:var(--serif);font-size:21px;color:#16324a}.grade b.bad{color:#b0503f}.grade b.good{color:#2f7d3c}
+.grade small{font-size:12.5px;color:#5f666e;line-height:1.4}
+@media(max-width:560px){.step{grid-template-columns:28px 1fr;gap:10px}.step .sn{width:26px;height:26px;font-size:13px}.vs td,.vs th{padding:6px 5px;font-size:13px}}
 .calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin-top:14px}
 @media(max-width:560px){.calc{grid-template-columns:1fr}}
 .calc label{display:flex;flex-direction:column;font-size:13px;color:#3f4f63;gap:4px}
@@ -174,12 +198,12 @@ ul.qs li:before{content:"?";position:absolute;left:13px;top:8px;color:#b0503f;fo
 </div></nav>
 <main class="bp">
 <header class="bphead wrap narrow">
-  <div class="stamp" aria-hidden="true">DRAFT<br><small>not final</small></div>
-  <div class="sheetno">SHEET 00 · SAC v1 · REV. DEC 23</div>
+  <div class="tblock" aria-label="Drawing details"><div><span>Project</span><b>SAC v1</b></div><div><span>Drawing</span><b>Blueprint</b></div><div class="st"><span>Status</span><b>Draft &middot; not final</b></div><div><span>Revision</span><b>Dec 23, 2026</b></div><div><span>Build</span><b>Dec 31, 2026</b></div><div><span>Drawn by</span><b>I. Raphel</b></div></div>
+  <div class="sheetno">SAC Model &middot; working drawings</div>
   <h1>SAC v1, coming together</h1>
   <p class="sub">The blueprint: where my head's at on the formula, how the pieces would fit, and why. Nothing here is locked. The real build is Dec 31, and the data gets the final say. Until then, everything here is a plan that can change.</p>
   <div class="toc2">
-    <a href="#s1">The one line</a><a href="#s2">Why start at Vegas</a><a href="#s3">The signals</a><a href="#s4">The weights</a><a href="#s5">Four sports</a><a href="#s6">Worked example</a><a href="#s7">SAC Score</a><a href="#s8">Win chance</a><a href="#s9">Try it</a><a href="#s10">Picks</a><a href="#s11">How I'll judge it</a><a href="#s12">Still deciding</a>
+    <a href="#s1">The one line</a><a href="#s2">Why start at Vegas</a><a href="#s3">The signals</a><a href="#s4">The weights</a><a href="#s5">Four sports</a><a href="#s6">Worked example</a><a href="#s6b">A real game</a><a href="#s7">SAC Score</a><a href="#s8">Win chance</a><a href="#s9">Try it</a><a href="#s10">Picks</a><a href="#s11">How I'll judge it</a><a href="#s12">Still deciding</a>
   </div>
 </header>
 
@@ -302,6 +326,70 @@ ul.qs li:before{content:"?";position:absolute;left:13px;top:8px;color:#b0503f;fo
     <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f7fb3"/></marker></defs>
   </svg>
   <p>So v1 would have the home team by 1.8 while Vegas says 3. That's a lean to the road team at +3. A 1.2-point gap sounds small, but in the practice run it was near the top of what v1 ever produced in the NBA, which is where the next number comes in.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s6b">
+  <div class="tag">06B · CASE FILE</div>
+  <h2>A real game, run through the draft: Knicks at Cavaliers, Dec 21</h2>
+  <p>This game was played after the practice run's training cutoff, so the draft weights never saw it. I picked it because a lot of signals are switched on, not because of how it ended.</p>
+
+  <div class="step"><div class="sn">1</div><div class="sb">
+    <h3>What we knew before tip-off</h3>
+    <table class="vs">
+      <tr><th></th><th>Knicks (road)</th><th>Cavaliers (home)</th></tr>
+      <tr><td>Games in the last 7 days</td><td>3</td><td>4</td></tr>
+      <tr><td>Days of rest</td><td>3</td><td>1 (back-to-back)</td></tr>
+      <tr><td>Last-5 scoring margin</td><td>+1.8</td><td>&minus;0.2</td></tr>
+      <tr><td>Key players out</td><td>1 (Jalen Brunson)</td><td>0</td></tr>
+      <tr><td>Vegas line</td><td colspan="2">Cavaliers &minus;2.5 (FanDuel) &middot; market win chance: Cavs 55%</td></tr>
+    </table>
+  </div></div>
+
+  <div class="step"><div class="sn">2</div><div class="sb">
+    <h3>Turn it into signals (home minus road)</h3>
+    <div class="chips"><span>Schedule crunch <b>4 &minus; 3 = +1</b></span><span>Rest <b>1 &minus; 3 = &minus;2</b></span><span>Hot form <b>&minus;0.2 &minus; 1.8 = &minus;2.0</b></span><span>Key players out <b>0 &minus; 1 = &minus;1</b></span><span>Small home favorite <b>yes = 1</b></span><span>Home favorite <b>yes = +1</b></span></div>
+  </div></div>
+
+  <div class="step"><div class="sn">3</div><div class="sb">
+    <h3>Multiply each signal by its weight</h3>
+    <table class="ledger">
+      <tr><td>Home edge (NBA)</td><td>Cavs at home</td><td class="n">&minus;0.38</td></tr>
+      <tr><td>Small home favorite</td><td>1 &times; &minus;0.53</td><td class="n">&minus;0.53</td></tr>
+      <tr><td>Home favorite</td><td>+1 &times; &minus;0.054</td><td class="n">&minus;0.05</td></tr>
+      <tr><td>Schedule crunch</td><td>+1 &times; &minus;0.12</td><td class="n">&minus;0.12</td></tr>
+      <tr><td>Rest</td><td>&minus;2 &times; +0.061</td><td class="n">&minus;0.12</td></tr>
+      <tr><td>Hot form</td><td>&minus;2.0 &times; &minus;0.014</td><td class="n">+0.03</td></tr>
+      <tr><td>Key players out</td><td>&minus;1 &times; &minus;0.048</td><td class="n">+0.05</td></tr>
+      <tr class="tot"><td>Total nudge</td><td>toward the Knicks</td><td class="n">&minus;1.13</td></tr>
+    </table>
+    <p class="cap">Notice how small the Brunson line is (+0.05). The data says Vegas already moves the line for injuries, so v1 barely adds anything for them.</p>
+  </div></div>
+
+  <div class="step"><div class="sn">4</div><div class="sb">
+    <h3>The v1 number</h3>
+    <p>v1 margin = 2.5 (Vegas: Cavs by 2.5) &minus; 1.13 = <b>Cavs by 1.4</b>. That's a v1 line of Cavs &minus;1.4 against a Vegas line of &minus;2.5, so the lean is <b>Knicks +2.5</b>.</p>
+  </div></div>
+
+  <div class="step"><div class="sn">5</div><div class="sb">
+    <h3>SAC Score and the double-check</h3>
+    <p>Gap = 1.13 points. SAC Score = 5 &times; 1.13 &divide; 1.31 = <b>4.3</b>. That's above 2.5, so it would go through the recheck before it could be an official play. The recheck asks one question: does Vegas know something v1 doesn't? Here, Brunson being out was public news, which is exactly the kind of thing that makes a big gap suspicious.</p>
+  </div></div>
+
+  <div class="step"><div class="sn">6</div><div class="sb">
+    <h3>Win chance</h3>
+    <p>v1: &Phi;(1.37 &divide; 13.7) = <b>54%</b> Cavs. Market: <b>55%</b> Cavs. Basically the same call, which is what I'd expect most of the time.</p>
+  </div></div>
+
+  <div class="step final"><div class="sn">7</div><div class="sb">
+    <h3>What happened, and how it grades</h3>
+    <p><b>Cavaliers 107, Knicks 100.</b> Cleveland won by 7, more than the 2.5, so Knicks +2.5 <b>loses</b>. Sam Merrill hit 8 threes on the back end of Cleveland's back-to-back.</p>
+    <div class="grade">
+      <div><span>Pick vs the line</span><b class="bad">Loss</b><small>Knicks +2.5, lost by 7</small></div>
+      <div><span>Closing line value</span><b class="good">+1.0</b><small>Line closed Cavs &minus;1.5, so we got the better number</small></div>
+      <div><span>Win chance (Brier)</span><b>0.21 vs 0.20</b><small>Cavs won; the market's 55% scored a hair better than v1's 54%</small></div>
+    </div>
+    <p>So the scorecard I trust most (the line moved toward the pick) liked it, and the scoreboard didn't. One game is noise in either direction, which is why v1 gets judged on hundreds of games, not one.</p>
+  </div></div>
 </section>
 
 <section class="sheet wrap narrow" id="s7">
