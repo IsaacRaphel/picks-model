@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SAC v1, coming together | SAC Model by Isaac Raphel</title>
+<meta name="description" content="The blueprint for SAC v1: the formula, the signals, how weights are earned, a worked example and a draft calculator. Work in progress, not final.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+:root{--bg:#f9f9ff;--panel:#ffffff;--line:#dfe3ea;--text:#16324a;--muted:#3f4f63;--dim:#5f666e;--green:#3a9a4a;--blue:#1f7fb3;--purple:#224f6a}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:"IBM Plex Sans",system-ui,sans-serif;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.narrow{max-width:740px}
+nav{position:sticky;top:0;z-index:10;background:rgba(249,249,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.brand{font-weight:700;text-decoration:none}.brand span{color:var(--green)}
+.navlinks{display:flex;gap:22px;font-size:14px;color:var(--muted);align-items:center}.navlinks a{text-decoration:none}.navlinks a:hover,.navlinks a.on{color:var(--text)}
+.navlinks a.navbtn{color:#fff;background:linear-gradient(90deg,#1f7fb3,#224f6a);padding:7px 14px;border-radius:8px;font-weight:600}
+@media(max-width:700px){.hide-sm{display:none}}
+header{padding:44px 0 10px}
+h1{font-size:clamp(28px,4.5vw,40px);letter-spacing:-.025em;font-weight:800}
+.sub{color:var(--muted);margin-top:8px}
+.toc{display:flex;flex-direction:column;gap:8px;margin-top:22px}
+.toc a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none}
+.toc a:hover{border-color:#b9c3cf}
+.toc .d{font-size:12.5px;color:var(--dim)}.toc .t{font-weight:600}
+article{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:28px;margin-top:22px}
+article .d{font-size:13px;color:var(--dim)}
+article h2{font-size:clamp(22px,3.4vw,28px);letter-spacing:-.02em;line-height:1.2;margin:4px 0 10px}
+article .sum{color:var(--muted);font-size:16px;border-left:3px solid var(--purple);padding-left:14px;margin-bottom:8px}
+article h3{font-size:17px;margin:22px 0 6px}
+article p{color:#1e3246;font-size:15.5px;margin-top:10px}
+footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--dim);font-size:13.5px;margin-top:40px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+/* nav-fix */
+.brand,.navlinks a{white-space:nowrap}
+@media(max-width:700px){.navlinks{gap:14px}.hide-sm{display:none}}
+/* nav-v2 */
+.navlinks{gap:6px!important}
+.navlinks a{padding:6px 12px;border-radius:8px;color:var(--muted);text-decoration:none}
+.navlinks a:hover{color:var(--text);background:rgba(34,79,106,.04)}
+.navlinks a.on{color:#16324a;background:linear-gradient(90deg,rgba(84,183,232,.22),rgba(34,79,106,.22));box-shadow:inset 0 0 0 1px rgba(34,79,106,.35)}
+@media(max-width:560px){.brand{display:none}nav .wrap{justify-content:center}.navlinks{gap:2px!important}.navlinks a{padding:6px 7px;font-size:13px}}
+/* nav-v3 */
+@media(max-width:560px){.navlinks a.navbtn{margin:0 2px}.navlinks .arr{display:none}}
+.navlinks a.navbtn{color:#fff!important;font-weight:600;background:linear-gradient(90deg,#1f7fb3,#224f6a)!important;box-shadow:0 0 0 1px rgba(34,79,106,.5),0 4px 18px rgba(34,79,106,.35)!important;margin:0 4px}
+.navlinks a.navbtn:hover{filter:brightness(1.12)}
+.navlinks a.navbtn.on{box-shadow:0 0 0 2px rgba(84,183,232,.6),0 4px 18px rgba(34,79,106,.45)!important}
+.m h2{font-size:22px;letter-spacing:-.015em;margin:34px 0 8px;scroll-margin-top:72px}
+.m p,.m li{color:#1e3246;font-size:15.5px}
+.m p{margin-top:10px}
+.m ul{margin:10px 0 0 20px}.m li{margin-top:6px}
+.m b{color:var(--text)}
+.m a{color:#1f7fb3}
+.m code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:13px;background:#16324a;border:1px solid var(--line);border-radius:5px;padding:1px 5px}
+.m table{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.m td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top;color:#1e3246}
+.m td:first-child{color:var(--muted);white-space:nowrap;width:1%}
+.toc2{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.toc2 a{font-size:13.5px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--text);background:rgba(34,79,106,.03)}
+.toc2 a:hover{border-color:rgba(34,79,106,.6)}
+/* nav-v4 */
+.navlinks .short{display:none}
+@media(max-width:560px){.navlinks .long{display:none}.navlinks .short{display:inline}.navlinks{gap:0!important}.navlinks a{padding:6px 5px!important;font-size:12.5px!important}.navlinks a.navbtn{margin:0 3px!important}}
+@media(max-width:380px){.navlinks a{padding:6px 4px!important;font-size:12px!important}}
+.dlrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.dl{font:600 14px "IBM Plex Sans",system-ui,sans-serif;color:#16324a;background:#fff;border:1px solid #16324a;border-radius:4px;padding:8px 14px;cursor:pointer;text-decoration:none}
+.m a.dl{color:#16324a}
+.dl:hover{background:#16324a;color:#fff!important}
+.dlmeta{font-size:13px!important;color:var(--dim)!important}
+.m code{background:#eef1f5!important;color:#16324a!important;font-family:"IBM Plex Mono",ui-monospace,monospace}
+.m table.dict td:first-child{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12.5px;white-space:normal;width:34%}
+</style>
+<link rel="stylesheet" href="assets/site.css">
+<style>
+.bp{padding-bottom:10px}
+.bphead{position:relative;padding:40px 20px 6px}
+.sheetno,.tag{font-family:var(--monof);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#1f7fb3}
+.bphead h1{margin-top:8px;font-size:clamp(30px,4.6vw,44px)}
+.stamp{position:absolute;right:20px;top:34px;transform:rotate(8deg);border:2px solid #b0503f;color:#b0503f;font-family:var(--monof);font-weight:600;font-size:18px;letter-spacing:.18em;text-align:center;padding:6px 12px;line-height:1.1}
+.stamp small{font-size:10px;letter-spacing:.14em}
+@media(max-width:560px){.stamp{position:static;display:inline-block;margin-bottom:10px;transform:rotate(-3deg)}}
+.sheet{position:relative;background-color:#fff;background-image:linear-gradient(rgba(31,127,179,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(31,127,179,.07) 1px,transparent 1px);background-size:22px 22px;border:1px solid #c9d6e2;padding:24px 28px 26px;margin-top:22px;max-width:780px}
+.sheet:before,.sheet:after{content:"";position:absolute;width:14px;height:14px;border:2px solid #1f7fb3}
+.sheet:before{left:-1px;top:-1px;border-right:0;border-bottom:0}.sheet:after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+@media(max-width:560px){.sheet{padding:18px 16px 20px;margin-left:12px;margin-right:12px}}
+.sheet h2{font-size:clamp(21px,3vw,26px);margin:6px 0 4px}
+.sheet p{font-size:15.5px;line-height:1.65;color:#1e3246;margin-top:10px}
+.sheet .cap{font-size:13px;color:#5f666e;margin-top:8px}
+.sheet .aside{font-size:14px;color:#3f4f63;border-left:3px solid #c9d6e2;padding-left:12px}
+.fxbig{display:flex;flex-wrap:wrap;align-items:flex-start;gap:14px 12px;margin:18px 0 6px;padding:18px 16px;background:#fff;border:1px dashed #9db6cc}
+.fxbig .term{display:grid}
+.fxbig .m1{font-family:var(--serif);font-weight:600;font-size:clamp(20px,2.7vw,26px);color:#16324a;white-space:nowrap;border-bottom:2px solid #c9d6e2;padding-bottom:4px}
+.fxbig .hl .m1{border-bottom-color:#1f7fb3}
+.fxbig .lab{font-family:var(--monof);font-size:11px;line-height:1.4;color:#3f4f63;margin-top:6px;letter-spacing:.02em;width:0;min-width:100%}
+.fxbig .op{font-family:var(--serif);font-size:clamp(20px,2.7vw,26px);color:#5f666e;padding-top:0}
+.bars{margin-top:14px;display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:96px 1fr 76px;align-items:center;gap:10px;font-size:14px}
+.bar .bt{background:#eef2f6;height:16px;position:relative}.bar .bt i{position:absolute;left:0;top:0;bottom:0;background:#9aa6b2}.bar .bt i.acc{background:#1f7fb3}
+.bar b{font-family:var(--monof);font-weight:500;font-size:13px;text-align:right}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+@media(max-width:600px){.parts{grid-template-columns:1fr}}
+.part{background:#fff;border:1px solid #d5dbe3;padding:10px 12px}
+.part .pn{font-weight:600;font-size:14.5px;color:#16324a}
+.part code{display:block;margin-top:4px;font-family:var(--monof);font-size:12px;color:#224f6a;background:#f3f6f9;padding:3px 6px;white-space:normal}
+.pr{font-size:13px;margin-top:6px;color:#3f4f63}
+.pr:before{margin-right:6px}.pr.down:before{content:"\25BC";color:#b0503f}.pr.up:before{content:"\25B2";color:#3a9a4a}.pr.flat:before{content:"\25CF";color:#9aa6b2}
+.legend{font-size:13px!important;color:#5f666e!important}.legend .down{color:#b0503f}.legend .up{color:#3a9a4a}.legend .flat{color:#9aa6b2}
+.eq{margin-top:14px;padding:14px 16px;background:#f7f9fc;border-left:3px solid #1f7fb3;font-family:var(--serif);font-size:17px;color:#16324a;overflow-x:auto}
+.eq>div:first-child:not(.eqline){font-family:var(--monof);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:#5f666e;margin-bottom:4px}
+.eqline{font-size:clamp(15px,2.2vw,19px);line-height:1.9}
+.eqline .pl{white-space:nowrap}
+.keys{display:grid;gap:8px;margin-top:12px;font-size:14.5px;color:#1e3246}
+.keys div{padding-left:12px;border-left:2px solid #d5dbe3}
+.shrink{margin-top:18px;background:#fff;border:1px dashed #9db6cc;padding:14px 16px}
+.tag.sm{font-size:10.5px}
+.shrink label{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:14.5px;margin-top:8px}
+.shrink input{flex:1;min-width:180px;accent-color:#1f7fb3}
+.sbar{height:18px;background:#eef2f6;margin-top:10px;position:relative}.sbar i{position:absolute;left:0;top:0;bottom:0;background:#1f7fb3;transition:width .15s}
+.fam{margin-top:16px;display:grid;gap:12px;justify-items:center}
+.fam .hub{border:2px solid #1f7fb3;background:#fff;padding:10px 18px;text-align:center;font-weight:600;color:#16324a}
+.fam .hub small{display:block;font-weight:400;font-family:var(--monof);font-size:11px;color:#3f4f63}
+.fam .kids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;width:100%;position:relative;padding-top:16px;border-top:1px dashed #9db6cc}
+@media(max-width:600px){.fam .kids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.kid{background:#fff;border:1px solid #d5dbe3;padding:10px;display:flex;flex-direction:column;gap:2px;font-size:13px;color:#3f4f63}
+.kid b{font-size:15px;color:#16324a}
+table.ledger{width:100%;border-collapse:collapse;margin-top:14px;font-size:14.5px;background:#fff}
+.ledger td{padding:8px 10px;border-bottom:1px solid #e3e8ee;color:#1e3246}
+.ledger td:nth-child(2){color:#5f666e;font-size:13.5px}
+.ledger td.n{text-align:right;font-family:var(--monof);white-space:nowrap}
+.ledger tr.tot td{border-top:2px solid #16324a;border-bottom:0;font-weight:600;color:#16324a}
+.nl{width:100%;height:auto;margin-top:12px;background:#fff}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px;align-items:center}
+@media(max-width:640px){.two{grid-template-columns:1fr}}
+.gauge svg{width:100%;height:auto;background:#fff}
+.gauge .gl{font-family:var(--monof);font-size:12px;fill:#3f4f63}.gauge .gv{font-family:var(--serif);font-size:26px;font-weight:600;fill:#16324a}.gauge .gn{font-family:var(--monof);font-size:10.5px;fill:#5f666e}
+.calc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 16px;margin-top:14px}
+@media(max-width:560px){.calc{grid-template-columns:1fr}}
+.calc label{display:flex;flex-direction:column;font-size:13px;color:#3f4f63;gap:4px}
+.calc input,.calc select{font:500 15px var(--monof);padding:7px 9px;border:1px solid #9db6cc;background:#fff;color:#16324a;border-radius:0}
+.cout{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;background:#c9d6e2;border:1px solid #c9d6e2;margin-top:16px}
+@media(max-width:600px){.cout{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cout div{background:#fff;padding:10px 12px;display:flex;flex-direction:column}
+.cout span{font-family:var(--monof);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;color:#5f666e}
+.cout b{font-family:var(--serif);font-size:21px;color:#16324a;margin-top:2px}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.flow .st{flex:1 1 140px;background:#fff;border:1px solid #d5dbe3;padding:10px 12px;font-size:14px;color:#16324a}
+.flow .st:last-child{border:2px solid #1f7fb3}
+.flow .ar{color:#1f7fb3;font-size:18px}
+@media(max-width:560px){.flow .ar{transform:rotate(90deg);width:100%;text-align:center}}
+ul.checks,ul.qs{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:8px}
+ul.checks li,ul.qs li{font-size:15px;color:#1e3246;padding:8px 12px 8px 34px;background:#fff;border:1px solid #e3e8ee;position:relative}
+ul.checks li:before{content:"\2610";position:absolute;left:12px;top:7px;color:#1f7fb3;font-size:16px}
+ul.qs li:before{content:"?";position:absolute;left:13px;top:8px;color:#b0503f;font-family:var(--monof);font-weight:600}
+</style>
+
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="index.html">SAC Model<small class="byline">by Isaac Raphel</small></a>
+  <div class="navlinks">
+    <a href="index.html">Overview</a>
+    <a href="model.html" class="navbtn">Live model<span class="arr"> →</span></a>
+    <a href="analysis.html">Analysis</a>
+    <a href="map.html"><span class="long">Model map</span><span class="short">Map</span></a>
+    <a href="method.html"><span class="long">Methodology</span><span class="short">Method</span></a>
+    <a href="notes.html">Notes</a>
+  </div>
+</div></nav>
+<main class="bp">
+<header class="bphead wrap narrow">
+  <div class="stamp" aria-hidden="true">DRAFT<br><small>not final</small></div>
+  <div class="sheetno">SHEET 00 · SAC v1 · REV. DEC 23</div>
+  <h1>SAC v1, coming together</h1>
+  <p class="sub">The blueprint: where my head's at on the formula, how the pieces would fit, and why. Nothing here is locked. The real build is Dec 31, and the data gets the final say. Until then, everything here is a plan that can change.</p>
+  <div class="toc2">
+    <a href="#s1">The one line</a><a href="#s2">Why start at Vegas</a><a href="#s3">The signals</a><a href="#s4">The weights</a><a href="#s5">Four sports</a><a href="#s6">Worked example</a><a href="#s7">SAC Score</a><a href="#s8">Win chance</a><a href="#s9">Try it</a><a href="#s10">Picks</a><a href="#s11">How I'll judge it</a><a href="#s12">Still deciding</a>
+  </div>
+</header>
+
+<section class="sheet wrap narrow" id="s1">
+  <div class="tag">01 · THE ONE LINE</div>
+  <h2>The whole model, in one line</h2>
+  <div class="fxbig" role="img" aria-label="v1 margin equals Vegas margin plus the home edge for that sport plus the sum of each weight times its signal">
+    <div class="term"><div class="m1">v1 margin</div><div class="lab">what v1 thinks the home team wins by</div></div>
+    <div class="op">=</div>
+    <div class="term"><div class="m1">Vegas margin</div><div class="lab">the starting point: the market's number</div></div>
+    <div class="op">+</div>
+    <div class="term"><div class="m1">h<sub>sport</sub></div><div class="lab">home edge, one per sport</div></div>
+    <div class="op">+</div>
+    <div class="term hl"><div class="m1">&Sigma; w<sub>k</sub> &middot; x<sub>k</sub></div><div class="lab">each signal &times; the points it earned</div></div>
+  </div>
+  <p>Everything in my notation is from the home team's view. If Vegas has the home team at &minus;3, the Vegas margin is +3 (home by 3). The v1 line is the same number flipped: a v1 margin of +1.8 means a v1 line of &minus;1.8.</p>
+  <p class="aside">Why margins instead of lines: lines are negative when the home team is favored, so the signs flip every time you add something. Margins keep it simple. Positive always means "better for the home team."</p>
+</section>
+
+<section class="sheet wrap narrow" id="s2">
+  <div class="tag">02 · THE FOUNDATION</div>
+  <h2>Why I'd start at Vegas</h2>
+  <p>Over 1,022 games, I compared three ways of predicting the final margin. Vegas missed by the least. My old model and the public ratings both did worse, so it makes sense to build on the market instead of against it.</p>
+  <div class="bars" role="img" aria-label="Average miss on the final margin: Vegas 10.36 points, old SAC line 10.56, ratings only 10.97">
+    <div class="bar"><span class="bl">Vegas</span><span class="bt"><i class="acc" style="width:94.4%"></i></span><b>10.36 pts</b></div>
+    <div class="bar"><span class="bl">My old line</span><span class="bt"><i style="width:96.2%"></i></span><b>10.56 pts</b></div>
+    <div class="bar"><span class="bl">Ratings only</span><span class="bt"><i style="width:100%"></i></span><b>10.97 pts</b></div>
+  </div>
+  <p class="cap">Average miss on the final margin, 810 graded games with all three lines, Nov 13 to Dec 21. Lower is better. Bars start at zero.</p>
+  <p>That's humbling, and it's the point of the testing phase. So the plan is for v1 to only move off the Vegas number when a signal has earned it, and usually by less than a point.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s3">
+  <div class="tag">03 · THE PARTS</div>
+  <h2>The signals (the x's)</h2>
+  <p>A signal is one number measured before tip-off. Every one is written as home minus road, so a positive number means "more of this for the home team." The weight then decides whether more of it helps or hurts. Here's the shortlist I'm thinking about, with what the data says so far:</p>
+  <div class="parts">
+    <div class="part"><div class="pn">Small home favorite</div><code>1 if home is favored by 3.5 or less, else 0</code><div class="pr down">Home side covered 45.6% (125 games)</div></div>
+    <div class="part"><div class="pn">Schedule crunch</div><code>home games in last 7 days &minus; road games</code><div class="pr down">Fresher team covered 18-10 at 2+ game gaps</div></div>
+    <div class="part"><div class="pn">Hot form</div><code>home last-5 margin &minus; road last-5 margin</code><div class="pr down">Hotter team 45.8% overall; NBA 43.8%, NFL 55%</div></div>
+    <div class="part"><div class="pn">Rest</div><code>home days of rest &minus; road days</code><div class="pr flat">Weak so far (CBB 53% at 2+ days)</div></div>
+    <div class="part"><div class="pn">Home favorite / dog</div><code>+1 if home favored, &minus;1 if home is the dog</code><div class="pr down">Home favorites covered 46.4%</div></div>
+    <div class="part"><div class="pn">Big NBA home favorite</div><code>1 if NBA home team favored by 8+</code><div class="pr down">Covered 41.7% (72 games)</div></div>
+    <div class="part"><div class="pn">Key players out</div><code>home key players out &minus; road</code><div class="pr flat">About zero link. Vegas prices injuries</div></div>
+    <div class="part"><div class="pn">Ratings gap</div><code>ratings line &minus; Vegas line</code><div class="pr flat">About zero link. Vegas knows the ratings</div></div>
+    <div class="part"><div class="pn">Public betting</div><code>% of bets on the home team</code><div class="pr flat">Fading the public: 48%</div></div>
+    <div class="part"><div class="pn">Line movement</div><code>opening line &minus; current line</code><div class="pr flat">Small, unclear</div></div>
+    <div class="part"><div class="pn">Proven lessons</div><code>1 if a lesson like L022 applies</code><div class="pr up">L022: 23-11 vs 10-20 without it</div></div>
+    <div class="part"><div class="pn">+ about 15 more</div><code>travel, altitude, weather, QB change, Kalshi vs books&hellip;</code><div class="pr flat">Most will probably end up near zero</div></div>
+  </div>
+  <p class="legend"><span class="down">&#9660;</span> the home side did worse than the line &nbsp; <span class="up">&#9650;</span> it helped &nbsp; <span class="flat">&#9679;</span> no clear effect yet. None of these are proven. With this many patterns tested, some will look good by luck.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s4">
+  <div class="tag">04 · THE MATH</div>
+  <h2>The weights (the w's): how they'd be earned</h2>
+  <p>I don't pick the weights by hand. The idea is to fit them on every past game at once, choosing the weights that best predict how much the home team beat or missed the Vegas line, with a penalty that keeps them small.</p>
+  <div class="eq">
+    <div>minimize over h, w:</div>
+    <div class="eqline">&Sigma;<sub>games</sub> ( r<sub>i</sub> &minus; h<sub>s</sub> &minus; &Sigma;<sub>k</sub> w<sub>s,k</sub> x<sub>i,k</sub> )<sup>2</sup> <span class="pl">+ &lambda; &Sigma;<sub>k</sub> ( w<sub>k</sub> &minus; prior<sub>k</sub> )<sup>2</sup></span> <span class="pl">+ &lambda;<sub>s</sub> &Sigma;<sub>s,k</sub> ( w<sub>s,k</sub> &minus; w<sub>k</sub> )<sup>2</sup></span></div>
+  </div>
+  <div class="keys">
+    <div><b>r<sub>i</sub></b> = how much the home team beat the line in game i (home margin + home line). If home was &minus;3 and won by 7, r = +4.</div>
+    <div><b>Term 1, the fit:</b> how far off the predictions are. Smaller is better.</div>
+    <div><b>Term 2, the shrink:</b> pulls every weight toward its starting guess. That's zero, or my view where I have one (like "star injuries matter more"). A weight only grows if many games push it.</div>
+    <div><b>Term 3, the family:</b> pulls each sport's weights toward the shared ones, so the NFL's ~100 games don't run wild.</div>
+    <div><b>&lambda; and &lambda;<sub>s</sub></b> = how hard to pull. These are the only knobs the test week gets to pick.</div>
+  </div>
+  <div class="shrink">
+    <div class="tag sm">ILLUSTRATION · HOW SHRINKING WORKS</div>
+    <p>Say a signal looks like it's worth 1 full point. How much of that would v1 actually keep?</p>
+    <label>Games behind it: <b id="sh-n">100</b><input id="sh-r" type="range" min="5" max="800" step="5" value="100" aria-label="Number of games behind the signal"></label>
+    <div class="sbar"><i id="sh-b"></i></div>
+    <p class="cap" id="sh-t">Kept: 0.40 points of the 1-point effect.</p>
+    <p class="cap">Made-up strength for the picture (kept = n &divide; (n + 150)). The real strength gets chosen on the test week. The idea holds either way: little evidence, little weight.</p>
+  </div>
+</section>
+
+<section class="sheet wrap narrow" id="s5">
+  <div class="tag">05 · THE FAMILY</div>
+  <h2>Four sports, one family</h2>
+  <p>Home field in the NFL isn't home court in college basketball, so each sport would get its own home edge and its own weights. The weights stay pulled toward a shared set unless a sport's own games say otherwise.</p>
+  <div class="fam">
+    <div class="hub">Shared weights<small>what all sports agree on</small></div>
+    <div class="kids">
+      <div class="kid"><b>NFL</b><span>104 games</span><span>results swing &plusmn;11.6 pts</span><span>leans hard on shared</span></div>
+      <div class="kid"><b>NBA</b><span>341 games</span><span>&plusmn;13.7 pts</span><span>more of its own</span></div>
+      <div class="kid"><b>College FB</b><span>150 games</span><span>&plusmn;15.4 pts</span><span>leans on shared</span></div>
+      <div class="kid"><b>College BB</b><span>428 games</span><span>&plusmn;12.4 pts</span><span>most of its own</span></div>
+    </div>
+  </div>
+  <p class="cap">"Swing" = the standard deviation of how far results landed from the Vegas line, graded games through Dec 21. In the Dec 23 practice run, letting the sports drift far apart made predictions worse, so I expect them to stay close.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s6">
+  <div class="tag">06 · BUILD SHEET</div>
+  <h2>A worked example</h2>
+  <p>An NBA game. The home team is &minus;3 and has played 2 more games this week than the road team. Rest and recent form are even. Using the weights from my Dec 23 practice run (not the final ones):</p>
+  <table class="ledger">
+    <tr><td>Vegas margin</td><td>home &minus;3</td><td class="n">+3.00</td></tr>
+    <tr><td>Home edge (NBA)</td><td>home team at home</td><td class="n">&minus;0.38</td></tr>
+    <tr><td>Small home favorite</td><td>1 &times; &minus;0.53</td><td class="n">&minus;0.53</td></tr>
+    <tr><td>Home favorite</td><td>+1 &times; &minus;0.05</td><td class="n">&minus;0.05</td></tr>
+    <tr><td>Schedule crunch</td><td>+2 games &times; &minus;0.12</td><td class="n">&minus;0.24</td></tr>
+    <tr><td>Rest, form, everything else</td><td>even, or tiny weights</td><td class="n">0.00</td></tr>
+    <tr class="tot"><td>v1 margin</td><td>home by</td><td class="n">+1.80</td></tr>
+  </table>
+  <svg class="nl" viewBox="0 0 680 92" role="img" aria-label="Number line: Vegas has the home team by 3, v1 has them by 1.8">
+    <line x1="40" y1="50" x2="640" y2="50" stroke="#16324a" stroke-width="1.2"/>
+    <g font-family="IBM Plex Mono,monospace" font-size="12" fill="#3f4f63" text-anchor="middle">
+      <line x1="40" y1="45" x2="40" y2="55" stroke="#16324a"/><text x="40" y="74">road by 1</text>
+      <line x1="190" y1="45" x2="190" y2="55" stroke="#16324a"/><text x="190" y="74">even</text>
+      <line x1="340" y1="45" x2="340" y2="55" stroke="#16324a"/><text x="340" y="74">home by 1</text>
+      <line x1="490" y1="45" x2="490" y2="55" stroke="#16324a"/><text x="490" y="74">home by 2</text>
+      <line x1="640" y1="45" x2="640" y2="55" stroke="#16324a"/><text x="640" y="74">home by 3</text>
+    </g>
+    <circle cx="640" cy="50" r="7" fill="#9aa6b2"/><text x="640" y="28" text-anchor="middle" font-size="13" fill="#3f4f63" font-family="IBM Plex Sans,sans-serif">Vegas</text>
+    <circle cx="460" cy="50" r="7" fill="#1f7fb3"/><text x="460" y="28" text-anchor="middle" font-size="13" font-weight="600" fill="#16324a" font-family="IBM Plex Sans,sans-serif">v1</text>
+    <path d="M628 40 L474 40" stroke="#1f7fb3" stroke-width="1.5" marker-end="url(#ar)" fill="none"/>
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f7fb3"/></marker></defs>
+  </svg>
+  <p>So v1 would have the home team by 1.8 while Vegas says 3. That's a lean to the road team at +3. A 1.2-point gap sounds small, but in the practice run it was near the top of what v1 ever produced in the NBA, which is where the next number comes in.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s7">
+  <div class="tag">07 · THE GAUGE</div>
+  <h2>The SAC Score: how loud the disagreement is</h2>
+  <div class="two">
+    <div>
+      <div class="eq"><div class="eqline">SAC Score = <span class="pl">min( 5, 5 &times;</span> <span class="pl">| v1 line &minus; Vegas line |</span> <span class="pl">&divide; c<sub>sport</sub> )</span></div></div>
+      <p><b>c<sub>sport</sub></b> is set so a 5 is about a 1-in-100 disagreement for that sport. A 1-point gap means a lot more in the NFL than in college basketball, so each sport gets its own scale.</p>
+      <p>In the practice run, c for the NBA was about 1.3 points. So the example's 1.2-point gap scores <b>5 &times; 1.21 &divide; 1.31 = 4.6</b>.</p>
+      <p>0 means v1 agrees with Vegas. Anything 2.5 or higher gets double-checked, because when we disagree a lot with Vegas, Vegas has usually known something we didn't.</p>
+    </div>
+    <div class="gauge"><svg viewBox="0 0 380 210" role="img" aria-label="SAC Score gauge from 0 to 5, needle at 4.6 for the worked example">
+<path d="M67.0 170.0 A123 123 0 0 1 190.0 47.0" fill="none" stroke="#c9d3de" stroke-width="12"/>
+<path d="M190.0 47.0 A123 123 0 0 1 313.0 170.0" fill="none" stroke="#1f7fb3" stroke-opacity=".55" stroke-width="12"/>
+<line x1="74.0" y1="170.0" x2="60.0" y2="170.0" stroke="#16324a" stroke-width="1.5"/><text x="44.0" y="174.0" text-anchor="middle" class="gl">0</text><line x1="96.2" y1="101.8" x2="84.8" y2="93.6" stroke="#16324a" stroke-width="1.5"/><text x="71.9" y="88.2" text-anchor="middle" class="gl">1</text><line x1="154.2" y1="59.7" x2="149.8" y2="46.4" stroke="#16324a" stroke-width="1.5"/><text x="144.9" y="35.1" text-anchor="middle" class="gl">2</text><line x1="225.8" y1="59.7" x2="230.2" y2="46.4" stroke="#16324a" stroke-width="1.5"/><text x="235.1" y="35.1" text-anchor="middle" class="gl">3</text><line x1="283.8" y1="101.8" x2="295.2" y2="93.6" stroke="#16324a" stroke-width="1.5"/><text x="308.1" y="88.2" text-anchor="middle" class="gl">4</text><line x1="306.0" y1="170.0" x2="320.0" y2="170.0" stroke="#16324a" stroke-width="1.5"/><text x="336.0" y="174.0" text-anchor="middle" class="gl">5</text>
+<line x1="190" y1="170" x2="286.9" y2="145.1" stroke="#16324a" stroke-width="3"/><circle cx="190" cy="170" r="6" fill="#16324a"/>
+<text x="190" y="200" text-anchor="middle" class="gv">4.6</text>
+<text x="121" y="113" text-anchor="middle" class="gn">agrees</text>
+<text x="243" y="113" text-anchor="middle" class="gn">double-check</text>
+</svg></div>
+  </div>
+</section>
+
+<section class="sheet wrap narrow" id="s8">
+  <div class="tag">08 · THE ODDS</div>
+  <h2>Win chance</h2>
+  <div class="eq"><div class="eqline">p<sub>home</sub> = &Phi;( v1 margin &divide; &sigma;<sub>sport</sub> ) &nbsp;&rarr;&nbsp; blended with the market's chance</div></div>
+  <p>&Phi; turns "how many points ahead" into "how likely to win," using how much that sport's results usually swing (&sigma;, the numbers from sheet 05). For the example: &Phi;(1.80 &divide; 13.7) = <b>55%</b> for v1, versus &Phi;(3 &divide; 13.7) = <b>59%</b> for Vegas's line.</p>
+  <p>Honest note: in the practice run, my own win chances added nothing over the market's, and tilting them made things slightly worse. So right now I'm leaning toward mostly using the market's win chance, and letting v1's edge show up in the line and the SAC Score instead.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s9">
+  <div class="tag">09 · TRY IT</div>
+  <h2>Run the draft formula</h2>
+  <p>Plug in a game and see what the practice-run weights would do. This is a sketch for intuition, not v1.</p>
+  <div class="calc">
+    <label>Sport<select id="c-lg"><option>NBA</option><option>NFL</option><option>CFB</option><option>CBB</option></select></label>
+    <label>Home line (e.g. &minus;3)<input id="c-line" type="number" step="0.5" value="-3"></label>
+    <label>Neutral site?<select id="c-neu"><option value="0">No</option><option value="1">Yes</option></select></label>
+    <label>Games last 7 days (home &minus; road)<input id="c-cr" type="number" step="1" value="2"></label>
+    <label>Rest days (home &minus; road)<input id="c-rest" type="number" step="1" value="0"></label>
+    <label>Last-5 margin (home &minus; road)<input id="c-hot" type="number" step="1" value="0"></label>
+    <label>Key players out (home &minus; road)<input id="c-ko" type="number" step="1" value="0"></label>
+  </div>
+  <div class="cout" aria-live="polite">
+    <div><span>v1 margin</span><b id="o-m">—</b></div>
+    <div><span>v1 line</span><b id="o-l">—</b></div>
+    <div><span>Gap vs Vegas</span><b id="o-g">—</b></div>
+    <div><span>SAC Score</span><b id="o-s">—</b></div>
+    <div><span>Lean</span><b id="o-side">—</b></div>
+  </div>
+</section>
+
+<section class="sheet wrap narrow" id="s10">
+  <div class="tag">10 · THE GATE</div>
+  <h2>What would become a pick</h2>
+  <div class="flow">
+    <div class="st">Every game gets a v1 line and a SAC Score</div><div class="ar">&rarr;</div>
+    <div class="st">2.5 or higher: re-check injuries, lines and inputs</div><div class="ar">&rarr;</div>
+    <div class="st">Still above the cutoff? It's an official play</div><div class="ar">&rarr;</div>
+    <div class="st">Max 5 a day, highest first. Zero is fine</div>
+  </div>
+  <p>The cutoff gets picked on the test week, probably somewhere around 2.5 to 3. If higher scores don't actually win more on the test week, my plan is to say so and hold off on official plays until the score proves itself.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s11">
+  <div class="tag">11 · THE TEST</div>
+  <h2>How I'll judge it</h2>
+  <p>The Nov 2 to Dec 30 record was a testing phase. Every game got a pick, and rules changed on purpose to see what fails. v1 is different: it gets written down once, then judged on games it has never seen. Before the test week, I'm writing down what success means:</p>
+  <ul class="checks">
+    <li>Its line misses final scores by no more than Vegas's line does.</li>
+    <li>Its win chances score at least as well as the market's (Brier score).</li>
+    <li>Over its first 100 official plays, the line moves its way on average (positive closing-line value). That's the fastest honest scorecard.</li>
+    <li>Long run, beating 52.4%. Proving even 55% would take about 2,000 official plays, so the record gets reported honestly the whole way.</li>
+  </ul>
+  <p>And if v1 can't beat Vegas on the test week, I'd rather ship "Vegas plus a few rules with real evidence" and say so than pretend.</p>
+</section>
+
+<section class="sheet wrap narrow" id="s12">
+  <div class="tag">12 · OPEN QUESTIONS</div>
+  <h2>Things I'm still deciding</h2>
+  <ul class="qs">
+    <li><b>Is hot form an NBA thing?</b> It held in the NBA (43.8%) but flipped in the NFL (55%). The per-sport weights should sort it out, but I'm watching it.</li>
+    <li><b>Star injuries vs role players.</b> Injuries overall added nothing, but I think a starting QB or a team's best player matters way more. Right now injuries are counted in a way that can't tell them apart.</li>
+    <li><b>Playoff stakes.</b> I believe a team that needs a win plays differently. It isn't logged yet, so it's a v2 idea.</li>
+    <li><b>How close should the four sports stay?</b> The practice run said very close. Will the real data agree?</li>
+    <li><b>Where should the cutoff sit?</b> Too low and it's noise. Too high and there are no picks to learn from.</li>
+  </ul>
+  <p class="cap">Numbers on this page are from graded games through Dec 21 and a practice run on Dec 23. The real SAC v1 build on Dec 31 will replace the example weights, and this page will be updated, or retired, once v1 is live.</p>
+</section>
+</main>
+
+<footer><div class="wrap">
+  <span>Isaac Raphel · Indiana University · Research project · no real money wagered · not betting advice</span>
+  <span class="flinks"><a href="qa.html">Q&amp;A</a> · <a href="changelog.html">Changelog</a> · <a href="method.html">Methodology</a> · <a href="index.html">Back to overview →</a></span>
+</div></footer>
+<script>
+(function(){
+var r=document.getElementById('sh-r');function sh(){var n=+r.value,k=n/(n+150);document.getElementById('sh-n').textContent=n;document.getElementById('sh-b').style.width=(k*100).toFixed(1)+'%';document.getElementById('sh-t').textContent='Kept: '+k.toFixed(2)+' points of the 1-point effect.';}r.addEventListener('input',sh);sh();
+// practice-run weights (Dec 23), in points of "home beats the line"
+var W={home:-0.383,smallhf:-0.53,homefav:-0.054,nbabig:0.041,crunch:-0.12,rest:0.061,hot:-0.014,ko:-0.048};
+var C={NFL:1.6,NBA:1.31,CFB:1.01,CBB:1.11};
+function v(id){var x=parseFloat(document.getElementById(id).value);return isNaN(x)?0:x;}
+function f(x){return (x>0?'+':x<0?'\u2212':'')+Math.abs(x).toFixed(2);}
+function calc(){var lg=document.getElementById('c-lg').value,line=v('c-line'),neu=document.getElementById('c-neu').value==='1';
+var adj=(neu?0:W.home)+((!neu&&line<0&&line>=-3.5)?W.smallhf:0)+(line<0?W.homefav:line>0?-W.homefav:0)+((lg==='NBA'&&!neu&&line<=-8)?W.nbabig:0)+W.crunch*v('c-cr')+W.rest*v('c-rest')+W.hot*v('c-hot')+W.ko*v('c-ko');
+var vm=-line+adj,vl=-vm,gap=Math.abs(adj),s=Math.min(5,5*gap/C[lg]);
+document.getElementById('o-m').textContent=(vm>=0?'home by ':'road by ')+Math.abs(vm).toFixed(1);
+document.getElementById('o-l').textContent=(vl>0?'+':vl<0?'\u2212':'')+Math.abs(vl).toFixed(1);
+document.getElementById('o-g').textContent=gap.toFixed(2)+' pts';
+document.getElementById('o-s').textContent=s.toFixed(1);
+document.getElementById('o-side').textContent=gap<0.005?'none':(adj<0?'road side':'home side');}
+['c-lg','c-line','c-neu','c-cr','c-rest','c-hot','c-ko'].forEach(function(id){var e=document.getElementById(id);e.addEventListener('input',calc);e.addEventListener('change',calc);});calc();
+})();
+</script>
+</body>
+</html>
