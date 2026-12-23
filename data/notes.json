@@ -1,5 +1,59 @@
 [
  {
+  "id": "2026-12-23-sac-at-1000-games",
+  "date": "2026-12-23",
+  "title": "SAC at 1,000 games: what the data taught us before v1",
+  "summary": "1,023 graded games in, SAC is break-even against the spread. The market is very hard to beat, closing-line value shows one real sign of skill, and the data says SAC v1 should start from the market line and move it only where a tested signal has earned it.",
+  "sections": [
+   {
+    "h": "The record",
+    "p": [
+     "SAC has now forecast and graded 1,023 games across the NFL, NBA, college football and college basketball since November 2. Against the spread it's 509-513-1 (49.8%). That's below the 52.4% a bettor needs to break even, and well inside the range pure luck could produce. After a strong first week (57%), it has hovered near .500 every week since.",
+     "That isn't a failure. It's the first real lesson: the betting market is extremely good, and a model built from ratings plus hand-picked adjustments doesn't beat it."
+    ]
+   },
+   {
+    "h": "One real sign of skill",
+    "p": [
+     "The best early test of a forecaster isn't wins and losses. It's closing-line value: did the line move toward our pick after we made it? On 532 games with a real closing line, it moved our way twice as often as against us (145 vs 71). Those picks won 55.2%, while picks the line moved against won 43.7%. That's the number v1 will be judged on going forward."
+    ]
+   },
+   {
+    "h": "What doesn't work",
+    "p": [
+     "SAC logs about 48 data points for every game, so we could test what actually predicts beating the line.",
+     "Injury adjustments were the model's biggest moves (about 1.7 points on average) but went the right way only 46% of the time. The market prices injuries well.",
+     "Public ratings disagreeing with the line predicted nothing. The market already knows the ratings.",
+     "Bigger disagreements with Vegas did worse, not better. Picks with a 1-2 point edge won 52.8%; picks with 2+ points won about 47%.",
+     "Fading the public didn't work (48%)."
+    ]
+   },
+   {
+    "h": "What showed up",
+    "p": [
+     "Road teams covered 53.3% and underdogs 52.6%. Home favorites covered 46.4%, and NBA home favorites of 8+ just 41.7%. In my Nov 13 note, favorites looked better; over 1,000 games that flipped, which is a good reminder of how much small samples move.",
+     "In the NBA, the team on a hot streak covered only 44%. The market seems to overreact to recent form there.",
+     "Teams that played two or more fewer games in the past week covered 64%, but on only 28 games.",
+     "None of these is proven. With dozens of patterns tested, a few will look good by chance, so each one now runs as a lesson that has to prove itself on new games."
+    ]
+   },
+   {
+    "h": "Lessons: how SAC learns",
+    "p": [
+     "Every idea is tested against the picks it replaced. Two lessons are working so far: one that avoids laying points with NBA favorites on small edges (23-11, vs 10-20 for the picks it replaced), and one that passes on big NBA favorites missing a top player (17-9 vs 9-15). Five lessons that failed were dropped. Each week the model now re-checks all of its data, adds new lessons, and adjusts how much each factor counts."
+    ]
+   },
+   {
+    "h": "How v1 will work",
+    "p": [
+     "v1 flips the approach around. Instead of building a line from ratings, it starts from the market line and only moves it where a tested signal has earned it, by small amounts that shrink toward zero unless the data clearly says otherwise. In one line: v1 line = market line + the sum of (weight x signal).",
+     "It's trained on games through Dec 23 and tested once on Dec 24-30, a week it never sees while being built. Success criteria are written down before that test: v1's line has to miss final scores by no more than the market's, its win chances have to score at least as well as the market's, and over time it has to earn positive closing-line value. If it can't beat the market on the test week, it launches as the market line plus the few rules with real evidence, and this page will say so.",
+     "A realistic long-run goal is 51-53%. Proving anything higher takes about 2,000 picks, so the record will be reported honestly the whole way."
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-21-changes-week-of-dec-21",
   "date": "2026-12-21",
   "title": "What changed this week (Dec 21-27)",
