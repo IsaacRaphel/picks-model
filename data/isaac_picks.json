@@ -502,5 +502,148 @@
   ],
   "line": null,
   "result": null
+ },
+ {
+  "id": "2026-12-28-isaac-cfb-ariz",
+  "date": "2026-12-28",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Arizona spread",
+  "bet": "spread",
+  "team": [
+   "ARIZ"
+  ],
+  "opp": [
+   "DUKE"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-29-isaac-cfb-hou",
+  "date": "2026-12-29",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Houston spread",
+  "bet": "spread",
+  "team": [
+   "HOU"
+  ],
+  "opp": [
+   "ORE"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-30-isaac-cfb-uk",
+  "date": "2026-12-30",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Kentucky spread",
+  "bet": "spread",
+  "team": [
+   "UK",
+   "KEN",
+   "KY"
+  ],
+  "opp": [
+   "PSU",
+   "PENN"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-30-isaac-cfb-utah",
+  "date": "2026-12-30",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Utah spread",
+  "bet": "spread",
+  "team": [
+   "UTAH"
+  ],
+  "opp": [
+   "MIA",
+   "MIAMI"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2026-12-31-isaac-cfb-usc",
+  "date": "2026-12-31",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "USC spread",
+  "bet": "spread",
+  "team": [
+   "USC"
+  ],
+  "opp": [
+   "MISS",
+   "OM"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2027-01-01-isaac-cfb-iowa",
+  "date": "2027-01-01",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Iowa spread",
+  "bet": "spread",
+  "team": [
+   "IOWA"
+  ],
+  "opp": [
+   "ND"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2027-01-01-isaac-cfb-uga",
+  "date": "2027-01-01",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Georgia spread",
+  "bet": "spread",
+  "team": [
+   "UGA",
+   "GA"
+  ],
+  "opp": [
+   "BYU"
+  ],
+  "line": null,
+  "result": null
+ },
+ {
+  "id": "2027-01-01-isaac-cfb-wake",
+  "date": "2027-01-01",
+  "sent_at": "2026-12-23T01:07:00-05:00",
+  "kind": "Play",
+  "league": "CFB",
+  "pick": "Wake Forest spread",
+  "bet": "spread",
+  "team": [
+   "WAKE",
+   "WF"
+  ],
+  "opp": [
+   "TEX"
+  ],
+  "line": null,
+  "result": null
  }
 ]
