@@ -70512,7 +70512,7 @@
   "fd_spread": "HOU -7 (-115)",
   "kalshi_spread": "HOU -6.5 (53%)",
   "public_split": "",
-  "line_move": "Opened HOU -8.5, now -7",
+  "line_move": "Opened HOU -8.5, now -7, 12pm -7",
   "model_spread": "HOU -6",
   "spread_pick": "PHI +7 (FD)",
   "spread_side": "home",
@@ -70598,7 +70598,7 @@
   "fd_spread": "",
   "kalshi_spread": "WYO -1.5 (49%)",
   "public_split": "",
-  "line_move": "Opened WYO -2.5 (DK), now -1.5",
+  "line_move": "Opened WYO -2.5 (DK), now -1.5, 12pm -1.5",
   "model_spread": "WYO -0.5",
   "spread_pick": "Tulane +1.5 (DK)",
   "spread_side": "home",
@@ -70626,14 +70626,14 @@
    "rest_home": 26,
    "b2b_away": false,
    "b2b_home": false,
-   "key_out_away": 2,
+   "key_out_away": 1,
    "key_out_home": 0,
    "star_out_away": 1,
    "star_out_home": 0,
    "star_out_names": "WYO: Tyler Hughes (QB)",
    "stakes_away": "bowl",
    "stakes_home": "bowl",
-   "qb_change": true,
+   "qb_change": false,
    "travel_tz": 0,
    "games_played_away": 12,
    "games_played_home": 12,
@@ -70712,7 +70712,7 @@
    "rest_home": 26,
    "b2b_away": false,
    "b2b_home": false,
-   "key_out_away": 0,
+   "key_out_away": 4,
    "key_out_home": 0,
    "star_out_away": 0,
    "star_out_home": 0,
@@ -70756,6 +70756,6 @@
    "official_reason_2": null,
    "scope": "light_slate"
   },
-  "note": "FPI has UNLV about 3 points better and the line is right there at -3 after opening -1.5, so there isn't much edge either way. UNLV hasn't formally confirmed QB Jackson Arnold for this one, so I shaded my number to UNLV -2.5 and took SDSU +3, with UNLV to win."
+  "note": "FPI has UNLV about 3 points better and the line is right there at -3 after opening -1.5, so there isn't much edge either way. UNLV still hasn't formally confirmed QB Jackson Arnold, though he made the trip and looks set to start, so I shaded my number to UNLV -2.5 and took SDSU +3, with UNLV to win. SDSU is also expected to be without WRs Jaylon Hawkins and Jordan Napier, TE Jackson Ford and LG Kalan Ellis."
  }
 ]
