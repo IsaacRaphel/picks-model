@@ -517,6 +517,16 @@
   "dk_odds": "-107",
   "fd_odds": "-105",
   "kalshi_odds": "+113",
+  "result": "W"
+ },
+ {
+  "id": "2026-12-25-potd",
+  "date": "2026-12-25",
+  "kind": "Pick of the day",
+  "pick": "LAL +1.5",
+  "dk_odds": "-114",
+  "fd_odds": "-115",
+  "kalshi_odds": "-108",
   "result": "pending"
  }
 ]

@@ -653,5 +653,16 @@
   "went_well": "Thunder +1.5 was the sharpest read: the line flipped to OKC -2.5 after Zion was ruled out, so we beat the close by 4 points, and OKC won by 10. Rockets -6.5 cashed easily with Philly missing LeBron and Embiid, Nuggets +4.5 won by 22, and New Mexico +3.5 and Santa Clara +2.5 won outright as dogs; Bulls +8.5 and Hornets +3.5 also won outright, but those were short-handed teams getting hot, so don't give the model too much credit there.",
   "went_wrong": "Knicks -6.5 was a bad read: the model laid a 1-point edge with a team that has lost 9 of 12 and the 7-23 Jazz won outright by 13. Suns -1.5 was another bad read (they led by 19 early in their first game home after a four-game trip and lost by 29), and Oregon State -1.5 lost by 15 after three interceptions; the market was right on Cavs over Wizards and Louisiana over Jacksonville State, and Detroit +1.5 got blown out on the second night of a back-to-back.",
   "improve": "1) Test new L031: NBA home favorites the model laid on 2+ point edges are 13-37 this season (Suns -1.5 lost by 29 tonight), so a 2-point edge isn't enough to lay points at home; it starts at 0-0 and was found by searching past games, so it has to earn it on new games. 2) L022 wasn't applied to Knicks -6.5 or Rockets -6.5, both NBA favorites laid on 1-point edges; the morning run should tag and apply L022 every time so it actually gets tested (those two split 1-1 tonight)."
+ },
+ {
+  "id": "2026-12-24-daily",
+  "date": "2026-12-24",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 1-2 · ML 3-0 · POTD W · CLV +0.2 · Brier 0.163 vs mkt 0.155",
+  "summary": "No official plays on Christmas Eve and only three games on the board; the spread picks went 1-2 and all three moneyline picks won, with an average CLV of +0.2 on the 2 games with a real close (heads up: SDSU's close is logged at +3 because DK wasn't re-checked, but the market had moved to about UNLV -6.5, so that CLV is probably too kind). Neither spread loss was a bad beat (one blowout where the market was right, one game Wyoming controlled), and no lesson was dropped or added.",
+  "went_well": "Eagles +7 was a good read: in heavy rain with both offenses stuck, a touchdown-plus spread was a lot of cushion, and Philly covered all night even though Houston won 17-13 on a TD with 46 seconds left. Picking Houston, Wyoming and UNLV to win straight up all hit, though those were mostly the favorites the market liked too.",
+  "went_wrong": "SDSU +3 was the market being right: about 10 Aztecs opted out, the line jumped from -3 to around -6.5 before kickoff, and UNLV scored the last 33 to win by 22. Tulane +1.5 was a small-edge miss: Wyoming jumped out 27-10 by halftime and was up 34-10 before Tulane's late points.",
+  "improve": "1) In bowl games, check the opt-out and transfer-portal news right before kickoff and don't keep a pick when the line moves 3+ points against it after the morning run because of opt-outs; SDSU is one game, so this stays a note for now, not a new lesson. 2) The pregame check should confirm the DK/FD number for late bowl games so the close (and CLV) is real; SDSU's logged close of +3 doesn't match the -6.5 the market showed."
  }
 ]
