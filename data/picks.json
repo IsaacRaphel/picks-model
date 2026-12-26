@@ -527,6 +527,16 @@
   "dk_odds": "-114",
   "fd_odds": "-115",
   "kalshi_odds": "-108",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-26-potd",
+  "date": "2026-12-26",
+  "kind": "Pick of the day",
+  "pick": "UCF -3.5",
+  "dk_odds": "-110",
+  "fd_odds": "",
+  "kalshi_odds": "+108",
   "result": "pending"
  }
 ]

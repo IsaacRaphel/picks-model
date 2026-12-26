@@ -664,5 +664,16 @@
   "went_well": "Eagles +7 was a good read: in heavy rain with both offenses stuck, a touchdown-plus spread was a lot of cushion, and Philly covered all night even though Houston won 17-13 on a TD with 46 seconds left. Picking Houston, Wyoming and UNLV to win straight up all hit, though those were mostly the favorites the market liked too.",
   "went_wrong": "SDSU +3 was the market being right: about 10 Aztecs opted out, the line jumped from -3 to around -6.5 before kickoff, and UNLV scored the last 33 to win by 22. Tulane +1.5 was a small-edge miss: Wyoming jumped out 27-10 by halftime and was up 34-10 before Tulane's late points.",
   "improve": "1) In bowl games, check the opt-out and transfer-portal news right before kickoff and don't keep a pick when the line moves 3+ points against it after the morning run because of opt-outs; SDSU is one game, so this stays a note for now, not a new lesson. 2) The pregame check should confirm the DK/FD number for late bowl games so the close (and CLV) is real; SDSU's logged close of +3 doesn't match the -6.5 the market showed."
+ },
+ {
+  "id": "2026-12-25-daily",
+  "date": "2026-12-25",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 3-5 · ML 6-2 · POTD L · CLV +0.3 · Brier 0.199 vs mkt 0.181",
+  "summary": "No official plays on Christmas; the full board went 3-5 ATS (NBA 2-3, NFL 1-2) and 6-2 straight up, with an average CLV of +0.3 on the 3 games with a real close. None of the 5 spread losses were bad beats: 2 were close losses (Broncos, Warriors), 1 was a blowout where the market was right (Heat), 1 was a bad read (Lakers) and 1 was the Rams losing by 7 after a fourth-down stop; no lesson was dropped or added.",
+  "went_well": "Thunder +5.5 was the best read: OKC won outright by 7 behind SGA and McCain, beat the closing number by a point, and it was a win for the L022 flip off the Wolves. Knicks +5.5 and Packers +3.5 covered in 2-point games, but the Packers only got there on a late touchdown, so don't give the model much credit for that one; the moneyline went 6-2, mostly on favorites the market liked too.",
+  "went_wrong": "Lakers +1.5 was a bad read: the model knew Luka was out but still leaned on ratings that had LAL -8.5, and Philly won by 22. The market was right on Celtics over Heat (Boston won by 46 after L022 and L024 flipped the pick off BOS -6.5), and the L026/L024 flip to Rams +3.5 lost when Seattle won by 7; Broncos +3 and Warriors +4.5 were normal close losses.",
+  "improve": "1) Keep testing L026 as written: it's now 1-4 while the picks it replaced went 2-1, which is a tiny sample, and the drop rules will catch it at 20 picks if it keeps trailing its without record. 2) When a star like Luka is ruled out, don't lean on a ratings line that still has him in it; L025 and L006 already cover how much to move for injuries, so no new lesson, and only 3 of 8 Christmas games got a real close, so the pregame check should refresh the early tips too."
  }
 ]
