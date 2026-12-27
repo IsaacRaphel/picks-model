@@ -675,5 +675,16 @@
   "went_well": "Thunder +5.5 was the best read: OKC won outright by 7 behind SGA and McCain, beat the closing number by a point, and it was a win for the L022 flip off the Wolves. Knicks +5.5 and Packers +3.5 covered in 2-point games, but the Packers only got there on a late touchdown, so don't give the model much credit for that one; the moneyline went 6-2, mostly on favorites the market liked too.",
   "went_wrong": "Lakers +1.5 was a bad read: the model knew Luka was out but still leaned on ratings that had LAL -8.5, and Philly won by 22. The market was right on Celtics over Heat (Boston won by 46 after L022 and L024 flipped the pick off BOS -6.5), and the L026/L024 flip to Rams +3.5 lost when Seattle won by 7; Broncos +3 and Warriors +4.5 were normal close losses.",
   "improve": "1) Keep testing L026 as written: it's now 1-4 while the picks it replaced went 2-1, which is a tiny sample, and the drop rules will catch it at 20 picks if it keeps trailing its without record. 2) When a star like Luka is ruled out, don't lean on a ratings line that still has him in it; L025 and L006 already cover how much to move for injuries, so no new lesson, and only 3 of 8 Christmas games got a real close, so the pregame check should refresh the early tips too."
+ },
+ {
+  "id": "2026-12-26-daily",
+  "date": "2026-12-26",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 7-8 · ML 11-4 · POTD W · CLV -0.2 · Brier 0.234 vs mkt 0.234",
+  "summary": "No official plays on Saturday; the full board went 7-8 ATS (CFB 4-1, NFL 1-1, NBA 2-6) and 11-4 straight up, with an average CLV of -0.2 on the 6 games with a real close. None of the 8 spread losses were bad beats: 2 lost by the hook (Jazz +3.5, Pelicans +2.5), 4 were the market being right (Raptors, Suns, Bulls, Clippers), 1 was a turnover-fueled blowout (Colts) and 1 was a bad read (Pitt); no lesson was dropped or added.",
+  "went_well": "The bowl reads were the best part of the day: UCF -3.5 (fading a Minnesota team down to a backup QB) won by 21, Illinois +7.5 won outright by 21 and Marshall -4 won by 17. Wizards +5.5 and Hornets +5.5 both won outright, the Hornets one coming off an L022 flip away from the Hawks; Commanders +7 also won outright, but two Vikings turnovers and a blocked field goal helped a lot there.",
+  "went_wrong": "Pitt +7 was a bad read: the model leaned on Pitt's ratings when it was starting a freshman QB in his first college game, and JMU won by 14. In the NBA the market was right on Orlando, Dallas, Detroit and Memphis (Clippers +8.5 lost by 22 after L022/L024 flipped the pick off MEM), and the L026 road-side flips (Pelicans +2.5, Suns +3.5) both lost.",
+  "improve": "1) Every NBA spread pick today was an underdog and they went 2-6, mostly after L022 flips; L022 is still 29-18 overall (16-26 without), so keep testing it as written and let it reach 50 picks before reading anything into one bad night. 2) L026 is now 1-6 while the picks it replaced went 4-1; it's only 7 picks, so no new lesson, but the drop rules will catch it at 20 if it keeps trailing. For bowl games with a first-time or backup QB, L006's 2-point-edge bar for backing a team without its starting QB fits too, so lean on that instead of the team's season rating."
  }
 ]
