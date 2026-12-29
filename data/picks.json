@@ -557,6 +557,16 @@
   "dk_odds": "-110",
   "fd_odds": "-114",
   "kalshi_odds": "",
+  "result": "L"
+ },
+ {
+  "id": "2026-12-29-potd",
+  "date": "2026-12-29",
+  "kind": "Pick of the day",
+  "pick": "ORE -3.5",
+  "dk_odds": "-108",
+  "fd_odds": "-114",
+  "kalshi_odds": "+108",
   "result": "pending"
  }
 ]
