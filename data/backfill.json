@@ -1,5 +1,5 @@
 {
- "about": "Schedule-based features filled in after the fact for games logged before these fields existed. Computed from full-league results pages (fetched 2026-12-23). Every score was cross-checked: 341/341 graded NBA games and 104/104 graded NFL games matched our logged finals. Only fields that were empty in games.json are included; logged values are never overwritten. Agreement where both exist: rest 100%, last-5 margin and streaks about 98-99%.",
+ "about": "Schedule-based features filled in after the fact for games logged before these fields existed. Computed from full-league results pages (fetched 2026-12-23). Every score was cross-checked: 341/341 graded NBA games and 104/104 graded NFL games matched our logged finals. Only fields that were empty in games.json are included; logged values are never overwritten. Agreement where both exist: rest 100%, last-5 margin and streaks about 98-99%. Dec 30 batch: schedule fields for 281 college games (190 CBB, 91 CFB; Nov 2 - Dec 23, none in the Dec 24-29 test week, which had no blanks) computed from ESPN team schedule pages and a few official school sites saved in research/; 691/692 of our logged college finals matched the fetched scores (Gonzaga CBB rejected over a one-day date mismatch), and where both exist the computed values agree with logged features about 98-99%.",
  "fields": [
   "rest_away",
   "rest_home",
@@ -2288,6 +2288,2405 @@
    "last5_margin_away": 9.2,
    "last5_margin_home": 4.6,
    "backfill_source": "pro-football-reference.com 2026 week-by-week games page, fetched 2026-12-23"
+  },
+  "2026-11-02-CBB-MIA-FLA": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-PUR-GONZ": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-UCLA-ARIZ": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-OSU-BYU": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-MEM-ISU": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-ARMY-DUKE": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-FDU-ILL": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-GWEB-UCONN": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-QUIN-MSU": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-LAS-HOU": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-CHAT-LOU": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-MONM-SJU": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-OAK-MICH": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-FOR-KU": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-JKST-TTU": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-MILW-USC": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-02-CBB-BELL-VAN": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-03-CBB-WOF-TENN": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-03-CBB-MAN-UK": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-03-CBB-DREX-UVA": {
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-03-CBB-SHSU-ALA": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-03-CBB-UAPB-ARK": {
+   "rest_away": null,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 0,
+   "rest_home": null,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 0,
+   "last5_margin_home": null,
+   "streak_home": 0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-WAKE-VAN": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-JAC-FLA": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-GWEB-TEX": {
+   "rest_away": 3,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-CCAR-DUKE": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": -1,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-TOL-MSU": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-PENN-ILL": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-BCU-TTU": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-05-CBB-CP-ARIZ": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-MICH-CONN": {
+   "rest_away": 4,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-NE-UVA": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-JMU-UK": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-ARST-ALA": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-USM-ISU": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-MTSU-KU": {
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-WAG-MIA": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": -1,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-OMA-BYU": {
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CBB-UNF-UCLA": {
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CFB-VT-SMU": {
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": 2.8,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": 13.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CFB-NEB-ILL": {
+   "rest_away": 6,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 6.0,
+   "streak_away": -3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -3.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CFB-TCU-ARIZ": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": -0.4,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": 17.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-06-CFB-UNM-NEV": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 19.8,
+   "streak_away": 5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CBB-MORE-LOU": {
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CBB-PROV-NEB": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CBB-MD-GTWN": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-BYU-UTAH": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 4.8,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 13.2,
+   "streak_home": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-TEX-MIZ": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": 6.4,
+   "streak_away": 2,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": 7.6,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-ALA-LSU": {
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": 11.2,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 8,
+   "last5_margin_home": 25.8,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-UK-TENN": {
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": 10.2,
+   "streak_away": 6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-MIA-ND": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 23.4,
+   "streak_away": 8,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 23.8,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-UGA-MISS": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 14.2,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 12.4,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-UCLA-MINN": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": 21.6,
+   "streak_away": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-TAMU-SC": {
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": 1.4,
+   "streak_away": -1,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 1.4,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-ORE-OSU": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": 2.4,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 12.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-MRMK-WAKE": {
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 31.8,
+   "streak_home": 5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-CIN-HOU": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": -7.2,
+   "streak_away": -1,
+   "rest_home": 14,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 8,
+   "last5_margin_home": 7.6,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-IOWA-NU": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": 5.6,
+   "streak_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-OU-FLA": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": -8.4,
+   "streak_away": -1,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -7.8,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-WVU-TTU": {
+   "rest_away": 14,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": -6.8,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 16.0,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-ISU-BAY": {
+   "rest_home": 8,
+   "b2b_home": false,
+   "games_last7_home": 0,
+   "games_played_home": 8,
+   "last5_margin_home": 13.2,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-CLEM-SYR": {
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": -1.2,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-FSU-BC": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 2.8,
+   "streak_away": -3,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -6.6,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-DUKE-NCST": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 19.2,
+   "streak_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-MD-PUR": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": -23.0,
+   "streak_away": -6,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -6.0,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-ARK-AUB": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": -4.0,
+   "streak_away": -1,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": -10.4,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-OKST-KSU": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 11.8,
+   "streak_away": -1,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -5.4,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-PSU-WASH": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": -4.4,
+   "streak_away": 1,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -1.0,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-UCF-KU": {
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 4.4,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-VAN-MSST": {
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": -18.4,
+   "streak_away": -5,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": -18.6,
+   "streak_home": -4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-RUTG-WIS": {
+   "b2b_away": false,
+   "games_played_away": 8,
+   "last5_margin_away": -1.8,
+   "streak_away": -2,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": 1.8,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-LOU-GT": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": 10.8,
+   "streak_away": 3,
+   "b2b_home": false,
+   "games_played_home": 8,
+   "last5_margin_home": -11.8,
+   "streak_home": -3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-MSU-MICH": {
+   "rest_away": 14,
+   "b2b_away": false,
+   "games_last7_away": 0,
+   "games_played_away": 8,
+   "last5_margin_away": -13.6,
+   "streak_away": -6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-07-CFB-COLO-ASU": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 8,
+   "last5_margin_away": -13.0,
+   "streak_away": 1,
+   "rest_home": 7,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 8,
+   "last5_margin_home": -8.4,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-08-CBB-IONA-SJU": {
+   "rest_home": 6,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-08-CBB-ARK-UVA": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 2,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-08-CBB-PITT-PSU": {
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-08-CBB-HOU-CAL": {
+   "rest_away": 6,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-08-CBB-WICH-USC": {
+   "rest_home": 6,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-SYR-IND": {
+   "rest_away": 4,
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-MINN-CIN": {
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-RAD-TENN": {
+   "rest_home": 6,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-GRAM-TEX": {
+   "rest_away": 7,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 1,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-UNF-MIA": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-WAG-CONN": {
+   "rest_away": 3,
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": -2,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-09-CBB-OAK-ALA": {
+   "b2b_away": false,
+   "games_last7_away": 3,
+   "games_played_away": 3,
+   "last5_margin_away": -19.0,
+   "streak_away": -3,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-FLA-FSU": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-VT-IOWA": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-MSU-DUKE": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-MEM-VAN": {
+   "rest_away": 3,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-ILL-TTU": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-SOU-ISU": {
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-CREI-KSU": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-QUC-BYU": {
+   "rest_away": 4,
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 3,
+   "last5_margin_away": -14.7,
+   "streak_away": -1,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-NAU-ARIZ": {
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-BUCK-UVA": {
+   "rest_home": 2,
+   "b2b_home": false,
+   "games_last7_home": 3,
+   "games_played_home": 3,
+   "last5_margin_home": 24.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-10-CBB-KU-UK": {
+   "rest_away": 4,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-MARQ-MICH": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-COLG-SJU": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-JVST-HOU": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-RMU-ARK": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-UAPB-UCLA": {
+   "rest_away": 5,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": -2,
+   "rest_home": 5,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-LIND-NEB": {
+   "b2b_away": false,
+   "games_last7_away": 2,
+   "games_played_away": 3,
+   "last5_margin_away": 35.3,
+   "streak_away": 2,
+   "rest_home": 4,
+   "b2b_home": false,
+   "games_last7_home": 1,
+   "games_played_home": 2,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-11-CBB-USC-CAL": {
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 3,
+   "last5_margin_home": 8.3,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-12-CBB-OKST-TAMU": {
+   "rest_away": 6,
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 3,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 3,
+   "last5_margin_home": 36.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-12-CBB-MTST-BYU": {
+   "b2b_away": false,
+   "games_last7_away": 1,
+   "games_played_away": 2,
+   "last5_margin_away": null,
+   "streak_away": 1,
+   "rest_home": 2,
+   "b2b_home": false,
+   "games_last7_home": 2,
+   "games_played_home": 3,
+   "last5_margin_home": 22.7,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-UNA-MIA": {
+   "games_last7_home": 2,
+   "last5_margin_home": 18.0,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-GTWN-CLEM": {
+   "games_last7_away": 2,
+   "last5_margin_away": 13.0,
+   "streak_away": 3,
+   "games_last7_home": 2,
+   "last5_margin_home": 12.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-PITT-BUT": {
+   "rest_away": 5,
+   "last5_margin_away": 21.0,
+   "streak_away": 3,
+   "rest_home": 5,
+   "games_last7_home": 1,
+   "last5_margin_home": 17.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-MRMK-FLA": {
+   "last5_margin_away": -3.7,
+   "streak_away": 1,
+   "games_last7_home": 1,
+   "last5_margin_home": 16.7,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-PV-VAN": {
+   "games_last7_home": 1,
+   "last5_margin_home": 31.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-UGA-UNC": {
+   "games_last7_away": 2,
+   "last5_margin_away": 12.7,
+   "streak_away": 3,
+   "games_last7_home": 2,
+   "last5_margin_home": 20.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-SHSU-ILL": {
+   "games_last7_away": 2,
+   "last5_margin_away": 9.7,
+   "streak_away": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": 37.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-UNI-MSU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 24.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-NAU-UK": {
+   "games_last7_home": 2,
+   "last5_margin_home": 5.7,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-TNST-TENN": {
+   "games_last7_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-OSU-CONN": {
+   "games_last7_away": 2,
+   "last5_margin_away": 7.7,
+   "streak_away": 2,
+   "games_last7_home": 2,
+   "last5_margin_home": 30.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-UVA-MD": {
+   "games_last7_away": 3,
+   "last5_margin_away": 26.8,
+   "streak_away": 4,
+   "rest_home": 6,
+   "games_last7_home": 1,
+   "last5_margin_home": null,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-SIUE-DUKE": {
+   "games_last7_home": 1,
+   "last5_margin_home": 29.7,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-CARK-ARK": {
+   "games_last7_home": 2,
+   "last5_margin_home": 16.3,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-DEP-NW": {
+   "games_last7_away": 1,
+   "last5_margin_away": 18.7,
+   "streak_away": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-ARIZ-AUB": {
+   "games_last7_away": 1,
+   "last5_margin_away": 14.0,
+   "streak_away": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": null,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-HALL-ALA": {
+   "games_last7_away": 1,
+   "last5_margin_away": 12.3,
+   "streak_away": 3,
+   "games_last7_home": 2,
+   "last5_margin_home": 26.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-13-CBB-XAV-MSST": {
+   "games_last7_away": 2,
+   "last5_margin_away": 37.7,
+   "streak_away": 3,
+   "last5_margin_home": 32.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CBB-STONE-TTU": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 19.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CBB-LSU-GONZ": {
+   "rest_away": 5,
+   "games_last7_away": 1,
+   "last5_margin_away": 41.3,
+   "streak_away": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CBB-COLO-PROV": {
+   "games_last7_home": 2,
+   "last5_margin_home": 13.7,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-SYR-NCST": {
+   "games_last7_away": 1,
+   "last5_margin_away": -2.4,
+   "streak_away": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-WIS-MD": {
+   "games_last7_home": 1,
+   "last5_margin_home": -11.8,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-NW-OSU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 5.0,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-CIN-ISU": {
+   "games_last7_away": 1,
+   "last5_margin_away": -9.6,
+   "streak_away": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-DUKE-MIA": {
+   "games_last7_away": 1,
+   "last5_margin_away": 15.8,
+   "streak_away": 3,
+   "games_last7_home": 1,
+   "last5_margin_home": 12.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-WAKE-SMU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 46.6,
+   "streak_away": 6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-NEB-RUTG": {
+   "games_last7_away": 0,
+   "last5_margin_away": 0.2,
+   "streak_away": -4,
+   "games_last7_home": 1,
+   "last5_margin_home": -16.2,
+   "streak_home": -3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-GT-CLEM": {
+   "games_last7_away": 1,
+   "last5_margin_away": -15.8,
+   "streak_away": -4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-ALA-VAN": {
+   "games_last7_away": 1,
+   "last5_margin_away": 8.6,
+   "streak_away": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": -16.8,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-KSU-TCU": {
+   "games_last7_away": 1,
+   "last5_margin_away": -12.0,
+   "streak_away": -3,
+   "games_last7_home": 0,
+   "last5_margin_home": 1.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-TENN-TAMU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 5.6,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-MICH-ORE": {
+   "games_last7_home": 1,
+   "last5_margin_home": 2.2,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-MIZZ-UGA": {
+   "games_last7_away": 1,
+   "last5_margin_away": 6.2,
+   "streak_away": -1,
+   "games_last7_home": 1,
+   "last5_margin_home": 15.6,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-BC-ND": {
+   "games_last7_away": 1,
+   "last5_margin_away": -6.6,
+   "streak_away": -2,
+   "games_last7_home": 1,
+   "last5_margin_home": 17.4,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-KU-WVU": {
+   "games_last7_away": 1,
+   "last5_margin_away": -6.8,
+   "streak_away": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-AUB-MSST": {
+   "games_last7_away": 1,
+   "last5_margin_away": -11.0,
+   "streak_away": 1,
+   "games_last7_home": 1,
+   "last5_margin_home": -20.4,
+   "streak_home": -5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-ASU-UCF": {
+   "games_last7_away": 1,
+   "last5_margin_away": 0.8,
+   "streak_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-WASH-MSU": {
+   "games_last7_away": 1,
+   "last5_margin_away": -1.0,
+   "streak_away": -1,
+   "games_last7_home": 1,
+   "last5_margin_home": -8.2,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-FLA-UK": {
+   "games_last7_away": 1,
+   "last5_margin_away": -15.8,
+   "streak_away": -2,
+   "games_last7_home": 1,
+   "last5_margin_home": -0.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-LOU-UNC": {
+   "games_last7_away": 1,
+   "last5_margin_away": 16.8,
+   "streak_away": 4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-MINN-PSU": {
+   "games_last7_home": 1,
+   "last5_margin_home": -3.0,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-BAY-BYU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 13.4,
+   "streak_away": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": 1.8,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-TEX-LSU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 8.6,
+   "streak_away": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-UNLV-UNM": {
+   "games_last7_home": 0,
+   "last5_margin_home": 20.6,
+   "streak_home": 6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-PUR-IOWA": {
+   "games_last7_home": 1,
+   "last5_margin_home": 8.2,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-STAN-VT": {
+   "games_last7_home": 0,
+   "last5_margin_home": -3.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-SC-ARK": {
+   "games_last7_away": 1,
+   "last5_margin_away": 9.2,
+   "streak_away": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": -10.2,
+   "streak_home": -2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-TTU-OKST": {
+   "games_last7_away": 1,
+   "last5_margin_away": 10.0,
+   "streak_away": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": 16.0,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-14-CFB-UTAH-ARIZ": {
+   "games_last7_away": 1,
+   "last5_margin_away": 12.0,
+   "streak_away": 9,
+   "games_last7_home": 0,
+   "last5_margin_home": 15.4,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-LOU-MEM": {
+   "rest_away": 8,
+   "games_last7_away": 0,
+   "last5_margin_away": null,
+   "streak_away": 2,
+   "rest_home": 5,
+   "games_last7_home": 1,
+   "last5_margin_home": -6.3,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-BSU-NEB": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 28.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-WM-MICH": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 7.3,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-MIZZ-MARQ": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 27.3,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-CREI-IOWA": {
+   "rest_away": 5,
+   "games_last7_away": 1,
+   "last5_margin_away": 12.0,
+   "streak_away": -1,
+   "rest_home": 5,
+   "games_last7_home": 1,
+   "last5_margin_home": 20.3,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-SYR-SJU": {
+   "rest_away": 6,
+   "games_last7_away": 1,
+   "last5_margin_away": 22.0,
+   "streak_away": -1,
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 28.3,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CBB-UAPB-USC": {
+   "rest_away": 2,
+   "games_last7_away": 2,
+   "last5_margin_away": -46.0,
+   "streak_away": -4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-15-CFB-MISS-OU": {
+   "games_last7_away": 0,
+   "last5_margin_away": 10.2,
+   "streak_away": -1,
+   "games_last7_home": 0,
+   "last5_margin_home": 0.4,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-16-CBB-GRAM-UK": {
+   "rest_away": 7,
+   "games_last7_away": 1,
+   "last5_margin_away": null,
+   "streak_away": -1,
+   "games_last7_home": 2,
+   "last5_margin_home": 4.5,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-16-CBB-LBSU-UCLA": {
+   "games_last7_home": 1,
+   "last5_margin_home": 43.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-RUTG-HOU": {
+   "games_last7_away": 2,
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-ND-FLA": {
+   "rest_away": 6,
+   "games_last7_away": 1,
+   "last5_margin_away": 23.3,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-VILL-PITT": {
+   "rest_away": 3,
+   "games_last7_away": 2,
+   "last5_margin_away": 21.3,
+   "streak_away": 3,
+   "games_last7_home": 1,
+   "last5_margin_home": 18.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-ILL-DUKE": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-MSST-UCF": {
+   "games_last7_home": 2,
+   "last5_margin_home": 8.5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-KENN-ALA": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 21.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-IND-ARK": {
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 15.5,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-EIU-VAN": {
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 30.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-RID-MIA": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 24.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-MSU-TENN": {
+   "games_last7_away": 2,
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-ODU-UVA": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-UNLV-KU": {
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 31.3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-MTST-GONZ": {
+   "games_last7_away": 2,
+   "last5_margin_away": 3.3,
+   "streak_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-17-CBB-AUB-WVU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 32.3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-FLA-HOU": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-WVU-KU": {
+   "games_last7_away": 2,
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-SIE-SJU": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-UNO-TTU": {
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-ULM-LSU": {
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-USD-NEB": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-UNCO-BYU": {
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-CONN-ARIZ": {
+   "games_last7_away": 1,
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-CSUF-UCLA": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-18-CBB-ND-RUTG": {
+   "games_last7_away": 2,
+   "last5_margin_away": 17.0,
+   "games_last7_home": 2,
+   "last5_margin_home": 18.3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-WVU-FLA": {
+   "games_last7_away": 3,
+   "games_last7_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-ND-AUB": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-STET-LOU": {
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-TAMU-TCU": {
+   "games_last7_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-SHU-WIS": {
+   "games_last7_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-19-CBB-KU-HOU": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-OKST-MINN": {
+   "games_last7_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-NU-VT": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-MAN-MIA": {
+   "rest_away": 3,
+   "games_last7_away": 2,
+   "last5_margin_away": -11.8,
+   "streak_away": -2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-LMD-UVA": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-CCAR-TENN": {
+   "last5_margin_away": -2.4,
+   "streak_away": -1,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-IOWA-XAV": {
+   "games_last7_away": 1,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-MVSU-ARK": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-UCF-VAN": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-UK-IU": {
+   "games_last7_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-UGA-GT": {
+   "games_last7_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CBB-EIU-ILL": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CFB-CLEM-DUKE": {
+   "games_last7_home": 1,
+   "last5_margin_home": 14.2,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-20-CFB-ORE-MSU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 7.4,
+   "games_last7_home": 1,
+   "last5_margin_home": -4.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CBB-DET-MSU": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 18.4,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CBB-QNC-LSU": {
+   "rest_away": 7,
+   "games_last7_away": 1,
+   "last5_margin_away": -11.0,
+   "streak_away": 1,
+   "rest_home": 3,
+   "games_last7_home": 2,
+   "last5_margin_home": 27.4,
+   "streak_home": 5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CBB-MICH-VILL": {
+   "games_last7_away": 1,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CBB-DUKE-WSU": {
+   "games_last7_away": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-WAKE-GT": {
+   "games_last7_away": 1,
+   "last5_margin_away": 44.2,
+   "games_last7_home": 1,
+   "last5_margin_home": -13.6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-OSU-NEB": {
+   "games_last7_away": 1,
+   "last5_margin_away": 3.4,
+   "games_last7_home": 1,
+   "last5_margin_home": 1.4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-COLO-CIN": {
+   "rest_away": 8,
+   "games_last7_away": 0,
+   "last5_margin_away": -6.6,
+   "games_last7_home": 1,
+   "last5_margin_home": -9.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-SYR-BC": {
+   "games_last7_away": 1,
+   "last5_margin_away": -1.2,
+   "games_last7_home": 1,
+   "last5_margin_home": -11.6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-BYU-KU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 3.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-VAN-FLA": {
+   "games_last7_away": 1,
+   "last5_margin_away": -15.0,
+   "games_last7_home": 1,
+   "last5_margin_home": -8.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-WOF-MISS": {
+   "games_last7_home": 1,
+   "last5_margin_home": 1.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-HOU-WVU": {
+   "rest_away": 8,
+   "games_last7_away": 0,
+   "last5_margin_away": 2.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-CHAT-ALA": {
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 5.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-IOWA-ILL": {
+   "games_last7_away": 1,
+   "last5_margin_away": 15.8,
+   "last5_margin_home": 3.6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-UCLA-MICH": {
+   "last5_margin_away": 15.4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-ARK-TEX": {
+   "games_last7_away": 1,
+   "last5_margin_away": 0.8,
+   "games_last7_home": 1,
+   "last5_margin_home": 9.4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-IU-WASH": {
+   "games_last7_home": 1,
+   "last5_margin_home": 1.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-TTU-BAY": {
+   "games_last7_away": 1,
+   "last5_margin_away": 10.6,
+   "games_last7_home": 1,
+   "last5_margin_home": 2.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-RUTG-PSU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 6.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-NCST-FSU": {
+   "rest_home": 8,
+   "games_last7_home": 0,
+   "last5_margin_home": -6.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-TAMU-OKLA": {
+   "games_last7_away": 1,
+   "last5_margin_away": -2.8,
+   "games_last7_home": 1,
+   "last5_margin_home": 1.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-MD-USC": {
+   "games_last7_away": 1,
+   "last5_margin_away": -6.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-VT-MIA": {
+   "games_last7_away": 1,
+   "last5_margin_away": -6.4,
+   "games_last7_home": 1,
+   "last5_margin_home": 8.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-ARIZ-KSU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 9.8,
+   "games_last7_home": 1,
+   "last5_margin_home": -10.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-PITT-LOU": {
+   "games_last7_home": 1,
+   "last5_margin_home": 17.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-UK-MIZZ": {
+   "games_last7_away": 1,
+   "last5_margin_away": -1.8,
+   "games_last7_home": 1,
+   "last5_margin_home": -4.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-UGA-SC": {
+   "games_last7_away": 1,
+   "last5_margin_away": 16.2,
+   "games_last7_home": 1,
+   "last5_margin_home": 3.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-SMU-ND": {
+   "games_last7_home": 1,
+   "last5_margin_home": 22.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-UTAH-TCU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 8.8,
+   "games_last7_home": 1,
+   "last5_margin_home": 4.4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-21-CFB-OKST-ASU": {
+   "games_last7_away": 1,
+   "last5_margin_away": 8.2,
+   "games_last7_home": 1,
+   "last5_margin_home": -0.2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-22-CBB-BUT-NEB": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-22-CBB-VT-OKST": {
+   "games_last7_away": 2,
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-22-CBB-UTAH-MINN": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-11-22-CBB-DEL-UCLA": {
+   "games_last7_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-04-CBB-KSU-HALL": {
+   "last5_margin_home": 10.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-10-CBB-ISU-IOWA": {
+   "last5_margin_away": 13.8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-12-CBB-FSU-TAMU": {
+   "rest_home": 6,
+   "games_last7_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-16-CBB-UWG-UGA": {
+   "last5_margin_home": 3.6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-18-CBB-GCU-FLA": {
+   "rest_home": 6,
+   "games_last7_home": 1,
+   "last5_margin_home": 13.2,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-18-CBB-UALR-KSU": {
+   "games_last7_home": 1,
+   "last5_margin_home": -7.2,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CFB-TTU-MIA": {
+   "rest_home": 14,
+   "games_last7_home": 0,
+   "last5_margin_home": 8.6,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-HALL-GTWN": {
+   "games_last7_away": 2,
+   "last5_margin_away": 14.6,
+   "streak_away": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-KU-OSU": {
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 10.2,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-SYR-PROV": {
+   "rest_away": 3,
+   "games_last7_away": 2,
+   "last5_margin_away": 29.2,
+   "streak_away": 7,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-SCAR-MD": {
+   "games_last7_home": 1,
+   "last5_margin_home": 5.6,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-UNC-UK": {
+   "rest_away": 4,
+   "games_last7_away": 2,
+   "last5_margin_away": 0.0,
+   "streak_away": 3,
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 9.4,
+   "streak_home": 4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-WVU-WAKE": {
+   "rest_away": 3,
+   "games_last7_away": 2,
+   "last5_margin_away": 27.8,
+   "streak_away": 6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-WIS-AUB": {
+   "games_last7_home": 2,
+   "last5_margin_home": 32.4,
+   "streak_home": 5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-VT-UCF": {
+   "rest_away": 6,
+   "games_last7_away": 1,
+   "last5_margin_away": 13.6,
+   "streak_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-GONZ-MSU": {
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 13.0,
+   "streak_home": 6,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-COLO-PUR": {
+   "rest_home": 8,
+   "games_last7_home": 0,
+   "last5_margin_home": -0.8,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-XAV-MARQ": {
+   "last5_margin_away": 12.2,
+   "streak_away": 2,
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 24.4,
+   "streak_home": 4,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-VILL-CREI": {
+   "rest_away": 7,
+   "games_last7_away": 1,
+   "last5_margin_away": 4.6,
+   "streak_away": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-DEP-SJU": {
+   "rest_away": 7,
+   "games_last7_away": 1,
+   "last5_margin_away": 7.2,
+   "streak_away": -1,
+   "rest_home": 7,
+   "games_last7_home": 1,
+   "last5_margin_home": 13.0,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-19-CBB-CLEM-CIN": {
+   "rest_home": 5,
+   "games_last7_home": 1,
+   "last5_margin_home": 14.8,
+   "streak_home": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-20-CBB-HOU-FSU": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 6.2,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-20-CBB-ILL-MIZ": {
+   "rest_away": 8,
+   "games_last7_away": 0,
+   "last5_margin_away": 35.6,
+   "streak_away": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-20-CBB-ARMY-RUTG": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 8.4,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-20-CBB-GWEB-UGA": {
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 7.8,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-20-CBB-ALCN-MINN": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": -4.8,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-UNF-TAMU": {
+   "rest_home": 4,
+   "games_last7_home": 1,
+   "last5_margin_home": 20.8,
+   "streak_home": 5,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-LEM-ND": {
+   "rest_home": 9,
+   "games_last7_home": 0,
+   "last5_margin_home": 7.6,
+   "streak_home": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-DETM-MICH": {
+   "rest_home": 9,
+   "games_last7_home": 0,
+   "last5_margin_home": 15.0,
+   "streak_home": 1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-MILW-VAN": {
+   "rest_home": 3,
+   "games_last7_home": 1,
+   "last5_margin_home": 32.8,
+   "streak_home": 12,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-CBU-PUR": {
+   "rest_home": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": 2.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-VMI-VT": {
+   "rest_home": 2,
+   "games_last7_home": 1,
+   "last5_margin_home": 12.0,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-TTU-DUKE": {
+   "rest_away": 6,
+   "games_last7_away": 1,
+   "last5_margin_away": 17.0,
+   "streak_away": 1,
+   "rest_home": 4,
+   "games_last7_home": 2,
+   "last5_margin_home": 20.0,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-ALA-IOWA": {
+   "rest_away": 5,
+   "games_last7_away": 1,
+   "last5_margin_away": -5.4,
+   "streak_away": 2,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-FAMU-FLA": {
+   "rest_home": 3,
+   "games_last7_home": 1,
+   "last5_margin_home": 11.4,
+   "streak_home": 3,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-SCST-WVU": {
+   "rest_home": 2,
+   "games_last7_home": 2,
+   "last5_margin_home": 22.4,
+   "streak_home": 7,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-21-CBB-CIT-UNC": {
+   "rest_home": 2,
+   "games_last7_home": 2,
+   "last5_margin_home": -3.6,
+   "streak_home": -1,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
+  },
+  "2026-12-22-CBB-BING-SYR": {
+   "streak_home": 8,
+   "backfill_source": "ESPN team schedule pages (www/africa/uk editions), plus official school sites for Vanderbilt, Syracuse, Florida State (CBB) and Baylor (CFB) and on3 for Texas Tech (CBB); fetched 2026-12-30; rows in research/c*b_results_*.csv"
   }
  }
 }
