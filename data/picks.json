@@ -587,6 +587,16 @@
   "dk_odds": "-110",
   "fd_odds": "-106",
   "kalshi_odds": "-104",
+  "result": "W"
+ },
+ {
+  "id": "2027-01-01-potd",
+  "date": "2027-01-01",
+  "kind": "Pick of the day",
+  "pick": "TEX -3.5",
+  "dk_odds": "-105",
+  "fd_odds": "-106",
+  "kalshi_odds": "+104",
   "result": "pending"
  }
 ]

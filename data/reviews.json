@@ -747,5 +747,16 @@
   "went_well": "Penn State +1.5 was the right side of a near pick'em, and Utah Jazz +5.5 and Warriors +6.5 covered, and neither was a fluke, with L022 putting us on Golden State over the Houston -6.5 it replaced. Notre Dame -5.5 and Phoenix -4.5 were clean favorite covers, and Georgia Tech +20.5 got there by the hook, so don't count that one as much.",
   "went_wrong": "The big misses were road underdogs: Cal, Oregon and Seton Hall all lost by 9 to 18 on 1-point edges, and in the NBA the Pelicans, Wizards and Bulls dogs were line-was-right losses. St. John's -3.5 was a bad read (Providence won by 21), Miami +1.5 lost by 17 after Utah took over in the 2nd half, and L001/L027 flipped us onto Pelicans +9.5 when the Pistons -9.5 it replaced won by 18.",
   "improve": "1) New lesson L034: in CBB true road games, skip road dogs of 3 to 9.5 points on edges under 1.5 and take the home favorite or pass (those picks are 11-14 this season, 1-5 since Dec 15, so this is a small-sample idea to test). 2) Road picks went 2-12 on the full board yesterday, but that's one night; just keep watching it in the weekly home vs away split rather than adding another rule."
+ },
+ {
+  "id": "2026-12-31-daily",
+  "date": "2026-12-31",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 3-14 · ML 15-2 · POTD W · CLV +0.3 · Brier 0.141 vs mkt 0.147",
+  "summary": "No official plays on New Year's Eve. The full board went 3-14 ATS (NBA 2-7, CFB 1-3, CBB 0-3, NFL 0-1) but 15-2 straight up, with an average CLV of +0.3 on the 7 games with a real close, and the model's win chances edged the market's (Brier 0.141 vs 0.147). Of the 14 spread losses, none were bad beats, 3 were close or hook losses (Clippers and Baylor by the hook, Heat by 5) and 11 were real misses; no lesson was dropped and one new lesson (L035) was added.",
+  "went_well": "Phoenix +2.5 was the best read of the night: the line moved all the way to PHX -1.5 by tip (+4 points of CLV) and the Suns beat a short-handed Knicks team by 19. Nebraska +2.5 cashed with a real 4th-quarter comeback, and L022 put us on Orlando +2.5 over the IND -2.5 it replaced, which won by 25.",
+  "went_wrong": "We took the underdog in 15 of 17 games and went 3-12 on them, and most of the favorites won big (Spurs, Nets, UConn, Creighton, UCLA, Ole Miss), so these were line-was-right losses, not bad luck. The lesson flips hurt again: L001/L027/L033/L024 moved us to Bucks +10.5 and L026/L022/L024 moved us to Heat +2.5, and both lost while the ATL and OKC sides they replaced covered, and L006 flipped us to CIN -11.5, which only won by 7 in OT.",
+  "improve": "1) New lesson L035: for now only L022 gets to flip a pick off the raw side, because flips by the other lessons are 15-29 ATS since Dec 10 while the raw sides they replaced went 28-15 (found by looking back, so it has to prove itself on new games). 2) The 3-12 night on underdogs is one night, and dog leans are already tracked (L033, L034, dropped L011), so just watch the favorite vs underdog split in the weekly review instead of adding another rule."
  }
 ]
