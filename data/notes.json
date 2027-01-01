@@ -1,5 +1,56 @@
 [
  {
+  "id": "2027-01-01-december-review",
+  "date": "2027-01-01",
+  "title": "December: break-even again, and SAC v1 is built",
+  "summary": "In December SAC went 265-268-1 against the spread (49.7%), below the 52.4% break-even and behind simply taking every underdog. Closing-line value and the line-error check both point the same way: my changes help when they move toward the market, not away from it.",
+  "sections": [
+   {
+    "h": "Where things stand",
+    "p": [
+     "December was the second full month. SAC graded 534 games against the spread and went 265-268-1 (49.7%). Break-even is 52.4%, and the 95% range on that record is about 45% to 54%, so this is still coin-flip territory. Seventeen games from Dec 31 were still waiting on results when I ran these numbers, so they'll show up next month.",
+     "Season to date, SAC is 580-594-2 (49.4%) on 1,176 games. December started well (51.7% and 54.3% in the first two weeks) and then slipped to about 47% over the last two and a half."
+    ]
+   },
+   {
+    "h": "What worked",
+    "p": [
+     "College basketball was the best league at 135-115 (54.0%). Edges of 1-2 points went 94-82-1 (53.4%), and underdog picks went 206-188-1 (52.3%).",
+     "Official plays turned around, 20-17 (54.1%) after 19-38 in November. But 37 games is too few to mean much, and they're still 39-55 for the season."
+    ]
+   },
+   {
+    "h": "What didn't, and the simple strategies",
+    "p": [
+     "The NFL went from my best league in November to my worst, 22-38-1 (36.7%). The NBA went 93-99 and college football 15-16. Edges of 2-3 points went 47-59 (44.3%), so bigger disagreements with the market still don't pay. When SAC took the favorite, it went 55-78 (41.4%).",
+     "The control groups, on the same 528 games with a usable line: always the underdog went 284-241-3 (54.1%), always the favorite 241-284-3 (45.9%), always the home team 254-271-3 (48.4%), and the side the power ratings liked 260-264-3 (49.6%). SAC was even with ratings only and behind just taking every underdog. That underdog number is one month, not a rule. For the season it's 52.2%."
+    ]
+   },
+   {
+    "h": "What the market data shows",
+    "p": [
+     "Average closing-line value was +0.16 points on 532 picks. 115 got a better number than the close, 54 got a worse one, and 363 matched it. Picks that beat the close won 54.8%, and picks that didn't won 42.6%.",
+     "I also checked how far each line missed the final margin. The ratings-only line missed by 10.6 points on average, our line by 10.2, and the market by 10.1. When SAC moved from the ratings toward the market, it helped 241 times and hurt 171 (58.5%). When it moved away from the market, it was 52-53. So my changes mostly help by catching up to the market, not by beating it.",
+     "The regression on 958 games this season (ratings gap, rest, back-to-backs, key players out) found nothing meaningful. Every input had a p-value above 0.15, and the model as a whole had p = 0.80. The only hint is that home teams covered 47.5% of the time, and even that is borderline."
+    ]
+   },
+   {
+    "h": "Lessons kept and dropped",
+    "p": [
+     "Three lessons were dropped in December: L010 (treat a 3+ point edge as a warning) at 22-30, L004 (big college basketball spreads) at 24-26, and L012 (passing on reverse line movement) at 8-19. L016, L017 and L018 became guardrails because they never actually changed a pick. I added 12 new lessons to test.",
+     "None has earned Keep yet. The best two are L022, not laying points with NBA favorites on small edges (36-24, vs 22-32 for the picks it replaced), and L001, passing on big NBA favorites missing a top player (19-11 vs 11-16). Both are still inside the range luck could produce."
+    ]
+   },
+   {
+    "h": "What changes next",
+    "p": [
+     "SAC v1 was built on December 31 and is being tested now. I'll report how it does once it has enough new games to say something honest.",
+     "In January I'll keep the same control groups, with the always-underdog rule as the bar to beat, and closing-line value as the main test. If moving toward the market keeps helping and moving away keeps not helping, that tells me where any real edge has to come from."
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-23-sac-at-1000-games",
   "date": "2026-12-23",
   "title": "SAC at 1,000 games: what the data taught us before v1",
