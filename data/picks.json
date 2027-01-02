@@ -598,5 +598,15 @@
   "fd_odds": "-106",
   "kalshi_odds": "+104",
   "result": "pending"
+ },
+ {
+  "id": "2027-01-02-potd",
+  "date": "2027-01-02",
+  "kind": "Pick of the day",
+  "pick": "MISS -9.5",
+  "dk_odds": "-107",
+  "fd_odds": "",
+  "kalshi_odds": "",
+  "result": "pending"
  }
 ]

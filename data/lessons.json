@@ -6,15 +6,15 @@
   "league": "NBA",
   "situation": "Big favorite, star injury",
   "status": "Testing",
-  "picks": 30,
+  "picks": 31,
   "wins": 19,
-  "losses": 11,
+  "losses": 12,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 11,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 12,
   "without_losses": 16,
   "without_pushes": 0,
-  "evidence": "From Nov 2 review: DAL -9.5 lost outright to SAC with Kyrie sitting. Jan 1 recount (Dec 31 games added: MIL +10.5 lost by 17 at ATL; the ATL -10.5 it replaced covered): 19-11 (63%), 95% range 46-78%, p=0.15, with lesson 19-11 vs without 11-16, avg CLV +0.3 on 23, 30/50 picks needed."
+  "evidence": "From Nov 2 review: DAL -9.5 lost outright to SAC with Kyrie sitting. Jan 2 recount (BOS-UTA: UTA +8.5 lost by 14; the BOS -8.5 it replaced covered): 19-12 (61%), 95% range 44-76%, p=0.21, with lesson 19-12 vs without 12-16, avg CLV +0.3 on 24, 31/50 picks needed."
  },
  {
   "id": "L002",
@@ -27,11 +27,11 @@
   "wins": 0,
   "losses": 4,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 1,
   "without_losses": 3,
   "without_pushes": 0,
-  "evidence": "From Nov 2 review: neutral-site ranked games went 2-3 ATS (MIA, OSU, ISU lost). Often left untagged on official neutral-site majors, so it isn't getting tested where it matters. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 0-4 (0%), 95% range 0-49%, p=1.00, with lesson 0-4 vs without 1-3, avg CLV -1.0 on 1, 4/50 picks needed."
+  "evidence": "From Nov 2 review: neutral-site ranked games went 2-3 ATS (MIA, OSU, ISU lost). Often left untagged on official neutral-site majors, so it isn't getting tested where it matters. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 0-4 (0%), 95% range 0-49%, p=1.00, with lesson 0-4 vs without 1-3, avg CLV -1.0 on 1, 4/50 picks needed."
  },
  {
   "id": "L004",
@@ -44,11 +44,11 @@
   "wins": 24,
   "losses": 26,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 23,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 24,
   "without_losses": 25,
   "without_pushes": 0,
-  "evidence": "Nov 2-3: 25+ dogs went 4-4 with two backdoor wins while laying 23.5+ went 7-3. Re-opened under stricter rules (Nov 13) after being Keep under the old 15-pick rule. Testing -> Dropped Dec 17 (under 50% at 50 picks; went 1-3 on Dec 16). Jan 1 recount (no newly tagged games Dec 31, record unchanged): 24-26 (48%), 95% range 35-61%, p=0.78, with lesson 24-26 vs without 23-25, avg CLV +0.5 on 30, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced went 24-25, no better than it, so it was just noise."
+  "evidence": "Nov 2-3: 25+ dogs went 4-4 with two backdoor wins while laying 23.5+ went 7-3. Re-opened under stricter rules (Nov 13) after being Keep under the old 15-pick rule. Testing -> Dropped Dec 17 (under 50% at 50 picks; went 1-3 on Dec 16). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 24-26 (48%), 95% range 35-61%, p=0.78, with lesson 24-26 vs without 24-25, avg CLV +0.5 on 30, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced went 24-25, no better than it, so it was just noise."
  },
  {
   "id": "L005",
@@ -61,11 +61,11 @@
   "wins": 2,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 2,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "From Nov 4 review: MEM -6.5 (1.5-pt edge) lost outright to an IND team missing four rotation players. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 2-1 (67%), 95% range 21-94%, p=0.54, with lesson 2-1 vs without 2-1, avg CLV +2.0 on 2, 3/50 picks needed."
+  "evidence": "From Nov 4 review: MEM -6.5 (1.5-pt edge) lost outright to an IND team missing four rotation players. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 2-1 (67%), 95% range 21-94%, p=0.54, with lesson 2-1 vs without 2-1, avg CLV +2.0 on 2, 3/50 picks needed."
  },
  {
   "id": "L006",
@@ -78,11 +78,11 @@
   "wins": 8,
   "losses": 11,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 10,
   "without_losses": 9,
   "without_pushes": 0,
-  "evidence": "From Nov 5 review: BAL +10.5 (rookie QB, 1-pt edge) lost by 23 and ORL +1.5 (no Banchero/Suggs) lost by 13. Mirror of L005. Jan 1 recount (Dec 31 games added: CIN -11.5 won by 7 in OT vs BAL; the BAL +11.5 it replaced covered): 8-11 (42%), 95% range 23-64%, p=0.87, with lesson 8-11 vs without 10-9, avg CLV -0.4 on 9, 19/50 picks needed."
+  "evidence": "From Nov 5 review: BAL +10.5 (rookie QB, 1-pt edge) lost by 23 and ORL +1.5 (no Banchero/Suggs) lost by 13. Mirror of L005. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 8-11 (42%), 95% range 23-64%, p=0.87, with lesson 8-11 vs without 10-9, avg CLV -0.4 on 9, 19/50 picks needed."
  },
  {
   "id": "L007",
@@ -95,11 +95,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 1,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Nov 6: dogs picked mainly off line drops or money splits went 1-5 ATS. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 1-0, 1/50 picks needed."
+  "evidence": "Nov 6: dogs picked mainly off line drops or money splits went 1-5 ATS. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 1-0, 1/50 picks needed."
  },
  {
   "id": "L008",
@@ -112,11 +112,11 @@
   "wins": 25,
   "losses": 26,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 26,
   "without_losses": 25,
   "without_pushes": 0,
-  "evidence": "Nov 7 review: split picks went 21-27 ATS across Nov 2-7. Re-opened under stricter rules (Nov 13); Testing -> Dropped Nov 19 (under 50% at 51 picks). Jan 1 recount (no newly tagged games Dec 31, record unchanged): 25-26 (49%), 95% range 36-62%, p=0.73, with lesson 25-26 vs without 26-25, avg CLV +0.0 on 28, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced went 26-25, basically the same, so there's no clear pattern to test."
+  "evidence": "Nov 7 review: split picks went 21-27 ATS across Nov 2-7. Re-opened under stricter rules (Nov 13); Testing -> Dropped Nov 19 (under 50% at 51 picks). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 25-26 (49%), 95% range 36-62%, p=0.73, with lesson 25-26 vs without 26-25, avg CLV +0.0 on 28, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced went 26-25, basically the same, so there's no clear pattern to test."
  },
  {
   "id": "L009",
@@ -129,11 +129,11 @@
   "wins": 3,
   "losses": 2,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 2,
   "without_losses": 3,
   "without_pushes": 0,
-  "evidence": "Nov 2-8: NBA injury/spot fades went about 3-6 ATS on 1-2 pt edges, and all five POTD losses were NBA spot plays. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 3-2 (60%), 95% range 23-88%, p=0.54, with lesson 3-2 vs without 2-3, avg CLV +0.3 on 3, 5/50 picks needed. POTD ban part: the Dec 20 POTD (Celtics -6.5) was the kind of injury-fade play this keeps out of the POTD, and it lost."
+  "evidence": "Nov 2-8: NBA injury/spot fades went about 3-6 ATS on 1-2 pt edges, and all five POTD losses were NBA spot plays. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 3-2 (60%), 95% range 23-88%, p=0.54, with lesson 3-2 vs without 2-3, avg CLV +0.3 on 3, 5/50 picks needed."
  },
  {
   "id": "L010",
@@ -146,11 +146,11 @@
   "wins": 22,
   "losses": 30,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 25,
   "without_losses": 27,
   "without_pushes": 0,
-  "evidence": "Nov 2-8 board by edge size: under 1 pt 61%, 1-2 pts 59%, 2-3 pts 53%, 3+ pts 50%; bigger disagreements with the market lost more often. Testing -> Dropped Dec 15 (under 50% at 52 picks and behind its without record). Jan 1 recount (no newly tagged games Dec 31, record unchanged): 22-30 (42%), 95% range 30-56%, p=0.94, with lesson 22-30 vs without 25-27, avg CLV +0.2 on 43, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced also lost (25-27), so big-edge games were close to a coin flip either way."
+  "evidence": "Nov 2-8 board by edge size: under 1 pt 61%, 1-2 pts 59%, 2-3 pts 53%, 3+ pts 50%; bigger disagreements with the market lost more often. Testing -> Dropped Dec 15 (under 50% at 52 picks and behind its without record). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 22-30 (42%), 95% range 30-56%, p=0.94, with lesson 22-30 vs without 25-27, avg CLV +0.2 on 43, doesn't pass BH. Stays Dropped. no follow-up: the picks it replaced also lost (25-27), so big-edge games were close to a coin flip either way."
  },
  {
   "id": "L011",
@@ -163,11 +163,11 @@
   "wins": 25,
   "losses": 29,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 29,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 28,
   "without_losses": 25,
   "without_pushes": 0,
-  "evidence": "Nov 2-8 board: favorites 57-32 ATS, underdogs 29-33. Testing -> Dropped Nov 30 (under 50% at 54 picks). Jan 1 recount (no newly tagged games Dec 31, record unchanged): 25-29 (46%), 95% range 34-59%, p=0.85, with lesson 25-29 vs without 29-25, avg CLV -0.2 on 20, doesn't pass BH. Stays Dropped. no follow-up: the dog picks it replaced went 29-25, within noise, and L016 already tests keeping CBB dogs."
+  "evidence": "Nov 2-8 board: favorites 57-32 ATS, underdogs 29-33. Testing -> Dropped Nov 30 (under 50% at 54 picks). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 25-29 (46%), 95% range 34-59%, p=0.85, with lesson 25-29 vs without 28-25, avg CLV -0.2 on 20, doesn't pass BH. Stays Dropped. no follow-up: the dog picks it replaced went 29-25, within noise, and L016 already tests keeping CBB dogs."
  },
  {
   "id": "L012",
@@ -180,11 +180,11 @@
   "wins": 8,
   "losses": 19,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 16,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 15,
   "without_losses": 10,
   "without_pushes": 0,
-  "evidence": "Nov 10 review: PHI +1.5 on a 2-pt edge lost by 22 after the line flipped against it with the money on Philly. Mirror of L007. Testing -> Dropped Dec 22, dropped by rule (1) clearly losing: top of its 95% range is under 50%; (2) 7 wins worse than its without record. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 8-19 (30%), 95% range 16-48%, p=1.00, with lesson 8-19 vs without 16-10, avg CLV +0.5 on 13, 27/50 picks needed. Stays Dropped. no follow-up: the picks it replaced went 16-10, so the fix is just not flipping on reverse line moves, which is what the model does with no lesson."
+  "evidence": "Nov 10 review: PHI +1.5 on a 2-pt edge lost by 22 after the line flipped against it with the money on Philly. Mirror of L007. Testing -> Dropped Dec 22, dropped by rule (1) clearly losing: top of its 95% range is under 50%; (2) 7 wins worse than its without record. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 8-19 (30%), 95% range 16-48%, p=1.00, with lesson 8-19 vs without 15-10, avg CLV +0.5 on 13, 27/50 picks needed. Stays Dropped. no follow-up: the picks it replaced went 16-10, so the fix is just not flipping on reverse line moves, which is what the model does with no lesson."
  },
  {
   "id": "L013",
@@ -197,11 +197,11 @@
   "wins": 0,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 1,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Added at Isaac's request: early-season records are mostly noise. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 1-0, avg CLV -1.0 on 1, 1/50 picks needed."
+  "evidence": "Added at Isaac's request: early-season records are mostly noise. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 1-0, avg CLV -1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L014",
@@ -214,11 +214,11 @@
   "wins": 0,
   "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Added at Isaac's request: raw records against weak schedules can make teams look better than they are. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 0-1, avg CLV +3.0 on 1, 1/50 picks needed."
+  "evidence": "Added at Isaac's request: raw records against weak schedules can make teams look better than they are. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 0-1 (0%), 95% range 0-79%, p=1.00, with lesson 0-1 vs without 0-1, avg CLV +3.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L016",
@@ -231,11 +231,11 @@
   "wins": 25,
   "losses": 13,
   "pushes": 1,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 25,
   "without_losses": 13,
-  "without_pushes": 1,
-  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its wins and losses have always matched the picks it replaced, so it has never changed a pick (the one push is a game the without count skipped), and the L011 flip it guards against was dropped Nov 30."
+  "without_pushes": 0,
+  "evidence": "Nov 12 review: L011 flips in CBB were 1-5 ATS while its NBA flips were 2-0. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 25-13-1 (66%), 95% range 50-79%, p=0.07, with lesson 25-13 vs without 25-13, avg CLV +0.5 on 11, 38/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its wins and losses have always matched the picks it replaced, so it has never changed a pick (the one push is a game the without count skipped), and the L011 flip it guards against was dropped Nov 30. Still never changing a pick."
  },
  {
   "id": "L017",
@@ -248,11 +248,11 @@
   "wins": 26,
   "losses": 23,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 26,
   "without_losses": 23,
   "without_pushes": 0,
-  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Jan 1 recount (no newly tagged games Dec 31, record unchanged): 26-23 (53%), 95% range 39-66%, p=0.52, with lesson 26-23 vs without 26-23, avg CLV +0.5 on 35, 49/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick, and the L010 and L004 rules it refers to have both been dropped."
+  "evidence": "Nov 13 review: nine 25+ CBB favorites laid against Torvik dog leans of 8-15 pts went 2-7 ATS (raw dog side 7-2). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 26-23 (53%), 95% range 39-66%, p=0.52, with lesson 26-23 vs without 26-23, avg CLV +0.5 on 35, 49/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick, and the L010 and L004 rules it refers to have both been dropped. Still never changing a pick."
  },
  {
   "id": "L018",
@@ -265,11 +265,11 @@
   "wins": 6,
   "losses": 10,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 6,
   "without_losses": 10,
   "without_pushes": 0,
-  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick; it works as a 'state your reason' check, not a tested edge."
+  "evidence": "Week of Nov 9-15: picks against the ratings side went 19-29 ATS while picks agreeing went 24-24. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 6-10 (38%), 95% range 18-61%, p=0.93, with lesson 6-10 vs without 6-10, avg CLV +0.0 on 10, 16/50 picks needed. Relabeled Guardrail on Dec 23 (Isaac's cleanup): its record has always matched the picks it replaced, so it has never changed a pick; it works as a 'state your reason' check, not a tested edge. Still never changing a pick."
  },
  {
   "id": "L019",
@@ -282,11 +282,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (momentum). Tag only games where this flipped or decided the pick. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
+  "evidence": "Isaac's idea (momentum). Tag only games where this flipped or decided the pick. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L020",
@@ -299,11 +299,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (good teams are due). Real version is regression, not the gambler's fallacy. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
+  "evidence": "Isaac's idea (good teams are due). Real version is regression, not the gambler's fallacy. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +1.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L021",
@@ -316,11 +316,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "Isaac's idea (e.g. Miami in snowy Buffalo). Rare spot, will take a while to test. Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "Isaac's idea (e.g. Miami in snowy Buffalo). Rare spot, will take a while to test. Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L022",
@@ -329,15 +329,15 @@
   "league": "NBA",
   "situation": "NBA favorite, small edge",
   "status": "Testing",
-  "picks": 60,
+  "picks": 63,
   "wins": 36,
-  "losses": 24,
+  "losses": 27,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 22,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 25,
   "without_losses": 32,
   "without_pushes": 0,
-  "evidence": "From the Dec 2 review: NBA favorites were 14-28 ATS since Nov 23 and 45% for the season. Close cousin of dropped L011 run the other way. Jan 1 recount (Dec 31 games added: ORL +2.5 won by 25 (the IND -2.5 it replaced lost) and MIA +2.5 lost by 5 (the OKC -2.5 it replaced covered)): 36-24 (60%), 95% range 47-71%, p=0.15, with lesson 36-24 vs without 22-32, avg CLV +0.1 on 48, doesn't pass BH. Beats its without record but isn't clear of luck yet, stays Testing."
+  "evidence": "From the Dec 2 review: NBA favorites were 14-28 ATS since Nov 23 and 45% for the season. Close cousin of dropped L011 run the other way. Jan 2 recount (Jan 1 games added: WAS +12.5, ORL +7.5 and UTA +8.5 all lost while the SAS, DET and BOS sides they replaced covered; 18-19 since Dec 20 vs 18-8 before): 36-27 (57%), 95% range 45-69%, p=0.27, with lesson 36-27 vs without 25-32, avg CLV +0.1 on 50, doesn't pass BH. Beats its without record but isn't clear of luck yet, stays Testing."
  },
  {
   "id": "L023",
@@ -350,11 +350,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From the Dec 20 review: five NFL picks against teams missing their starting QB went 0-5 ATS (Bucs -6.5 vs NO, Commanders -5.5 vs ATL, Texans -3.5 vs JAX, Steelers -2.5 vs BAL, Browns +3 vs NYG), all on edges of 1 point or less. NFL cousin of L005 (NBA). Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From the Dec 20 review: five NFL picks against teams missing their starting QB went 0-5 ATS (Bucs -6.5 vs NO, Commanders -5.5 vs ATL, Texans -3.5 vs JAX, Steelers -2.5 vs BAL, Browns +3 vs NYG), all on edges of 1 point or less. NFL cousin of L005 (NBA). Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L024",
@@ -367,11 +367,11 @@
   "wins": 6,
   "losses": 8,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 7,
   "without_losses": 4,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the hotter team covered only 132 of 302 past games (44%). Jan 1 recount (Dec 31 games added: MIL +10.5 and MIA +2.5 both lost while the ATL and OKC sides they replaced covered): 6-8 (43%), 95% range 21-67%, p=0.84, with lesson 6-8 vs without 7-4, avg CLV -0.2 on 9, 14/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the hotter team covered only 132 of 302 past games (44%). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 6-8 (43%), 95% range 21-67%, p=0.84, with lesson 6-8 vs without 7-4, avg CLV -0.2 on 9, 14/50 picks needed."
  },
  {
   "id": "L025",
@@ -384,11 +384,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): injury adjustments (avg 1.7 pts) moved the line the right way only 48% of the time, and picks involving key players out went about 46%. Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): injury adjustments (avg 1.7 pts) moved the line the right way only 48% of the time, and picks involving key players out went about 46%. Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L026",
@@ -401,11 +401,11 @@
   "wins": 2,
   "losses": 7,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 5,
   "without_losses": 2,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): home favorites of 3.5 or less covered 71 of 161 past games (44%). Jan 1 recount (Dec 31 games added: ORL +2.5 won while IND -2.5 lost, MIA +2.5 lost while OKC -2.5 covered): 2-7 (22%), 95% range 6-55%, p=0.99, with lesson 2-7 vs without 5-2, avg CLV +0.0 on 7, 9/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): home favorites of 3.5 or less covered 71 of 161 past games (44%). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 2-7 (22%), 95% range 6-55%, p=0.99, with lesson 2-7 vs without 5-2, avg CLV +0.0 on 7, 9/50 picks needed."
  },
  {
   "id": "L027",
@@ -418,11 +418,11 @@
   "wins": 2,
   "losses": 3,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 3,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): NBA home favorites of 8+ covered 26 of 63 past games (41%). Jan 1 recount (Dec 31 games added: MIL +10.5 lost by 17; the ATL -10.5 it replaced covered): 2-3 (40%), 95% range 12-77%, p=0.84, with lesson 2-3 vs without 3-1, avg CLV -0.2 on 4, 5/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): NBA home favorites of 8+ covered 26 of 63 past games (41%). Jan 2 recount (no newly tagged games Jan 1, record unchanged): 2-3 (40%), 95% range 12-77%, p=0.84, with lesson 2-3 vs without 3-1, avg CLV -0.2 on 4, 5/50 picks needed."
  },
  {
   "id": "L028",
@@ -435,11 +435,11 @@
   "wins": 1,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the fresher team covered 12 of 17 past games (small sample). Applies only to NBA and CBB. Jan 1 recount (no newly tagged games Dec 31, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +0.0 on 1, 1/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the fresher team covered 12 of 17 past games (small sample). Applies only to NBA and CBB. Jan 2 recount (no newly tagged games Jan 1, record unchanged): 1-0 (100%), 95% range 21-100%, p=0.52, with lesson 1-0 vs without 0-1, avg CLV +0.0 on 1, 1/50 picks needed."
  },
  {
   "id": "L029",
@@ -452,11 +452,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the more-rested team covered 46 of 86 past games (53%, weak). Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From Dec 21 data dive (found by searching past games, so it must prove itself on new games): the more-rested team covered 46 of 86 past games (53%, weak). Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L031",
@@ -469,11 +469,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From the Dec 23 review: PHX -1.5 (2-pt edge) lost by 29 at home, and NBA home favorites the model laid on 2+ point edges went 13-37 this season (4-12 in December). Found by searching past games, so it has to prove itself on new games; it is stricter than L026 and L027 and starts at 0-0. Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From the Dec 23 review: PHX -1.5 (2-pt edge) lost by 29 at home, and NBA home favorites the model laid on 2+ point edges went 13-37 this season (4-12 in December). Found by searching past games, so it has to prove itself on new games; it is stricter than L026 and L027 and starts at 0-0. Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L032",
@@ -486,11 +486,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From weekly data dive: CBB neutral-site favorites covered only 51 of 124 graded games (41%, 95% range 33-50%) at the line we picked against. Found by searching past games, so it has to prove itself on new games. Broader than L002, which only caps the edge in early-season major-conference matchups. Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From weekly data dive: CBB neutral-site favorites covered only 51 of 124 graded games (41%, 95% range 33-50%) at the line we picked against. Found by searching past games, so it has to prove itself on new games. Broader than L002, which only caps the edge in early-season major-conference matchups. Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L033",
@@ -499,15 +499,15 @@
   "league": "All",
   "situation": "Big spread underdog",
   "status": "Testing",
-  "picks": 5,
+  "picks": 6,
   "wins": 3,
-  "losses": 2,
+  "losses": 3,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 2,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 3,
   "without_losses": 3,
   "without_pushes": 0,
-  "evidence": "From weekly data dive: favorites laying 10+ covered only 128 of 304 graded games (42%, 95% range 37-48%) at the line we picked against, and our own 10+ dog picks are 111-83 (57%). Found by searching past games, so it has to prove itself on new games. Jan 1 recount (Dec 31 games added: MIL +10.5 lost by 17; the ATL -10.5 it replaced covered): 3-2 (60%), 95% range 23-88%, p=0.54, with lesson 3-2 vs without 2-3, avg CLV -0.3 on 3, 5/50 picks needed."
+  "evidence": "From weekly data dive: favorites laying 10+ covered only 128 of 304 graded games (42%, 95% range 37-48%) at the line we picked against, and our own 10+ dog picks are 111-83 (57%). Found by searching past games, so it has to prove itself on new games. Jan 2 recount (Jan 1 game added: WAS +12.5 lost by 19; the SAS -12.5 it replaced covered): 3-3 (50%), 95% range 19-81%, p=0.70, with lesson 3-3 vs without 3-3, avg CLV -0.3 on 3, 6/50 picks needed."
  },
  {
   "id": "L034",
@@ -520,11 +520,11 @@
   "wins": 0,
   "losses": 0,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
+  "last_reviewed": "2027-01-02",
   "without_wins": 0,
   "without_losses": 0,
   "without_pushes": 0,
-  "evidence": "From the Dec 30 review: CAL +5.5, ORE +9.5 and SHU +5.5 all lost by 9+ on 1-point edges, and our CBB road dog picks of 3 to 9.5 points are 11-14 (44%) this season and 1-5 since Dec 15. Found by searching past games on a small sample, so it has to prove itself on new games; starts at 0-0. Different from dropped L011 (all dogs) and L033 (10+ spreads only). Jan 1 recount (no newly tagged games Dec 31, record unchanged): no graded picks yet, 0/50 picks needed."
+  "evidence": "From the Dec 30 review: CAL +5.5, ORE +9.5 and SHU +5.5 all lost by 9+ on 1-point edges, and our CBB road dog picks of 3 to 9.5 points are 11-14 (44%) this season and 1-5 since Dec 15. Found by searching past games on a small sample, so it has to prove itself on new games; starts at 0-0. Different from dropped L011 (all dogs) and L033 (10+ spreads only). Jan 2 recount (no newly tagged games Jan 1, record unchanged): no graded picks yet, 0/50 picks needed."
  },
  {
   "id": "L035",
@@ -533,14 +533,14 @@
   "league": "All",
   "situation": "Lesson flip off raw side",
   "status": "Testing",
-  "picks": 0,
-  "wins": 0,
-  "losses": 0,
+  "picks": 2,
+  "wins": 1,
+  "losses": 1,
   "pushes": 0,
-  "last_reviewed": "2027-01-01",
-  "without_wins": 0,
-  "without_losses": 0,
+  "last_reviewed": "2027-01-02",
+  "without_wins": 1,
+  "without_losses": 1,
   "without_pushes": 0,
-  "evidence": "From the Dec 31 review: since Dec 10, picks that lessons other than L022 flipped off the model's raw side went 15-29 ATS (34%) while the raw sides they replaced went 28-15, and on Dec 31 the MIL +10.5 and MIA +2.5 flips lost while the ATL and OKC sides covered. Found by looking back at past games, so it has to prove itself on new games. Tag it where it keeps the raw side instead of making a flip; its record is the kept raw side and its without record is the flip it blocked. Starts at 0-0, 0/50 picks needed."
+  "evidence": "From the Dec 31 review: since Dec 10, picks that lessons other than L022 flipped off the model's raw side went 15-29 ATS (34%) while the raw sides they replaced went 28-15, and on Dec 31 the MIL +10.5 and MIA +2.5 flips lost while the ATL and OKC sides covered. Found by looking back at past games, so it has to prove itself on new games. Tag it where it keeps the raw side instead of making a flip; its record is the kept raw side and its without record is the flip it blocked. Jan 2 recount (first games: it kept MIL +11.5 (lost by 12, hook) and DAL +13.5 (won outright); the flips it blocked, PHI -11.5 and HOU -13.5, went 1-1. Its without record is the flip it blocked, as set up): 1-1 (50%), 95% range 9-91%, p=0.77, with lesson 1-1 vs without 1-1, avg CLV -0.5 on 2, 2/50 picks needed."
  }
 ]

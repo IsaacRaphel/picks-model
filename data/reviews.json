@@ -758,5 +758,16 @@
   "went_well": "Phoenix +2.5 was the best read of the night: the line moved all the way to PHX -1.5 by tip (+4 points of CLV) and the Suns beat a short-handed Knicks team by 19. Nebraska +2.5 cashed with a real 4th-quarter comeback, and L022 put us on Orlando +2.5 over the IND -2.5 it replaced, which won by 25.",
   "went_wrong": "We took the underdog in 15 of 17 games and went 3-12 on them, and most of the favorites won big (Spurs, Nets, UConn, Creighton, UCLA, Ole Miss), so these were line-was-right losses, not bad luck. The lesson flips hurt again: L001/L027/L033/L024 moved us to Bucks +10.5 and L026/L022/L024 moved us to Heat +2.5, and both lost while the ATL and OKC sides they replaced covered, and L006 flipped us to CIN -11.5, which only won by 7 in OT.",
   "improve": "1) New lesson L035: for now only L022 gets to flip a pick off the raw side, because flips by the other lessons are 15-29 ATS since Dec 10 while the raw sides they replaced went 28-15 (found by looking back, so it has to prove itself on new games). 2) The 3-12 night on underdogs is one night, and dog leans are already tracked (L033, L034, dropped L011), so just watch the favorite vs underdog split in the weekly review instead of adding another rule."
+ },
+ {
+  "id": "2027-01-01-daily",
+  "date": "2027-01-01",
+  "kind": "Daily",
+  "period": "",
+  "record": "Spread 2-6 · ML 7-1 · POTD pending · CLV 0.0 · Brier 0.138 vs mkt 0.136",
+  "summary": "No official plays on New Year's Day. The full board went 2-6 ATS (NBA 1-5, CFB 1-1) and 7-1 straight up, with an average CLV of 0.0 on the 5 games with a real close, and the market's win chances were a hair better than ours (Brier 0.138 vs 0.136). Of the 6 spread losses, none were bad beats, 2 were close losses (Bucks by the hook, Iowa by 13 after a late field goal) and 4 were real misses; no lesson was dropped and no new lesson was added.",
+  "went_well": "Mavs +13.5 was the right call: L035 kept the raw side instead of flipping to Houston, and a Dallas team missing all five usual starters won outright by 10. BYU +17.5 also cashed, but only on a meaningless TD with under 2:30 left after trailing 31-7, so that's a lucky win, not proof the read was right.",
+  "went_wrong": "The three L022 flips all lost while the sides they replaced covered: Wizards +12.5 lost by 19, Magic +7.5 by 15 and Jazz +8.5 by 14, and the Spurs, Pistons and Celtics were all on win streaks and just better, so those were line-was-right losses. Clippers +8.5 lost by 35 to a Raptors team that forced 21 turnovers, which was a straight bad read on a number we said was basically right.",
+  "improve": "1) L022 is 18-19 since Dec 20 after starting 18-8, and the raw sides it replaced went 17-15 in that stretch, so it's cooling off but still well ahead of its without record for the season (36-27 vs 25-32); keep testing it as is rather than adding a new rule off one night. 2) We've now taken the dog in 23 of 25 spreads over the last two nights and gone 5-18, but dogs are 339-341 for the season and NBA dogs of 7+ on small edges are 41-31, so this looks like a cold streak, not a pattern; L033 and L034 already track dog leans, so no new lesson."
  }
 ]
